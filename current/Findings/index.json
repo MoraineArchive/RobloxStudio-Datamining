@@ -6771,11 +6771,35 @@
             "line",
             "one"
           ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "576e617545494a2cba7a414eb7502e14a9217d338e2775d6a41c4ea9e7b6ef23",
+          "key": "FFlagAvatarSettingsAbilityManagerOneLineInit",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "ability",
+            "avatar",
+            "init",
+            "line",
+            "one",
+            "settings"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-11-17T22:21:18.506Z",
+      "lastObservedAt": "2026-12-01T02:49:20.862Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T01:54:39.846Z",
@@ -18447,11 +18471,393 @@
             "moments",
             "post"
           ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "11fb114982bfaa06832d44b8d16017ea2419c58632d0b594a1cd74b8cfc0948f",
+          "key": "FFlagMomentsCommentsCreatorControl_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "removed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "comments",
+            "control",
+            "creator",
+            "ixp",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "19dcfb4b6f1752edcc76098cd5c0ce94e440af442295f32d10d0eda8aeca38c9",
+          "key": "FFlagMomentsComments2_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "removed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "comments2",
+            "ixp",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "34e749c7c2173f9975f629afd3857643aae44415ab9921edb616532f188afebd",
+          "key": "FFlagMomentsFollowingFeed_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "feed",
+            "following",
+            "ixp",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "3e83b57c74fe65326daf1f6fbe1f41aa66b09b58d90988e870f248316700d7c5",
+          "key": "FIntMomentsPostStatusFailedDismissSeconds",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "dismiss",
+            "failed",
+            "moments",
+            "post",
+            "seconds",
+            "status"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "478010a4f561fcf2e555a6c7035a9dcd35d99e4c91f300572288d9abda167fac",
+          "key": "FStringMomentsPostFeedbackIxpLayer",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "feedback",
+            "ixp",
+            "layer",
+            "moments",
+            "post"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "6fa8eea8581eff68638d50e2587ec6af2595ef4983033692ee9ca21b686d7e95",
+          "key": "FFlagMomentsLinkCopiedOnlyWhenCopied",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "copied",
+            "link",
+            "moments",
+            "only",
+            "when"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "796bcd5f37bf348aec9baf95bce113669e3e8201c2802f04ba68ffd2a827e82c",
+          "key": "FFlagMomentsCreatorFollow_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "creator",
+            "follow",
+            "ixp",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "7bbac29d5034a3ffeceb94754feb1bfe5303520d034b960ccce09167b885175e",
+          "key": "FFlagMomentsHidePostStatusToast_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "hide",
+            "ixp",
+            "moments",
+            "post",
+            "status",
+            "toast"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "9942411aa3a3c0e20211d8a11f6da2cc9949d46e144ff9d54c4c4ca1ced1c870",
+          "key": "FIntMomentsPostStatusLiveDismissSeconds",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "dismiss",
+            "live",
+            "moments",
+            "post",
+            "seconds",
+            "status"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "a31605b141762a284277bcda06be832daa6f52e754c447fe07d1c7209f8f111d",
+          "key": "FIntMomentsInExperienceMinCaptureSeconds",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "capture",
+            "experience",
+            "min",
+            "moments",
+            "seconds"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "a54c1f5097068771cdd386ce7979a538189549842c2dec0aff9873bdb034a7e3",
+          "key": "FFlagMomentsOverflowButtonAnalytics",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "analytics",
+            "button",
+            "moments",
+            "overflow"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "ae9abd175c5ae52f68e1ed74078722ec541e68fd18f76855ce0e81249279856d",
+          "key": "FFlagProfileMomentsFeedAboveSplitPane",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "above",
+            "feed",
+            "moments",
+            "pane",
+            "profile",
+            "split"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "c26218c50a25bc9e59761e04fd7c30b9b739fb608e34dcda3c54768357f9daae",
+          "key": "FFlagMomentsFixFeedForDeviceSafeInsets",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "device",
+            "feed",
+            "fix",
+            "for",
+            "insets",
+            "moments",
+            "safe"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "d30cddb3f876d636fee5f5b17bc3ed932520fd56b28ec6ced6a304d8014f2fad",
+          "key": "FFlagMomentsPostFeedbackIxpEnabled_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "feedback",
+            "ixp",
+            "moments",
+            "post"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "ef76f11ba823f3de0da4de99a6422b4e9b861f8fef89fd8f69981aa4dd3b1c40",
+          "key": "FFlagMomentsRecommendationFeedType",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "feed",
+            "moments",
+            "recommendation",
+            "type"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "fc3f2a244a39096b1d8bcb863addc14e9e6adee5e9c6cee325be047a46f439b3",
+          "key": "FFlagMomentsPostFeedback_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "feedback",
+            "ixp",
+            "moments",
+            "post"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "moments-api",
-      "lastObservedAt": "2026-11-19T21:01:36.107Z",
+      "lastObservedAt": "2026-12-01T02:49:20.862Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T19:49:12.343Z",
@@ -19342,11 +19748,34 @@
             "link",
             "profile"
           ]
+        },
+        {
+          "concepts": [
+            "profile",
+            "frames"
+          ],
+          "eventPath": "2026/12/01/02-49-20Z_datasets",
+          "evidencePath": "2026/12/01/02-49-20Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "d1be3a4e63efbaffc41c032dc902e35364240bb53bbca2ed81e3d4ecd3e06b55",
+          "key": "FFlagProfileFramesUpsellFreeTrial",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T02:49:20.862Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "frames",
+            "free",
+            "profile",
+            "trial",
+            "upsell"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-09T00:11:49.967Z",
       "id": "profile-frames",
-      "lastObservedAt": "2026-09-14T19:31:53.971Z",
+      "lastObservedAt": "2026-12-01T02:49:20.862Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T04:42:44.091Z",
