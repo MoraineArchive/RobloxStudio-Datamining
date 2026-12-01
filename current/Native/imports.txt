@@ -10,7 +10,6 @@ MSACM32.dll
 MSVCP140.dll
 MSWSOCK.dll
 OLEAUT32.dll
-OPENGL32.dll
 POWRPROF.dll
 Qt5Core.dll
 Qt5Gui.dll

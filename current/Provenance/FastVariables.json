@@ -1,117 +1,117 @@
 {
   "hashes": {
-    "combined.json": "a16d54757826589d7e886741a301231b634f411a0c2529ef0d27097adfac709e",
-    "cpp.txt": "4eeeae6c7981c0ee241f422ec1067354224791a4eb1b3d5f84b6ec307cd0834b",
-    "lua.txt": "2c8914968ffd069736f85713290c1af211ccce609127575b8c413b77226d8bac",
-    "metadata.json": "58815ecad59566068539868dbaa596ad736cf5ee6b101df7ce8d485c01debb8e"
+    "combined.json": "66543edc224b8b797983ef123bdc0831601904cd9804a41c0365b355bcbc8d64",
+    "cpp.txt": "37afc556091f1bdd7b3fbcdce5e134b40931382526cee5d4789e2c61f9882a06",
+    "lua.txt": "9dcad34f40bbd3025053ef4d3be79645d5afbaa94ec05916db339503dc02401c",
+    "metadata.json": "7d15c17348b94cd5c9edcffdd10143b91a3421fc95ee0ce167601d77a90abc03"
   },
-  "id": "ee7dd21feafdfbfe72225671c5a7dcb58ba3e9b41e85d4a95554907b5bc93ca7",
+  "id": "62a4b686be64f46787721a26e53754cf09af67103e829802730e92bda55bdee3",
   "observationMode": "live",
-  "observedAt": "2026-11-17T22:21:16.487Z",
+  "observedAt": "2026-12-01T21:45:59.769Z",
   "provenance": [
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 121733637,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 122495393,
       "derivedFrom": "RobloxStudioBeta.exe",
-      "sha256": "5d8d87300973407318074555b90ed3e22aa08ba72b7b56fbbf97b408326e00a4",
+      "sha256": "ae40932222ae8ecf348412259a11ed5b635b3523049fd5cf993b339d65836364",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-RobloxStudio.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-RobloxStudio.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 307051,
       "derivedFrom": "content-configs.zip",
-      "sha256": "e3d515573338c760fd32353a4397f18f4723bfb3dd2a2bc33dec4962bfa2091c",
+      "sha256": "d91ffae3f5b3f86cf307dd1494592357c1e3206403f16dad08a5b792287a8c80",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-content-configs.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-content-configs.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 620166,
       "derivedFrom": "content-models.zip",
       "sha256": "bd9d84b18399042e0478ccdc989081d48a82279a498b36efaa197a317e01df76",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-content-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-content-models.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 650142,
       "derivedFrom": "content-qt_translations.zip",
       "sha256": "66526e43d2c9c9a18141ac2d41a0629fec1f11a21ebd6a12a9997f33b0fcc8ff",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-content-qt_translations.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-content-qt_translations.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 9788442,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 9541936,
       "derivedFrom": "extracontent-luapackages.zip",
-      "sha256": "a9e56494d74ab24df0e71c61c7ca7acbc46207633059022271fdd356cd736e51",
+      "sha256": "1dabaa55a8511bc33d18ed12d75e36da7f7701087d7de1e67a7d90198e6a8d25",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-luapackages.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-luapackages.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 18013406,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 18404961,
       "derivedFrom": "extracontent-models.zip",
-      "sha256": "45e833d2c19d2e642fe79beadc8091a30807e6739349305f3062cf93851ea597",
+      "sha256": "48729fa3e5a5cc85d674e588d95c059bbd2b02408e3057528590a9adcc18fdb9",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-models.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 3414744,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 3485027,
       "derivedFrom": "extracontent-scripts.zip",
-      "sha256": "0b310f6237691f637dcd367f3c91ee5ab2ae9964d2c1f178c92b67caa30e83be",
+      "sha256": "7aeb4f34f1e6b195256e3a33d245edd72587218de4dea1041dfb4a8ad9117ddf",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-scripts.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-scripts.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 610717,
       "derivedFrom": "extracontent-translations.zip",
       "sha256": "16cd03787910fec0340c58cd4efd4ba47d1f00d61395c76693cd5db695db58a4",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-translations.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-translations.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 212559,
       "derivedFrom": "studiocontent-models.zip",
       "sha256": "0f5d7984686372cc18973f5b06207cf858ccea3cc689ce43c248b7a33d3b9d38",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-studiocontent-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-studiocontent-models.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 106319587,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 98965600,
       "derivedFrom": "BuiltInPlugins.zip",
-      "sha256": "bffbfc33f7e89e775759dfd048bffae3eceaa95322056ef01b6b0f22124c8212",
+      "sha256": "52ef596f967aabc5d9536ae3b107e4fddd2d82177c2a5a6a19005b911c5b8248",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-BuiltInPlugins.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-BuiltInPlugins.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 115218504,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 110462824,
       "derivedFrom": "BuiltInStandalonePlugins.zip",
-      "sha256": "30d9623c2d521156738b8362655b52a69345fc592fb325b5cfb99e0c0cc0f515",
+      "sha256": "a44da7d056a96ceafe0e5d704e6a50f3d61d162faeb2df074867adb6f2c6c232",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-BuiltInStandalonePlugins.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-BuiltInStandalonePlugins.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 927300,
       "derivedFrom": "Plugins.zip",
       "sha256": "336c248303ef778dd1ceeddee133a43b44ad17034d4f3db48df3fe389d7688a5",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-Plugins.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-Plugins.zip"
     }
   ],
-  "sequence": 16,
+  "sequence": 17,
   "status": "available",
   "summary": {
     "cpp": 34,
     "engineRevision": 1,
-    "lua": 1559,
+    "lua": 1575,
     "method": "C++: explicitly prefixed native strings. Lua: explicit names and DefineFast/GetFast literals. These are observations, not a complete executable registration table. LIVE values are separate."
   },
   "surface": "FastVariables",

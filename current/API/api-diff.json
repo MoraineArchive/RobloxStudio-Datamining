@@ -2,22 +2,18 @@
   "classes": {
     "added": [
       {
-        "id": "Blob",
+        "id": "CustomFaceControls",
         "metadata": {
-          "MemoryCategory": "Instances",
-          "Name": "Blob",
-          "Superclass": "Object",
-          "Tags": [
-            "NotCreatable",
-            "NotReplicated"
-          ]
+          "MemoryCategory": "Animation",
+          "Name": "CustomFaceControls",
+          "Superclass": "FaceControls"
         }
       },
       {
-        "id": "FilePickerService",
+        "id": "DataModelChangeLogService",
         "metadata": {
           "MemoryCategory": "Instances",
-          "Name": "FilePickerService",
+          "Name": "DataModelChangeLogService",
           "Superclass": "Instance",
           "Tags": [
             "NotCreatable",
@@ -27,11 +23,48 @@
         }
       },
       {
-        "id": "PickedFile",
+        "id": "NavigationGenerator",
         "metadata": {
           "MemoryCategory": "Instances",
-          "Name": "PickedFile",
-          "Superclass": "Object",
+          "Name": "NavigationGenerator",
+          "Superclass": "Instance"
+        }
+      },
+      {
+        "id": "NavigationLink",
+        "metadata": {
+          "MemoryCategory": "Instances",
+          "Name": "NavigationLink",
+          "Superclass": "Instance"
+        }
+      },
+      {
+        "id": "NavigationModifier",
+        "metadata": {
+          "MemoryCategory": "Instances",
+          "Name": "NavigationModifier",
+          "Superclass": "Instance"
+        }
+      },
+      {
+        "id": "NavigationService",
+        "metadata": {
+          "MemoryCategory": "Instances",
+          "Name": "NavigationService",
+          "Superclass": "Instance",
+          "Tags": [
+            "NotCreatable",
+            "Service",
+            "NotReplicated"
+          ]
+        }
+      },
+      {
+        "id": "QueueMessage",
+        "metadata": {
+          "MemoryCategory": "Instances",
+          "Name": "QueueMessage",
+          "Superclass": "Instance",
           "Tags": [
             "NotCreatable",
             "NotReplicated"
@@ -39,22 +72,10 @@
         }
       },
       {
-        "id": "SceneSnapshot",
+        "id": "ScriptDiagnosticsService",
         "metadata": {
           "MemoryCategory": "Instances",
-          "Name": "SceneSnapshot",
-          "Superclass": "Object",
-          "Tags": [
-            "NotCreatable",
-            "NotReplicated"
-          ]
-        }
-      },
-      {
-        "id": "SessionStorage",
-        "metadata": {
-          "MemoryCategory": "Instances",
-          "Name": "SessionStorage",
+          "Name": "ScriptDiagnosticsService",
           "Superclass": "Instance",
           "Tags": [
             "NotCreatable",
@@ -64,106 +85,271 @@
         }
       }
     ],
-    "changed": [
-      {
-        "fields": [
-          {
-            "after": "Animation",
-            "before": "Gui",
-            "field": "MemoryCategory"
-          }
-        ],
-        "id": "AnimationPlayer"
-      }
-    ],
+    "changed": [],
     "removed": []
   },
   "enumItems": {
     "added": [
       {
-        "id": "CameraRotateCursorLock.BothModes",
+        "id": "DomainType.Global",
         "metadata": {
-          "Name": "BothModes",
-          "Value": 2
+          "Name": "Global",
+          "Value": 4
         }
       },
       {
-        "id": "CameraRotateCursorLock.FpsOnly",
+        "id": "InputActionType.CFrame",
         "metadata": {
-          "Name": "FpsOnly",
+          "Name": "CFrame",
+          "Value": 5
+        }
+      },
+      {
+        "id": "InternalVideoUsage.InterstitialAd",
+        "metadata": {
+          "Name": "InterstitialAd",
+          "Value": 4
+        }
+      },
+      {
+        "id": "KeyCode.Gravity",
+        "metadata": {
+          "Name": "Gravity",
+          "Value": 1075
+        }
+      },
+      {
+        "id": "KeyCode.LinearAcceleration",
+        "metadata": {
+          "Name": "LinearAcceleration",
+          "Value": 1070
+        }
+      },
+      {
+        "id": "KeyCode.PitchRate",
+        "metadata": {
+          "Name": "PitchRate",
+          "Value": 1062
+        }
+      },
+      {
+        "id": "KeyCode.PitchTilt",
+        "metadata": {
+          "Name": "PitchTilt",
+          "Value": 1080
+        }
+      },
+      {
+        "id": "KeyCode.RollRate",
+        "metadata": {
+          "Name": "RollRate",
+          "Value": 1064
+        }
+      },
+      {
+        "id": "KeyCode.RollTilt",
+        "metadata": {
+          "Name": "RollTilt",
+          "Value": 1081
+        }
+      },
+      {
+        "id": "KeyCode.RotationRate",
+        "metadata": {
+          "Name": "RotationRate",
+          "Value": 1061
+        }
+      },
+      {
+        "id": "KeyCode.SpatialOrientation",
+        "metadata": {
+          "Name": "SpatialOrientation",
+          "Value": 1082
+        }
+      },
+      {
+        "id": "KeyCode.YawRate",
+        "metadata": {
+          "Name": "YawRate",
+          "Value": 1063
+        }
+      },
+      {
+        "id": "ModerationResultLabel.Bullying",
+        "metadata": {
+          "Name": "Bullying",
+          "Value": 11
+        }
+      },
+      {
+        "id": "ModerationResultLabel.Discrimination",
+        "metadata": {
+          "Name": "Discrimination",
+          "Value": 12
+        }
+      },
+      {
+        "id": "ModerationResultLabel.HighSeverity",
+        "metadata": {
+          "Name": "HighSeverity",
+          "Value": 10
+        }
+      },
+      {
+        "id": "ModerationResultLabel.RomanticOrSexual",
+        "metadata": {
+          "Name": "RomanticOrSexual",
+          "Value": 14
+        }
+      },
+      {
+        "id": "ModerationResultLabel.Violence",
+        "metadata": {
+          "Name": "Violence",
+          "Value": 13
+        }
+      },
+      {
+        "id": "TextChatCommandMatchMode.Exact",
+        "metadata": {
+          "Name": "Exact",
           "Value": 1
         }
       },
       {
-        "id": "CameraRotateCursorLock.Never",
+        "id": "TextChatCommandMatchMode.StartsWith",
         "metadata": {
-          "Name": "Never",
+          "Name": "StartsWith",
           "Value": 0
         }
       },
       {
-        "id": "DomainType.Experience",
+        "id": "TextChatCommandMatchMode.WholeWord",
         "metadata": {
-          "LegacyNames": [
-            "EXPERIENCE"
-          ],
-          "Name": "Experience",
-          "Value": 1
-        }
-      },
-      {
-        "id": "DomainType.Group",
-        "metadata": {
-          "Name": "Group",
+          "Name": "WholeWord",
           "Value": 2
         }
       },
       {
-        "id": "DomainType.OAuth",
+        "id": "UIInteractionMode.AllowUserChoice",
         "metadata": {
-          "LegacyNames": [
-            "OAUTH"
-          ],
-          "Name": "OAuth",
-          "Value": 3
-        }
-      },
-      {
-        "id": "EngineFolder.ClientSettings",
-        "metadata": {
-          "Name": "ClientSettings",
-          "Value": 3
-        }
-      },
-      {
-        "id": "LightAttenuationMode.Legacy",
-        "metadata": {
-          "Name": "Legacy",
+          "Name": "AllowUserChoice",
           "Value": 0
         }
       },
       {
-        "id": "LightAttenuationMode.Realistic",
+        "id": "UIInteractionMode.FocusSelection",
         "metadata": {
-          "Name": "Realistic",
+          "Name": "FocusSelection",
           "Value": 1
+        }
+      },
+      {
+        "id": "UIInteractionMode.VirtualCursor",
+        "metadata": {
+          "Name": "VirtualCursor",
+          "Value": 2
+        }
+      },
+      {
+        "id": "WindowFullscreenMethod.InGameMenu",
+        "metadata": {
+          "Name": "InGameMenu",
+          "Value": 2
+        }
+      },
+      {
+        "id": "WindowFullscreenMethod.KeyboardShortcut",
+        "metadata": {
+          "Name": "KeyboardShortcut",
+          "Value": 1
+        }
+      },
+      {
+        "id": "WindowFullscreenMethod.OsWindowControl",
+        "metadata": {
+          "Name": "OsWindowControl",
+          "Value": 0
+        }
+      },
+      {
+        "id": "WindowFullscreenMethod.Programmatic",
+        "metadata": {
+          "Name": "Programmatic",
+          "Value": 4
+        }
+      },
+      {
+        "id": "WindowFullscreenMethod.TitleBar",
+        "metadata": {
+          "Name": "TitleBar",
+          "Value": 3
         }
       }
     ],
     "changed": [],
     "removed": [
       {
-        "id": "DomainType.EXPERIENCE",
+        "id": "ModerationResultLabel.ChildExploitation",
         "metadata": {
-          "Name": "EXPERIENCE",
+          "Name": "ChildExploitation",
+          "Value": 0
+        }
+      },
+      {
+        "id": "ModerationResultLabel.DiscriminationSlursAndHateSpeech",
+        "metadata": {
+          "Name": "DiscriminationSlursAndHateSpeech",
+          "Value": 4
+        }
+      },
+      {
+        "id": "ModerationResultLabel.IllegalAndRegulatedGoodsAndActivities",
+        "metadata": {
+          "Name": "IllegalAndRegulatedGoodsAndActivities",
+          "Value": 8
+        }
+      },
+      {
+        "id": "ModerationResultLabel.RealWorldSensitiveEvents",
+        "metadata": {
+          "Name": "RealWorldSensitiveEvents",
+          "Value": 5
+        }
+      },
+      {
+        "id": "ModerationResultLabel.RomanticAndSexualContent",
+        "metadata": {
+          "Name": "RomanticAndSexualContent",
+          "Value": 7
+        }
+      },
+      {
+        "id": "ModerationResultLabel.SuicideSelfInjuryAndHarmfulBehavior",
+        "metadata": {
+          "Name": "SuicideSelfInjuryAndHarmfulBehavior",
           "Value": 1
         }
       },
       {
-        "id": "DomainType.OAUTH",
+        "id": "ModerationResultLabel.TerrorismAndViolentExtremism",
         "metadata": {
-          "Name": "OAUTH",
+          "Name": "TerrorismAndViolentExtremism",
           "Value": 3
+        }
+      },
+      {
+        "id": "ModerationResultLabel.ThreatsBullyingAndHarassment",
+        "metadata": {
+          "Name": "ThreatsBullyingAndHarassment",
+          "Value": 2
+        }
+      },
+      {
+        "id": "ModerationResultLabel.ViolentContentAndGore",
+        "metadata": {
+          "Name": "ViolentContentAndGore",
+          "Value": 6
         }
       }
     ]
@@ -171,15 +357,21 @@
   "enums": {
     "added": [
       {
-        "id": "CameraRotateCursorLock",
+        "id": "TextChatCommandMatchMode",
         "metadata": {
-          "Name": "CameraRotateCursorLock"
+          "Name": "TextChatCommandMatchMode"
         }
       },
       {
-        "id": "LightAttenuationMode",
+        "id": "UIInteractionMode",
         "metadata": {
-          "Name": "LightAttenuationMode"
+          "Name": "UIInteractionMode"
+        }
+      },
+      {
+        "id": "WindowFullscreenMethod",
+        "metadata": {
+          "Name": "WindowFullscreenMethod"
         }
       }
     ],
@@ -189,438 +381,130 @@
   "members": {
     "added": [
       {
-        "id": "AdService.Callback.OnRewardedVideoAdResult",
-        "metadata": {
-          "Capabilities": [
-            "Monetization"
-          ],
-          "MemberType": "Callback",
-          "Name": "OnRewardedVideoAdResult",
-          "Parameters": [
-            {
-              "Name": "player",
-              "Type": {
-                "Category": "Class",
-                "Name": "Player"
-              }
-            },
-            {
-              "Name": "result",
-              "Type": {
-                "Category": "Enum",
-                "Name": "ShowAdResult"
-              }
-            },
-            {
-              "Name": "encryptedAdTrackingData",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            },
-            {
-              "Name": "encryptionMetadata",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "null"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "NoYield"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AdService.Callback.OnShowRewardedVideoAd",
-        "metadata": {
-          "Capabilities": [
-            "Monetization"
-          ],
-          "MemberType": "Callback",
-          "Name": "OnShowRewardedVideoAd",
-          "Parameters": [
-            {
-              "Name": "player",
-              "Type": {
-                "Category": "Class",
-                "Name": "Player"
-              }
-            },
-            {
-              "Name": "request",
-              "Type": {
-                "Category": "Group",
-                "Name": "Dictionary"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Group",
-            "Name": "Tuple"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AdService.Function.CompleteRewardedVideoGrant",
+        "id": "AdService.Function.GetInterstitialAdStatus",
         "metadata": {
           "Capabilities": [
             "Monetization"
           ],
           "MemberType": "Function",
-          "Name": "CompleteRewardedVideoGrant",
-          "Parameters": [
-            {
-              "Name": "userId",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "int64"
-              }
-            },
-            {
-              "Name": "productId",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "int64"
-              }
-            }
-          ],
+          "Name": "GetInterstitialAdStatus",
+          "Parameters": [],
           "ReturnType": {
             "Category": "Primitive",
-            "Name": "null"
+            "Name": "string"
           },
           "Security": "RobloxScriptSecurity",
           "ThreadSafety": "Unsafe"
         }
       },
       {
-        "id": "AdService.Function.PlayRewardedVideoAdOnClient",
-        "metadata": {
-          "Capabilities": [
-            "Monetization"
-          ],
-          "MemberType": "Function",
-          "Name": "PlayRewardedVideoAdOnClient",
-          "Parameters": [
-            {
-              "Name": "player",
-              "Type": {
-                "Category": "Class",
-                "Name": "Player"
-              }
-            },
-            {
-              "Name": "rewardDetails",
-              "Type": {
-                "Category": "Group",
-                "Name": "Dictionary"
-              }
-            },
-            {
-              "Name": "placementId",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "int64"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "null"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimationClipProvider.Function.AddAnimatedImageClipAsync",
-        "metadata": {
-          "Capabilities": [
-            "Animation"
-          ],
-          "MemberType": "Function",
-          "Name": "AddAnimatedImageClipAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            },
-            {
-              "Name": "clipName",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            },
-            {
-              "Name": "frames",
-              "Type": {
-                "Category": "Group",
-                "Name": "Array"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "null"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimationClipProvider.Function.GetAnimatedImageClipFramesAsync",
-        "metadata": {
-          "Capabilities": [
-            "Animation"
-          ],
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageClipFramesAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            },
-            {
-              "Name": "clipName",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Group",
-            "Name": "Array"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimationClipProvider.Function.GetAnimatedImageClipsAsync",
-        "metadata": {
-          "Capabilities": [
-            "Animation"
-          ],
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageClipsAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Group",
-            "Name": "Array"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimationClipProvider.Function.GetAnimatedImageClipsChangedSignal",
-        "metadata": {
-          "Capabilities": [
-            "Animation"
-          ],
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageClipsChangedSignal",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "DataType",
-            "Name": "RBXScriptSignal"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimationClipProvider.Function.GetAnimatedImageFrameIndexAtTimeAsync",
-        "metadata": {
-          "Capabilities": [
-            "Animation"
-          ],
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageFrameIndexAtTimeAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            },
-            {
-              "Name": "clipName",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            },
-            {
-              "Name": "timePosition",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "double"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "int"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimationRigData.Function.Inspect",
+        "id": "AnimationTrack.Function.GetInternalDebugData",
         "metadata": {
           "Capabilities": [
             "Animation",
-            "PluginOrOpenCloud"
+            "InternalTest"
           ],
           "MemberType": "Function",
-          "Name": "Inspect",
+          "Name": "GetInternalDebugData",
           "Parameters": [],
           "ReturnType": {
             "Category": "Group",
-            "Name": "Array"
+            "Name": "Dictionary"
           },
           "Security": "None",
+          "SimulationAccess": true,
           "ThreadSafety": "Unsafe"
         }
       },
       {
-        "id": "AvatarChatService.Event.PlayerClientFeaturesResolved",
+        "id": "AssetQualityService.Function.CloneAndFixUpForUpload",
         "metadata": {
-          "MemberType": "Event",
-          "Name": "PlayerClientFeaturesResolved",
+          "MemberType": "Function",
+          "Name": "CloneAndFixUpForUpload",
           "Parameters": [
             {
-              "Name": "player",
+              "Name": "root",
               "Type": {
                 "Category": "Class",
-                "Name": "Player"
+                "Name": "Instance"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Class",
+            "Name": "Instance"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "AssetQualityService.Function.GetBundleUploadParts",
+        "metadata": {
+          "MemberType": "Function",
+          "Name": "GetBundleUploadParts",
+          "Parameters": [
+            {
+              "Name": "root",
+              "Type": {
+                "Category": "Class",
+                "Name": "Instance"
               }
             },
             {
-              "Name": "features",
+              "Name": "bundleTypeId",
               "Type": {
                 "Category": "Primitive",
                 "Name": "int"
               }
             }
           ],
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "Blob.Function.Destroy",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "Destroy",
-          "Parameters": [],
           "ReturnType": {
-            "Category": "Primitive",
-            "Name": "null"
+            "Category": "Group",
+            "Name": "Array"
           },
           "Security": "RobloxScriptSecurity",
           "ThreadSafety": "Unsafe"
         }
       },
       {
-        "id": "Blob.Function.GetMimeType",
+        "id": "AssetQualityService.Function.ValidateForUploadAsync",
         "metadata": {
           "MemberType": "Function",
-          "Name": "GetMimeType",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "string"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "Blob.Function.GetSizeBytes",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetSizeBytes",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "int64"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "Blob.Function.ReadBytesAsync",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "ReadBytesAsync",
+          "Name": "ValidateForUploadAsync",
           "Parameters": [
             {
-              "Name": "start",
+              "Name": "instances",
               "Type": {
-                "Category": "Primitive",
-                "Name": "int64?"
+                "Category": "Group",
+                "Name": "Array"
               }
             },
             {
-              "Name": "length",
+              "Name": "assetTypeIds",
+              "Type": {
+                "Category": "Group",
+                "Name": "Array"
+              }
+            },
+            {
+              "Name": "bundleTypeId",
               "Type": {
                 "Category": "Primitive",
-                "Name": "int64?"
+                "Name": "int"
+              }
+            },
+            {
+              "Name": "consumerName",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
               }
             }
           ],
           "ReturnType": {
-            "Category": "DataType",
-            "Name": "buffer"
+            "Category": "Group",
+            "Name": "Dictionary"
           },
           "Security": "RobloxScriptSecurity",
           "Tags": [
@@ -630,78 +514,44 @@
         }
       },
       {
-        "id": "CaptureService.Function.CloneForSnapshot",
+        "id": "AssetService.Function.GetComposedDecalLayers",
         "metadata": {
           "Capabilities": [
-            "Capture"
+            "PluginOrOpenCloud"
           ],
           "MemberType": "Function",
-          "Name": "CloneForSnapshot",
+          "Name": "GetComposedDecalLayers",
           "Parameters": [
             {
-              "Name": "instances",
+              "Name": "decal",
               "Type": {
-                "Category": "DataType",
-                "Name": "Instances"
-              }
-            },
-            {
-              "Default": "false",
-              "Name": "includeNonArchivable",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "bool"
+                "Category": "Class",
+                "Name": "Decal"
               }
             }
           ],
           "ReturnType": {
-            "Category": "Class",
-            "Name": "SceneSnapshot"
+            "Category": "Group",
+            "Name": "Array"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         }
       },
       {
-        "id": "CloudClientService.Function.ReportOfferDecision",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "ReportOfferDecision",
-          "Parameters": [
-            {
-              "Name": "reservationToken",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            },
-            {
-              "Name": "decision",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "null"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "ColorCorrectionEffect.Property.ColorLutContent",
+        "id": "Atmosphere.Property.StartDistance",
         "metadata": {
           "Capabilities": {
             "Read": [
               "Environment"
+            ],
+            "Write": [
+              "Environment"
             ]
           },
-          "Category": "State",
+          "Category": "Appearance",
           "MemberType": "Property",
-          "Name": "ColorLutContent",
+          "Name": "StartDistance",
           "Security": {
             "Read": "None",
             "Write": "None"
@@ -710,32 +560,9 @@
             "CanLoad": true,
             "CanSave": true
           },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "DataType",
-            "Name": "Content"
-          }
-        }
-      },
-      {
-        "id": "ColorCorrectionEffect.Property.ColorLutIntensity",
-        "metadata": {
-          "Capabilities": {
-            "Read": [
-              "Environment"
-            ]
-          },
-          "Category": "State",
-          "MemberType": "Property",
-          "Name": "ColorLutIntensity",
-          "Security": {
-            "Read": "None",
-            "Write": "None"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
+          "Tags": [
+            "NotBrowsable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -744,51 +571,130 @@
         }
       },
       {
-        "id": "ControllerPartSensor.Function.GetExtents",
+        "id": "AudioRecorder.Property.Layout",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Audio"
+            ],
+            "Write": [
+              "Audio"
+            ]
+          },
+          "Category": "State",
+          "MemberType": "Property",
+          "Name": "Layout",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Enum",
+            "Name": "AudioChannelLayout"
+          }
+        }
+      },
+      {
+        "id": "AvatarAbilityRules.Property.HighFidelityMotionEnabled",
+        "metadata": {
+          "Category": "Data",
+          "MemberType": "Property",
+          "Name": "HighFidelityMotionEnabled",
+          "Security": {
+            "Read": "RobloxScriptSecurity",
+            "Write": "RobloxScriptSecurity"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        }
+      },
+      {
+        "id": "AvatarCreationService.Function.ClearMockSelfieInput",
         "metadata": {
           "Capabilities": [
-            "Basic"
+            "InternalTest"
           ],
           "MemberType": "Function",
-          "Name": "GetExtents",
+          "Name": "ClearMockSelfieInput",
           "Parameters": [],
-          "ReturnType": [
-            {
-              "Category": "DataType",
-              "Name": "Vector3"
-            },
-            {
-              "Category": "DataType",
-              "Name": "Vector3"
-            }
-          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
           "Security": "None",
-          "SimulationAccess": true,
-          "Tags": [
-            "NotBrowsable"
-          ],
           "ThreadSafety": "Unsafe"
         }
       },
       {
-        "id": "ExperienceService.Function.GetConnectedServerInfo",
+        "id": "AvatarCreationService.Function.SetMockSelfieInput",
         "metadata": {
+          "Capabilities": [
+            "InternalTest"
+          ],
           "MemberType": "Function",
-          "Name": "GetConnectedServerInfo",
-          "Parameters": [],
+          "Name": "SetMockSelfieInput",
+          "Parameters": [
+            {
+              "Name": "mockImage",
+              "Type": {
+                "Category": "Class",
+                "Name": "EditableImage"
+              }
+            }
+          ],
           "ReturnType": {
-            "Category": "Group",
-            "Name": "Dictionary"
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "CustomFaceControls.Function.GetControl",
+        "metadata": {
+          "Capabilities": [
+            "Animation"
+          ],
+          "MemberType": "Function",
+          "Name": "GetControl",
+          "Parameters": [
+            {
+              "Name": "name",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "float"
           },
           "Security": "RobloxScriptSecurity",
           "ThreadSafety": "Unsafe"
         }
       },
       {
-        "id": "ExperienceService.Function.GetConnectedServerProbeSnapshot",
+        "id": "CustomFaceControls.Function.GetControlNames",
         "metadata": {
+          "Capabilities": [
+            "Animation"
+          ],
           "MemberType": "Function",
-          "Name": "GetConnectedServerProbeSnapshot",
+          "Name": "GetControlNames",
           "Parameters": [],
           "ReturnType": {
             "Category": "Group",
@@ -799,547 +705,23 @@
         }
       },
       {
-        "id": "ExperienceService.Function.SetConnectedServerProbingActive",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "SetConnectedServerProbingActive",
-          "Parameters": [
-            {
-              "Name": "active",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "bool"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "FilePickerService.Function.IsSupported",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "IsSupported",
-          "Parameters": [
-            {
-              "Name": "options",
-              "Type": {
-                "Category": "Group",
-                "Name": "Dictionary"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "FilePickerService.Function.PickFilesAsync",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "PickFilesAsync",
-          "Parameters": [
-            {
-              "Name": "options",
-              "Type": {
-                "Category": "Group",
-                "Name": "Dictionary"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Group",
-            "Name": "Dictionary"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "Humanoid.Function.GetCanCollideOnDeath",
+        "id": "CustomFaceControls.Function.SetControl",
         "metadata": {
           "Capabilities": [
-            "AvatarBehavior"
+            "Animation"
           ],
           "MemberType": "Function",
-          "Name": "GetCanCollideOnDeath",
+          "Name": "SetControl",
           "Parameters": [
             {
-              "Name": "part",
-              "Type": {
-                "Category": "Class",
-                "Name": "BasePart"
-              }
-            },
-            {
-              "Name": "fallback",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "bool"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          },
-          "Security": "None",
-          "SimulationAccess": true,
-          "ThreadSafety": "Safe"
-        }
-      },
-      {
-        "id": "Humanoid.Function.PlayAvatarEffectAsync",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "PlayAvatarEffectAsync",
-          "Parameters": [
-            {
-              "Name": "assetId",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "int64"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "DataType",
-            "Name": "Instances"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "Humanoid.Property.UsesAvatarCollider",
-        "metadata": {
-          "Capabilities": {
-            "Read": [
-              "AvatarBehavior"
-            ]
-          },
-          "Category": "Data",
-          "MemberType": "Property",
-          "Name": "UsesAvatarCollider",
-          "Security": {
-            "Read": "None",
-            "Write": "NotAccessibleSecurity"
-          },
-          "Serialization": {
-            "CanLoad": false,
-            "CanSave": false
-          },
-          "SimulationAccess": true,
-          "Tags": [
-            "Hidden"
-          ],
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          }
-        }
-      },
-      {
-        "id": "Lighting.Property.LightAttenuationMode",
-        "metadata": {
-          "Capabilities": {
-            "Read": [
-              "Environment"
-            ],
-            "Write": [
-              "PluginOrOpenCloud"
-            ]
-          },
-          "Category": "Appearance",
-          "MemberType": "Property",
-          "Name": "LightAttenuationMode",
-          "Security": {
-            "Read": "None",
-            "Write": "None"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Enum",
-            "Name": "LightAttenuationMode"
-          }
-        }
-      },
-      {
-        "id": "ParticipantHandle.Function.InvokePluginCommand",
-        "metadata": {
-          "Capabilities": [
-            "InternalTest"
-          ],
-          "MemberType": "Function",
-          "Name": "InvokePluginCommand",
-          "Parameters": [
-            {
-              "Name": "command",
+              "Name": "name",
               "Type": {
                 "Category": "Primitive",
                 "Name": "string"
               }
             },
             {
-              "Default": "nil",
-              "Name": "args",
-              "Type": {
-                "Category": "Group",
-                "Name": "Dictionary"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "string"
-          },
-          "Security": "None",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "PickedFile.Function.Destroy",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "Destroy",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "null"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "PickedFile.Function.GetExtension",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetExtension",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "string"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "PickedFile.Function.GetMimeType",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetMimeType",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "string"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "PickedFile.Function.GetName",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetName",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "string"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "PickedFile.Function.LoadAsync",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "LoadAsync",
-          "Parameters": [
-            {
-              "Default": "nil",
-              "Name": "options",
-              "Type": {
-                "Category": "Group",
-                "Name": "Dictionary"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Group",
-            "Name": "Dictionary"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "Player.Function.HasSpawnEffectPlayed",
-        "metadata": {
-          "Capabilities": [
-            "Players"
-          ],
-          "MemberType": "Function",
-          "Name": "HasSpawnEffectPlayed",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "SceneSnapshot.Function.GetRoots",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetRoots",
-          "Parameters": [],
-          "ReturnType": {
-            "Category": "DataType",
-            "Name": "Instances"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "SceneSnapshot.Function.GetSourceGuid",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetSourceGuid",
-          "Parameters": [
-            {
-              "Name": "instance",
-              "Type": {
-                "Category": "Class",
-                "Name": "Instance"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "string"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "Studio.Property.AutoPlayAnimatedImages",
-        "metadata": {
-          "Category": "Visualization",
-          "MemberType": "Property",
-          "Name": "AutoPlayAnimatedImages",
-          "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "Tags": [
-            "Hidden",
-            "NotReplicated"
-          ],
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          }
-        }
-      },
-      {
-        "id": "Studio.Property.Camera Orbit Speed",
-        "metadata": {
-          "Category": "Camera",
-          "MemberType": "Property",
-          "Name": "Camera Orbit Speed",
-          "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Primitive",
-            "Name": "float"
-          }
-        }
-      },
-      {
-        "id": "Studio.Property.CameraFocusFillPercent",
-        "metadata": {
-          "Category": "Camera",
-          "MemberType": "Property",
-          "Name": "CameraFocusFillPercent",
-          "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Primitive",
-            "Name": "float"
-          }
-        }
-      },
-      {
-        "id": "Studio.Property.CameraNavigationModelLocked",
-        "metadata": {
-          "Category": "Camera",
-          "MemberType": "Property",
-          "Name": "CameraNavigationModelLocked",
-          "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          }
-        }
-      },
-      {
-        "id": "Studio.Property.CameraRotateCursorLock",
-        "metadata": {
-          "Category": "Camera",
-          "MemberType": "Property",
-          "Name": "CameraRotateCursorLock",
-          "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Enum",
-            "Name": "CameraRotateCursorLock"
-          }
-        }
-      },
-      {
-        "id": "StudioCameraService.Property.GraspDistance",
-        "metadata": {
-          "Category": "Data",
-          "MemberType": "Property",
-          "Name": "GraspDistance",
-          "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Primitive",
-            "Name": "float"
-          }
-        }
-      },
-      {
-        "id": "TeleportOptions.Property.ForcePublicServer",
-        "metadata": {
-          "Capabilities": {
-            "Read": [
-              "Teleport"
-            ],
-            "Write": [
-              "Teleport"
-            ]
-          },
-          "Category": "Data",
-          "MemberType": "Property",
-          "Name": "ForcePublicServer",
-          "Security": {
-            "Read": "None",
-            "Write": "None"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Primitive",
-            "Name": "bool"
-          }
-        }
-      },
-      {
-        "id": "UGCValidationService.Function.GetCurveAnimationRenderedFrames",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetCurveAnimationRenderedFrames",
-          "Parameters": [
-            {
-              "Name": "curveAnimation",
-              "Type": {
-                "Category": "Class",
-                "Name": "Instance"
-              }
-            },
-            {
-              "Name": "templateRig",
-              "Type": {
-                "Category": "Class",
-                "Name": "Model"
-              }
-            },
-            {
-              "Name": "classicTemplateRig",
-              "Type": {
-                "Category": "Class",
-                "Name": "Model"
-              }
-            },
-            {
-              "Name": "maxDuration",
+              "Name": "value",
               "Type": {
                 "Category": "Primitive",
                 "Name": "float"
@@ -1347,36 +729,787 @@
             }
           ],
           "ReturnType": {
-            "Category": "Group",
-            "Name": "Dictionary"
+            "Category": "Primitive",
+            "Name": "null"
           },
           "Security": "RobloxScriptSecurity",
           "ThreadSafety": "Unsafe"
         }
       },
       {
-        "id": "VRService.Property.VRSessionActive",
+        "id": "CustomFaceControls.Property.CustomControlNames",
         "metadata": {
           "Capabilities": {
             "Read": [
-              "Input"
+              "Animation"
             ]
           },
           "Category": "Data",
           "MemberType": "Property",
-          "Name": "VRSessionActive",
+          "Name": "CustomControlNames",
           "Security": {
             "Read": "RobloxScriptSecurity",
             "Write": "RobloxScriptSecurity"
           },
           "Serialization": {
-            "CanLoad": false,
-            "CanSave": false
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "string"
+          }
+        }
+      },
+      {
+        "id": "ExperienceStateRecordingService.Event.ScreenContextReplaying",
+        "metadata": {
+          "MemberType": "Event",
+          "Name": "ScreenContextReplaying",
+          "Parameters": [
+            {
+              "Name": "fullscreenViewport",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Rect"
+              }
+            },
+            {
+              "Name": "hardwareSafeAreaInsetTopLeft",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "hardwareSafeAreaInsetBottomRight",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "coreUISafeAreaInsetTopLeft",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "coreUISafeAreaInsetBottomRight",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "topbarInset",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Rect"
+              }
+            },
+            {
+              "Name": "rawScreenScale",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "float"
+              }
+            }
+          ],
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "InputBinding.Function.Recalibrate",
+        "metadata": {
+          "Capabilities": [
+            "Input"
+          ],
+          "MemberType": "Function",
+          "Name": "Recalibrate",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.AlphaErosion",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "Appearance",
+          "MemberType": "Property",
+          "Name": "AlphaErosion",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.BaseWarpStrength",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "BaseWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailContent",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Content"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailEnabled",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailEnabled",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailRotSpeed",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailRotSpeed",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailRotation",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailScrollSpeedX",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailScrollSpeedY",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailSize",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailSquash",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.DetailWarpStrength",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "DetailWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpContent",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Content"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpEnabled",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpEnabled",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpRotSpeed",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpRotSpeed",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpRotation",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpScrollSpeedX",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpScrollSpeedY",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpSize",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter.Property.WarpSquash",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.AlphaErosion",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "Appearance",
+          "MemberType": "Property",
+          "Name": "AlphaErosion",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
           },
           "Tags": [
-            "Hidden",
-            "ReadOnly",
-            "NotReplicated"
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.BaseWarpStrength",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "BaseWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailContent",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Content"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailEnabled",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailEnabled",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
           ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
@@ -1386,19 +1519,19 @@
         }
       },
       {
-        "id": "WrapLayer.Property.NonUniformScaleContent",
+        "id": "ParticleEmitter2D.Property.DetailRotSpeed",
         "metadata": {
           "Capabilities": {
             "Read": [
-              "AvatarAppearance"
+              "Basic"
             ],
             "Write": [
-              "AvatarAppearance"
+              "Basic"
             ]
           },
-          "Category": "FittingMaps",
+          "Category": "EmitterDetail",
           "MemberType": "Property",
-          "Name": "NonUniformScaleContent",
+          "Name": "DetailRotSpeed",
           "Security": {
             "Read": "None",
             "Write": "None"
@@ -1407,6 +1540,233 @@
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailRotation",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailScrollSpeedX",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailScrollSpeedY",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailSize",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailSquash",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "MemberType": "Property",
+          "Name": "DetailSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.DetailWarpStrength",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "DetailWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.WarpContent",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "DataType",
@@ -1415,19 +1775,19 @@
         }
       },
       {
-        "id": "WrapLayer.Property.RotateUniformScaleContent",
+        "id": "ParticleEmitter2D.Property.WarpEnabled",
         "metadata": {
           "Capabilities": {
             "Read": [
-              "AvatarAppearance"
+              "Basic"
             ],
             "Write": [
-              "AvatarAppearance"
+              "Basic"
             ]
           },
-          "Category": "FittingMaps",
+          "Category": "EmitterWarp",
           "MemberType": "Property",
-          "Name": "RotateUniformScaleContent",
+          "Name": "WarpEnabled",
           "Security": {
             "Read": "None",
             "Write": "None"
@@ -1436,27 +1796,469 @@
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "NotBrowsable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
-            "Category": "DataType",
-            "Name": "Content"
+            "Category": "Primitive",
+            "Name": "bool"
           }
         }
       },
       {
-        "id": "WrapLayer.Property.UniformScaleContent",
+        "id": "ParticleEmitter2D.Property.WarpRotSpeed",
         "metadata": {
           "Capabilities": {
             "Read": [
-              "AvatarAppearance"
+              "Basic"
             ],
             "Write": [
-              "AvatarAppearance"
+              "Basic"
             ]
           },
-          "Category": "FittingMaps",
+          "Category": "EmitterWarp",
           "MemberType": "Property",
-          "Name": "UniformScaleContent",
+          "Name": "WarpRotSpeed",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.WarpRotation",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.WarpScrollSpeedX",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.WarpScrollSpeedY",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.WarpSize",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "ParticleEmitter2D.Property.WarpSquash",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "MemberType": "Property",
+          "Name": "WarpSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        }
+      },
+      {
+        "id": "QueueMessage.Function.GetValue",
+        "metadata": {
+          "Capabilities": [
+            "DataStore"
+          ],
+          "MemberType": "Function",
+          "Name": "GetValue",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Variant"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "QueueMessage.Property.Id",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "DataStore"
+            ],
+            "Write": [
+              "DataStore"
+            ]
+          },
+          "Category": "Data",
+          "MemberType": "Property",
+          "Name": "Id",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": true
+          },
+          "Tags": [
+            "ReadOnly",
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "string"
+          }
+        }
+      },
+      {
+        "id": "QueueMessage.Property.Key",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "DataStore"
+            ],
+            "Write": [
+              "DataStore"
+            ]
+          },
+          "Category": "Data",
+          "MemberType": "Property",
+          "Name": "Key",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": true
+          },
+          "Tags": [
+            "ReadOnly",
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "string"
+          }
+        }
+      },
+      {
+        "id": "QueueMessage.Property.PublishedAt",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "DataStore"
+            ],
+            "Write": [
+              "DataStore"
+            ]
+          },
+          "Category": "Data",
+          "MemberType": "Property",
+          "Name": "PublishedAt",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": true
+          },
+          "Tags": [
+            "ReadOnly",
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        }
+      },
+      {
+        "id": "ScriptDiagnosticsService.Event.ActiveDocumentChanged",
+        "metadata": {
+          "MemberType": "Event",
+          "Name": "ActiveDocumentChanged",
+          "Parameters": [
+            {
+              "Name": "uri",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            }
+          ],
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "ScriptDiagnosticsService.Event.DiagnosticsChanged",
+        "metadata": {
+          "MemberType": "Event",
+          "Name": "DiagnosticsChanged",
+          "Parameters": [
+            {
+              "Name": "updates",
+              "Type": {
+                "Category": "Group",
+                "Name": "Array"
+              }
+            }
+          ],
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "ScriptDiagnosticsService.Function.GetActiveDocumentUri",
+        "metadata": {
+          "MemberType": "Function",
+          "Name": "GetActiveDocumentUri",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "string"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "ScriptDiagnosticsService.Function.GetDiagnostics",
+        "metadata": {
+          "MemberType": "Function",
+          "Name": "GetDiagnostics",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Array"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "ScriptDiagnosticsService.Function.OpenDiagnostic",
+        "metadata": {
+          "MemberType": "Function",
+          "Name": "OpenDiagnostic",
+          "Parameters": [
+            {
+              "Name": "uri",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            },
+            {
+              "Name": "diagnosticIndex",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "int"
+              }
+            },
+            {
+              "Default": "false",
+              "Name": "tempTab",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "bool"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "ScriptDiagnosticsService.Function.OpenDiagnosticDocumentation",
+        "metadata": {
+          "MemberType": "Function",
+          "Name": "OpenDiagnosticDocumentation",
+          "Parameters": [
+            {
+              "Name": "uri",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            },
+            {
+              "Name": "diagnosticIndex",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "int"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "StarterGui.Property.InteractionMode",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "UI",
+              "PluginOrOpenCloud"
+            ],
+            "Write": [
+              "PluginOrOpenCloud"
+            ]
+          },
+          "Category": "Behavior",
+          "MemberType": "Property",
+          "Name": "InteractionMode",
           "Security": {
             "Read": "None",
             "Write": "None"
@@ -1467,8 +2269,104 @@
           },
           "ThreadSafety": "ReadSafe",
           "ValueType": {
-            "Category": "DataType",
-            "Name": "Content"
+            "Category": "Enum",
+            "Name": "UIInteractionMode"
+          }
+        }
+      },
+      {
+        "id": "StarterPlayer.Function.GetLoadCharacterLayeredClothing",
+        "metadata": {
+          "Capabilities": [
+            "Players",
+            "PluginOrOpenCloud"
+          ],
+          "MemberType": "Function",
+          "Name": "GetLoadCharacterLayeredClothing",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Enum",
+            "Name": "LoadCharacterLayeredClothing"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "StarterPlayer.Function.SetLoadCharacterLayeredClothing",
+        "metadata": {
+          "Capabilities": [
+            "Players",
+            "PluginOrOpenCloud"
+          ],
+          "MemberType": "Function",
+          "Name": "SetLoadCharacterLayeredClothing",
+          "Parameters": [
+            {
+              "Name": "mode",
+              "Type": {
+                "Category": "Enum",
+                "Name": "LoadCharacterLayeredClothing"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        }
+      },
+      {
+        "id": "TextChatCommand.Property.DeliverMessage",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Chat"
+            ]
+          },
+          "Category": "Behavior",
+          "MemberType": "Property",
+          "Name": "DeliverMessage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        }
+      },
+      {
+        "id": "TextChatCommand.Property.MatchMode",
+        "metadata": {
+          "Capabilities": {
+            "Read": [
+              "Chat"
+            ]
+          },
+          "Category": "Behavior",
+          "MemberType": "Property",
+          "Name": "MatchMode",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Enum",
+            "Name": "TextChatCommandMatchMode"
           }
         }
       }
@@ -1477,9 +2375,135 @@
       {
         "fields": [
           {
-            "after": "Animation",
-            "before": "Image",
-            "field": "Category"
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationClipProvider.Function.AddAnimatedImageClipAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationClipProvider.Function.GetAnimatedImageClipFramesAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationClipProvider.Function.GetAnimatedImageClipsAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationClipProvider.Function.GetAnimatedImageClipsChangedSignal"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationClipProvider.Function.GetAnimatedImageFrameIndexAtTimeAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Event.Ended"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Event.Stopped"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Function.GetParameter"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Function.Pause"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Function.Play"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Function.SetParameter"
+      },
+      {
+        "fields": [
+          {
+            "after": "None",
+            "before": "RobloxScriptSecurity",
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Function.Stop"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "Read": "None",
+              "Write": "None"
+            },
+            "before": {
+              "Read": "RobloxScriptSecurity",
+              "Write": "RobloxScriptSecurity"
+            },
+            "field": "Security"
           }
         ],
         "id": "AnimationPlayer.Property.AnimationContent"
@@ -1487,887 +2511,1236 @@
       {
         "fields": [
           {
+            "after": {
+              "Read": "None",
+              "Write": "None"
+            },
+            "before": {
+              "Read": "RobloxScriptSecurity",
+              "Write": "RobloxScriptSecurity"
+            },
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Property.AutoPlay"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "Read": "None",
+              "Write": "None"
+            },
+            "before": {
+              "Read": "RobloxScriptSecurity",
+              "Write": "RobloxScriptSecurity"
+            },
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Property.Enabled"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "Read": "None",
+              "Write": "None"
+            },
+            "before": {
+              "Read": "RobloxScriptSecurity",
+              "Write": "RobloxScriptSecurity"
+            },
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Property.IsPlaying"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "Read": "None",
+              "Write": "None"
+            },
+            "before": {
+              "Read": "RobloxScriptSecurity",
+              "Write": "RobloxScriptSecurity"
+            },
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Property.Loop"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "Read": "None",
+              "Write": "None"
+            },
+            "before": {
+              "Read": "RobloxScriptSecurity",
+              "Write": "RobloxScriptSecurity"
+            },
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Property.Speed"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "Read": "None",
+              "Write": "None"
+            },
+            "before": {
+              "Read": "RobloxScriptSecurity",
+              "Write": "RobloxScriptSecurity"
+            },
+            "field": "Security"
+          }
+        ],
+        "id": "AnimationPlayer.Property.TimePosition"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.BackAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.FaceAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.FrontAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.HairAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.HeadAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.NeckAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.ShoulderAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAccessoryRules.Property.WaistAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.ClimbAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.FallAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.IdleAltAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.IdleAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.JumpAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.MoodAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.RunAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.SwimAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.SwimIdleAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarAnimationRules.Property.WalkAnimationOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarBodyRules.Property.HeadOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarBodyRules.Property.LeftArmOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarBodyRules.Property.LeftLegOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarBodyRules.Property.RightArmOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarBodyRules.Property.RightLegOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarBodyRules.Property.TorsoOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.ClassicPantsOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.ClassicShirtOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.ClassicTShirtOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.DressSkirtAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.JacketAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.LeftShoeAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.PantsAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.RightShoeAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.ShirtAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.ShortsAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.SweaterAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "CanLoad": false,
+              "CanSave": false
+            },
+            "before": {
+              "CanLoad": true,
+              "CanSave": true
+            },
+            "field": "Serialization"
+          },
+          {
+            "after": [
+              "NotReplicated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "AvatarClothingRules.Property.TShirtAccessoryOverride"
+      },
+      {
+        "fields": [
+          {
             "after": [
               {
-                "Name": "filepath",
+                "Default": "nil",
+                "Name": "player",
                 "Type": {
-                  "Category": "Primitive",
-                  "Name": "string"
-                }
-              },
-              {
-                "Name": "createAssetRequest",
-                "Type": {
-                  "Category": "Group",
-                  "Name": "Dictionary"
-                }
-              },
-              {
-                "Default": "0",
-                "Name": "assetId",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "int64"
+                  "Category": "Class",
+                  "Name": "Player"
                 }
               },
               {
                 "Default": "nil",
-                "Name": "progressCallback",
+                "Name": "accessory",
                 "Type": {
-                  "Category": "DataType",
-                  "Name": "Function?"
+                  "Category": "Class",
+                  "Name": "Instance"
+                }
+              },
+              {
+                "Default": "Unknown",
+                "Name": "accessoryType",
+                "Type": {
+                  "Category": "Enum",
+                  "Name": "AccessoryType"
                 }
               }
             ],
             "before": [
               {
-                "Name": "filepath",
+                "Name": "player",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Player"
+                }
+              },
+              {
+                "Name": "accessory",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Instance"
+                }
+              },
+              {
+                "Name": "accessoryType",
+                "Type": {
+                  "Category": "Enum",
+                  "Name": "AccessoryType"
+                }
+              }
+            ],
+            "field": "Parameters"
+          }
+        ],
+        "id": "AvatarCreationService.Function.ValidateUGCAccessoryAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              {
+                "Default": "nil",
+                "Name": "player",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Player"
+                }
+              },
+              {
+                "Default": "nil",
+                "Name": "instance",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Instance"
+                }
+              },
+              {
+                "Default": "Head",
+                "Name": "bodyPart",
+                "Type": {
+                  "Category": "Enum",
+                  "Name": "BodyPart"
+                }
+              }
+            ],
+            "before": [
+              {
+                "Name": "player",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Player"
+                }
+              },
+              {
+                "Name": "instance",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Instance"
+                }
+              },
+              {
+                "Name": "bodyPart",
+                "Type": {
+                  "Category": "Enum",
+                  "Name": "BodyPart"
+                }
+              }
+            ],
+            "field": "Parameters"
+          }
+        ],
+        "id": "AvatarCreationService.Function.ValidateUGCBodyPartAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              {
+                "Default": "nil",
+                "Name": "player",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Player"
+                }
+              },
+              {
+                "Default": "nil",
+                "Name": "humanoidDescription",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "HumanoidDescription"
+                }
+              }
+            ],
+            "before": [
+              {
+                "Name": "player",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "Player"
+                }
+              },
+              {
+                "Name": "humanoidDescription",
+                "Type": {
+                  "Category": "Class",
+                  "Name": "HumanoidDescription"
+                }
+              }
+            ],
+            "field": "Parameters"
+          }
+        ],
+        "id": "AvatarCreationService.Function.ValidateUGCFullBodyAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": {
+              "Category": "Primitive",
+              "Name": "string"
+            },
+            "before": {
+              "Category": "Primitive",
+              "Name": "int64"
+            },
+            "field": "ValueType"
+          }
+        ],
+        "id": "FriendsCallingInstance.Property.ConversationId"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              {
+                "Name": "overrides",
                 "Type": {
                   "Category": "Primitive",
                   "Name": "string"
                 }
               },
               {
-                "Name": "createAssetRequest",
+                "Default": "false",
+                "Name": "applyFlagsDangerous",
+                "Type": {
+                  "Category": "Primitive",
+                  "Name": "bool"
+                }
+              }
+            ],
+            "before": [
+              {
+                "Name": "overrides",
+                "Type": {
+                  "Category": "Primitive",
+                  "Name": "string"
+                }
+              }
+            ],
+            "field": "Parameters"
+          }
+        ],
+        "id": "GlobalSettings.Function.SetFFlagOverrides"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              "Yields",
+              "Deprecated"
+            ],
+            "before": [
+              "Yields"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "Player.Function.LoadCharacterBlocking"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              "Deprecated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "SocialService.Callback.OnCallInviteInvoked"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              "Deprecated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "SocialService.Event.CallInviteStateChanged"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              "Deprecated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "SocialService.Event.PhoneBookPromptClosed"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              "Yields",
+              "Deprecated"
+            ],
+            "before": [
+              "Yields"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "SocialService.Function.CanSendCallInviteAsync"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              "Deprecated"
+            ],
+            "field": "Tags"
+          }
+        ],
+        "id": "SocialService.Function.PromptPhoneBook"
+      },
+      {
+        "fields": [
+          {
+            "after": [
+              {
+                "Name": "messageValue",
                 "Type": {
                   "Category": "Group",
-                  "Name": "Dictionary"
+                  "Name": "Variant"
                 }
               },
               {
-                "Default": "0",
-                "Name": "assetId",
+                "Default": "",
+                "Name": "messageKey",
                 "Type": {
                   "Category": "Primitive",
-                  "Name": "int64"
+                  "Name": "string"
+                }
+              }
+            ],
+            "before": [
+              {
+                "Name": "data",
+                "Type": {
+                  "Category": "Group",
+                  "Name": "Variant"
+                }
+              },
+              {
+                "Default": "",
+                "Name": "messageKey",
+                "Type": {
+                  "Category": "Primitive",
+                  "Name": "string"
                 }
               }
             ],
             "field": "Parameters"
           }
         ],
-        "id": "AssetImportService.Function.UploadVersionedAssetFromPathAsync"
-      },
-      {
-        "fields": [
-          {
-            "after": "Appearance",
-            "before": "Data",
-            "field": "Category"
-          },
-          {
-            "after": {
-              "Read": "None",
-              "Write": "None"
-            },
-            "before": {
-              "Read": "RobloxScriptSecurity",
-              "Write": "RobloxScriptSecurity"
-            },
-            "field": "Security"
-          },
-          {
-            "before": [
-              "Hidden"
-            ],
-            "field": "Tags"
-          }
-        ],
-        "id": "BoxHandleAdornment.Property.DoubleSided"
-      },
-      {
-        "fields": [
-          {
-            "after": "Appearance",
-            "before": "Data",
-            "field": "Category"
-          },
-          {
-            "after": {
-              "Read": "None",
-              "Write": "None"
-            },
-            "before": {
-              "Read": "RobloxScriptSecurity",
-              "Write": "RobloxScriptSecurity"
-            },
-            "field": "Security"
-          },
-          {
-            "before": [
-              "Hidden"
-            ],
-            "field": "Tags"
-          }
-        ],
-        "id": "ConeHandleAdornment.Property.DoubleSided"
-      },
-      {
-        "fields": [
-          {
-            "after": "Output",
-            "before": "Data",
-            "field": "Category"
-          }
-        ],
-        "id": "ControllerPartSensor.Property.SensedMaterial"
-      },
-      {
-        "fields": [
-          {
-            "after": "Appearance",
-            "before": "Data",
-            "field": "Category"
-          },
-          {
-            "after": {
-              "Read": "None",
-              "Write": "None"
-            },
-            "before": {
-              "Read": "RobloxScriptSecurity",
-              "Write": "RobloxScriptSecurity"
-            },
-            "field": "Security"
-          },
-          {
-            "before": [
-              "Hidden"
-            ],
-            "field": "Tags"
-          }
-        ],
-        "id": "CylinderHandleAdornment.Property.DoubleSided"
-      },
-      {
-        "fields": [
-          {
-            "after": [
-              {
-                "Name": "center",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "radius",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "int"
-                }
-              },
-              {
-                "Name": "color",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Color3"
-                }
-              },
-              {
-                "Default": "0",
-                "Name": "transparency",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "float"
-                }
-              },
-              {
-                "Default": "Overwrite",
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Enabled",
-                "Name": "antiAliasing",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "AntiAliasing"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "before": [
-              {
-                "Name": "center",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "radius",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "int"
-                }
-              },
-              {
-                "Name": "color",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Color3"
-                }
-              },
-              {
-                "Name": "transparency",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "float"
-                }
-              },
-              {
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Enabled",
-                "Name": "antiAliasing",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "AntiAliasing"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "field": "Parameters"
-          }
-        ],
-        "id": "EditableImage.Function.DrawCircle"
-      },
-      {
-        "fields": [
-          {
-            "after": [
-              {
-                "Name": "position",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "image",
-                "Type": {
-                  "Category": "Class",
-                  "Name": "EditableImage"
-                }
-              },
-              {
-                "Default": "AlphaBlend",
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "before": [
-              {
-                "Name": "position",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "image",
-                "Type": {
-                  "Category": "Class",
-                  "Name": "EditableImage"
-                }
-              },
-              {
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "field": "Parameters"
-          }
-        ],
-        "id": "EditableImage.Function.DrawImage"
-      },
-      {
-        "fields": [
-          {
-            "after": [
-              {
-                "Name": "p1",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "p2",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "color",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Color3"
-                }
-              },
-              {
-                "Default": "0",
-                "Name": "transparency",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "float"
-                }
-              },
-              {
-                "Default": "Overwrite",
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Enabled",
-                "Name": "antiAliasing",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "AntiAliasing"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "before": [
-              {
-                "Name": "p1",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "p2",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "color",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Color3"
-                }
-              },
-              {
-                "Name": "transparency",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "float"
-                }
-              },
-              {
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Enabled",
-                "Name": "antiAliasing",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "AntiAliasing"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "field": "Parameters"
-          }
-        ],
-        "id": "EditableImage.Function.DrawLine"
-      },
-      {
-        "fields": [
-          {
-            "after": [
-              {
-                "Name": "position",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "size",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "color",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Color3"
-                }
-              },
-              {
-                "Default": "0",
-                "Name": "transparency",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "float"
-                }
-              },
-              {
-                "Default": "Overwrite",
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "before": [
-              {
-                "Name": "position",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "size",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Vector2"
-                }
-              },
-              {
-                "Name": "color",
-                "Type": {
-                  "Category": "DataType",
-                  "Name": "Color3"
-                }
-              },
-              {
-                "Name": "transparency",
-                "Type": {
-                  "Category": "Primitive",
-                  "Name": "float"
-                }
-              },
-              {
-                "Name": "combineType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageCombineType"
-                }
-              },
-              {
-                "Default": "Default",
-                "Name": "alphaBlendType",
-                "Type": {
-                  "Category": "Enum",
-                  "Name": "ImageAlphaType"
-                }
-              }
-            ],
-            "field": "Parameters"
-          }
-        ],
-        "id": "EditableImage.Function.DrawRectangle"
-      },
-      {
-        "fields": [
-          {
-            "after": "Appearance",
-            "before": "Data",
-            "field": "Category"
-          },
-          {
-            "after": {
-              "Read": "None",
-              "Write": "None"
-            },
-            "before": {
-              "Read": "RobloxScriptSecurity",
-              "Write": "RobloxScriptSecurity"
-            },
-            "field": "Security"
-          },
-          {
-            "before": [
-              "Hidden"
-            ],
-            "field": "Tags"
-          }
-        ],
-        "id": "ImageHandleAdornment.Property.DoubleSided"
-      },
-      {
-        "fields": [
-          {
-            "after": "Appearance",
-            "before": "Data",
-            "field": "Category"
-          },
-          {
-            "after": {
-              "Read": "None",
-              "Write": "None"
-            },
-            "before": {
-              "Read": "RobloxScriptSecurity",
-              "Write": "RobloxScriptSecurity"
-            },
-            "field": "Security"
-          },
-          {
-            "before": [
-              "Hidden"
-            ],
-            "field": "Tags"
-          }
-        ],
-        "id": "PyramidHandleAdornment.Property.DoubleSided"
-      },
-      {
-        "fields": [
-          {
-            "after": "Appearance",
-            "before": "Data",
-            "field": "Category"
-          },
-          {
-            "after": {
-              "Read": "None",
-              "Write": "None"
-            },
-            "before": {
-              "Read": "RobloxScriptSecurity",
-              "Write": "RobloxScriptSecurity"
-            },
-            "field": "Security"
-          },
-          {
-            "before": [
-              "Hidden"
-            ],
-            "field": "Tags"
-          }
-        ],
-        "id": "SphereHandleAdornment.Property.DoubleSided"
-      },
-      {
-        "fields": [
-          {
-            "after": {
-              "Read": [
-                "AvatarAppearance"
-              ],
-              "Write": [
-                "AvatarAppearance"
-              ]
-            },
-            "before": {
-              "Read": [
-                "AvatarAppearance"
-              ]
-            },
-            "field": "Capabilities"
-          },
-          {
-            "after": "FittingMaps",
-            "before": "Appearance",
-            "field": "Category"
-          },
-          {
-            "after": {
-              "Read": "None",
-              "Write": "None"
-            },
-            "before": {
-              "Read": "None",
-              "Write": "PluginSecurity"
-            },
-            "field": "Security"
-          }
-        ],
-        "id": "WrapLayer.Property.TargetShaping"
+        "id": "StandardQueue.Function.PublishAsync"
       }
     ],
     "removed": [
       {
-        "id": "AnimatedImageService.Function.AddAnimatedImageClipAsync",
+        "id": "Workspace.Property.ReplicateInstanceDestroySetting",
         "metadata": {
-          "MemberType": "Function",
-          "Name": "AddAnimatedImageClipAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            },
-            {
-              "Name": "clipName",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            },
-            {
-              "Name": "frames",
-              "Type": {
-                "Category": "Group",
-                "Name": "Array"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "null"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimatedImageService.Function.GetAnimatedImageClipFramesAsync",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageClipFramesAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            },
-            {
-              "Name": "clipName",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Group",
-            "Name": "Array"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimatedImageService.Function.GetAnimatedImageClipsAsync",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageClipsAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Group",
-            "Name": "Array"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimatedImageService.Function.GetAnimatedImageClipsChangedSignal",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageClipsChangedSignal",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "DataType",
-            "Name": "RBXScriptSignal"
-          },
-          "Security": "RobloxScriptSecurity",
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "AnimatedImageService.Function.GetAnimatedImageFrameIndexAtTimeAsync",
-        "metadata": {
-          "MemberType": "Function",
-          "Name": "GetAnimatedImageFrameIndexAtTimeAsync",
-          "Parameters": [
-            {
-              "Name": "content",
-              "Type": {
-                "Category": "DataType",
-                "Name": "Content"
-              }
-            },
-            {
-              "Name": "clipName",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "string"
-              }
-            },
-            {
-              "Name": "timePosition",
-              "Type": {
-                "Category": "Primitive",
-                "Name": "double"
-              }
-            }
-          ],
-          "ReturnType": {
-            "Category": "Primitive",
-            "Name": "int"
-          },
-          "Security": "RobloxScriptSecurity",
-          "Tags": [
-            "Yields"
-          ],
-          "ThreadSafety": "Unsafe"
-        }
-      },
-      {
-        "id": "WrapLayer.Property.RotateScaleDeformationMap",
-        "metadata": {
-          "Capabilities": {
-            "Read": [
-              "AvatarAppearance"
-            ]
-          },
-          "Category": "Appearance",
+          "Category": "Behavior",
           "MemberType": "Property",
-          "Name": "RotateScaleDeformationMap",
+          "Name": "ReplicateInstanceDestroySetting",
           "Security": {
             "Read": "None",
-            "Write": "PluginSecurity"
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
-            "Category": "DataType",
-            "Name": "Content"
-          }
-        }
-      },
-      {
-        "id": "WrapLayer.Property.ScaleOnlyDeformationMap",
-        "metadata": {
-          "Capabilities": {
-            "Read": [
-              "AvatarAppearance"
-            ]
-          },
-          "Category": "Appearance",
-          "MemberType": "Property",
-          "Name": "ScaleOnlyDeformationMap",
-          "Security": {
-            "Read": "None",
-            "Write": "PluginSecurity"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "DataType",
-            "Name": "Content"
+            "Category": "Enum",
+            "Name": "ReplicateInstanceDestroySetting"
           }
         }
       }

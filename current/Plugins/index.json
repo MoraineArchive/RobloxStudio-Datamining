@@ -1,258 +1,258 @@
 [
   {
-    "bytecodeOrUnreadable": 2936,
-    "instances": 3260,
+    "bytecodeOrUnreadable": 2878,
+    "instances": 3169,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/9SliceEditor.rbxm",
-    "sha256": "79a04483f350e6d645dc4621fe961650c53c96cf86949341a976b55d2cc25ae9",
+    "sha256": "560f784e27ddffdcdd62f2d15482c3f4a582b003d5fdae50fb71f1b397ec05a4",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 4473,
-    "instances": 5028,
+    "bytecodeOrUnreadable": 4552,
+    "instances": 5110,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/AdaptiveAnimationSupport.rbxm",
-    "sha256": "4e02db2f37e31a821d2daef00e07a25bbc97593efaf16d9a6c472b9310bc0d7a",
+    "sha256": "7e4a43543cb4556c5c9f698a3b146c45993872a6816ba0d1b9bd4a5d6f096513",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2735,
-    "instances": 3018,
+    "bytecodeOrUnreadable": 2628,
+    "instances": 2885,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/AlignmentTool.rbxm",
-    "sha256": "508b13f80e425603e8e473e14520a7e0fb0ed2079e9f181fe4cee4649201d3c5",
+    "sha256": "68cad195948481f00fa19c188a12871413adacc442989bb4219417bb1162e16c",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3115,
-    "instances": 3454,
+    "bytecodeOrUnreadable": 3173,
+    "instances": 3508,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/AnimatedImageImporter.rbxm",
-    "sha256": "0190e2576265ee3063dabb61ce8d29972a134ff3bc733d4c106acce242e74237",
+    "sha256": "cd6f235e66fff7c98c3248638e8c84cb8988854aadb8edd3a453f8c574a830c0",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3755,
-    "instances": 4141,
+    "bytecodeOrUnreadable": 3648,
+    "instances": 4008,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/AnimationClipEditor.rbxm",
-    "sha256": "3ab13069361376cf0c01f8484b3c3b6a1799cdfed6034f22bb8b405f54f24875",
+    "sha256": "40cfd720a911ca40479e58b6564acf62ac99a666759523ef2d8b1904f32fdcfc",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3137,
-    "instances": 3477,
+    "bytecodeOrUnreadable": 3397,
+    "instances": 3820,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/AssetImporter.rbxm",
-    "sha256": "5d18d45a49daef350dd696af999686e02366eb2b1261e5829613bc3d12e44134",
+    "sha256": "d422bd0f207124451e80baf04cd1a78ed7480c6aa7a01f632aea767ea012944e",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2735,
-    "instances": 3034,
+    "bytecodeOrUnreadable": 2628,
+    "instances": 2901,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/AudioDiscovery.rbxm",
-    "sha256": "163110e56c63eb43f203bb45fb6fe97c79ea1b56a3f924dcb7d5a2c2bbf16e8d",
+    "sha256": "b81798d858d6afe4ae241794ce5d1cc5953922a1e1b35c8b25e47e9884cba542",
+    "sources": 0
+  },
+  {
+    "bytecodeOrUnreadable": 2858,
+    "instances": 3148,
+    "package": "BuiltInPlugins.zip",
+    "path": "Optimized_Embedded_Signature/AutomaticRun.rbxm",
+    "sha256": "58437726db947a7d9dde7d8135b05a32919a11ba21874f587520aa8244036107",
+    "sources": 0
+  },
+  {
+    "bytecodeOrUnreadable": 4229,
+    "instances": 4708,
+    "package": "BuiltInPlugins.zip",
+    "path": "Optimized_Embedded_Signature/AvatarCompatibilityPreviewer.rbxm",
+    "sha256": "73dd0035f4411f8d7f2f023f0e59732ac93cd5d9c82e51d31bd35c50c3e83abd",
+    "sources": 0
+  },
+  {
+    "bytecodeOrUnreadable": 807,
+    "instances": 897,
+    "package": "BuiltInPlugins.zip",
+    "path": "Optimized_Embedded_Signature/AvatarImporter.rbxm",
+    "sha256": "aa3f88c62440a1845f30ca9235b1d93b4356bdd4225123391287ca8c384968b4",
+    "sources": 0
+  },
+  {
+    "bytecodeOrUnreadable": 0,
+    "instances": 2672,
+    "package": "BuiltInPlugins.zip",
+    "path": "Optimized_Embedded_Signature/CageMeshMigrationTool.rbxm",
+    "sha256": "2080dd521ff82a721f255613cd913df429dfe62f3293501bbcf93272c051edc3",
+    "sources": 2430
+  },
+  {
+    "bytecodeOrUnreadable": 3146,
+    "instances": 3470,
+    "package": "BuiltInPlugins.zip",
+    "path": "Optimized_Embedded_Signature/CompositorDebugger.rbxm",
+    "sha256": "37fc59ff0372c8b62b591a8ee60937e80d6a70e71372b8a65fa36cef923de48e",
     "sources": 0
   },
   {
     "bytecodeOrUnreadable": 2965,
-    "instances": 3281,
-    "package": "BuiltInPlugins.zip",
-    "path": "Optimized_Embedded_Signature/AutomaticRun.rbxm",
-    "sha256": "370a9cc8ef0bd5bd2a1b6102f725b49a221c3c31a3c952fcb980655bb2199544",
-    "sources": 0
-  },
-  {
-    "bytecodeOrUnreadable": 4207,
-    "instances": 4697,
-    "package": "BuiltInPlugins.zip",
-    "path": "Optimized_Embedded_Signature/AvatarCompatibilityPreviewer.rbxm",
-    "sha256": "4abb3efdd7f3e8c333679a65d122348095d8a176c996c24ff079a169ccebd394",
-    "sources": 0
-  },
-  {
-    "bytecodeOrUnreadable": 165,
-    "instances": 186,
-    "package": "BuiltInPlugins.zip",
-    "path": "Optimized_Embedded_Signature/AvatarImporter.rbxm",
-    "sha256": "4b4dbc840002d64564e589dd4700bb0b6b5ce8631efa1978fd9ddec8cf12df4e",
-    "sources": 0
-  },
-  {
-    "bytecodeOrUnreadable": 0,
-    "instances": 2805,
-    "package": "BuiltInPlugins.zip",
-    "path": "Optimized_Embedded_Signature/CageMeshMigrationTool.rbxm",
-    "sha256": "dde1134614e4a7baf0e801a6ab0d0a05159ae4a4f522ccbcf710bb121dc37c42",
-    "sources": 2537
-  },
-  {
-    "bytecodeOrUnreadable": 3253,
-    "instances": 3603,
-    "package": "BuiltInPlugins.zip",
-    "path": "Optimized_Embedded_Signature/CompositorDebugger.rbxm",
-    "sha256": "ecfb4d63333b3fc7f601a902d5b68a863c9b1a3fe568139cc042f027a57956bb",
-    "sources": 0
-  },
-  {
-    "bytecodeOrUnreadable": 2935,
-    "instances": 3247,
+    "instances": 3257,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/ConstraintTool.rbxm",
-    "sha256": "eb7ccc0574d0212ee3e2851368158a90af46b4ff294110cfacd503055a538c5d",
+    "sha256": "7f38b290cf09a925fc0cd9d225c2436f637d138f829fb216d9111014e67a6388",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2529,
-    "instances": 2807,
+    "bytecodeOrUnreadable": 2422,
+    "instances": 2674,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/ConvertToPackage.rbxm",
-    "sha256": "8c7644081d0cbd2a9ab7c1e6539d77925242842b03d705356ed9bc51743b341a",
+    "sha256": "8cc557bace7b6fc680667ab51264bea268799ac8eee6da765811c4c43594d763",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2884,
-    "instances": 3176,
+    "bytecodeOrUnreadable": 2777,
+    "instances": 3043,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/DeveloperInspector.rbxm",
-    "sha256": "97d73b253840248cb72919bbd0608305d53c135da286b92869126cd152009575",
+    "sha256": "0246323f3dd0592e3b981baee68f75eff4b53d2b473c25ea2eb4bfb13377879c",
     "sources": 0
   },
   {
     "bytecodeOrUnreadable": 0,
-    "instances": 3620,
+    "instances": 3717,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/DeveloperStorybook.rbxm",
-    "sha256": "4f8d8ecf10241821602a6000f821acd9aeee038d7748193d3c2bd3f63b767763",
-    "sources": 3275
+    "sha256": "39c7caf2a7ab239786c273b25f35b1dba29675f42c2cb66fdc1c34c9cba6eb15",
+    "sources": 3371
   },
   {
-    "bytecodeOrUnreadable": 2607,
-    "instances": 2886,
+    "bytecodeOrUnreadable": 2500,
+    "instances": 2753,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/DeviceEmulator.rbxm",
-    "sha256": "fdea46dac92252d3e1e87b76668d3a596c9a1552852588598c588e1b4cabf083",
+    "sha256": "fdbf9b3fd4dbc42005554e5b689155fdf6626217c8e8fc1d6b52188c0d90449e",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2538,
-    "instances": 2813,
+    "bytecodeOrUnreadable": 2431,
+    "instances": 2680,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/DraftsWidget.rbxm",
-    "sha256": "e316f00d5ae3fe3b2525c6c9694f0678d13b291365381c77df9db60e73b414ea",
+    "sha256": "bc516dfda346426a393467572c0476f2e890572dce6ab150d956dfcc780dc89c",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2875,
-    "instances": 3185,
+    "bytecodeOrUnreadable": 2768,
+    "instances": 3052,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/DynamicHeadExportTool.rbxm",
-    "sha256": "39bf4fd21538520b0d1beb9c9936fe0ee89c7051291bc64db0720316b74beda2",
+    "sha256": "1fd57b4faf790f62c1de401bfd7bed9e32e1a14904c21b8d5681be114eb095b2",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2537,
-    "instances": 2812,
+    "bytecodeOrUnreadable": 2839,
+    "instances": 3130,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/EventEmulator.rbxm",
-    "sha256": "09b5fd6b6edf6f31ff74388e42c1a21dc10b640860c6649dd75dd162e29d429c",
+    "sha256": "89f5ed20188d7ba74967f34e55288d997450978c28977a21e2cb5351d285aaff",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2919,
-    "instances": 3252,
+    "bytecodeOrUnreadable": 2869,
+    "instances": 3169,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/ForceVisualizationControl.rbxm",
-    "sha256": "b6ef133726973b91c4b0712504a9a36eef314c9a5bcb5576e6fad59b01c3db23",
+    "sha256": "dae1f7d2cf5c7d7cd9fbd595f3fd737ac96c790ea91eeaad5e996b8bc41fe228",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2998,
-    "instances": 3329,
+    "bytecodeOrUnreadable": 3037,
+    "instances": 3364,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/GameSettings.rbxm",
-    "sha256": "f61b4e7c393c8db12342e5739d2442312751a9108bcc0d512b974db42a8b9a11",
+    "sha256": "e608d8543c57b78b9c3d4a7592382856d768b1a6dbb67533e7d1e12bf2869386",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2573,
-    "instances": 2850,
+    "bytecodeOrUnreadable": 2862,
+    "instances": 3153,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/InternalAvatarTools.rbxm",
-    "sha256": "40cb54d0e1d7f37b9b1cc0157d9dcc3db240df6d66e555b58ed42168a639d1f8",
+    "sha256": "34401a9fb84e56fec9ec9b1630438ca6ce2dfb5d181ddc2d9a26e0f722dbf250",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3108,
-    "instances": 3445,
+    "bytecodeOrUnreadable": 3147,
+    "instances": 3480,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/KnowledgeTutorials.rbxm",
-    "sha256": "f0a1d5331bc9a2aa8b6ee3aed20d9651873ef9f6f9d54485afa29909b65baa03",
+    "sha256": "56af9faba59ed438683e4f117ca6b7c4659990f94b1c4acf01404737da4c5852",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3333,
-    "instances": 3675,
+    "bytecodeOrUnreadable": 3155,
+    "instances": 3463,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/LayeredClothingEditor.rbxm",
-    "sha256": "6cd8b6922252d8c0fbb882d2bbb1cd1e2343820e7df1774de5446f9e1d8f866d",
+    "sha256": "b233e8b20b88b44e78c28f06f03315a27acbaa0b10a21b09d23261f3bb575684",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3214,
-    "instances": 3575,
+    "bytecodeOrUnreadable": 3106,
+    "instances": 3441,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/LegacyChatDeprecation.rbxm",
-    "sha256": "71a3dd357948c2cc8c472f6371991c9983c113dafabffd0ec6d462165d4b7af2",
+    "sha256": "c110aa787053077251f7410cc5f5faa7d720ccc5958954a8bfde1bc378d7da05",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2486,
-    "instances": 2747,
+    "bytecodeOrUnreadable": 2379,
+    "instances": 2614,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/LightGuides.rbxm",
-    "sha256": "fae5d4ef1cd4341300f36f6633724282a591f07ec7858314b38f9b74477287d8",
+    "sha256": "9140b06a3f08b492ec2f98e7bcb42fd6b8d4420e80b81a40b113659e8a5cbf86",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2919,
-    "instances": 3234,
+    "bytecodeOrUnreadable": 2812,
+    "instances": 3101,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/LocalizationTools.rbxm",
-    "sha256": "55530b6872ab4a81b5d55ba76d31b5893b1313bcfa462fc3d58fb141aea9755a",
+    "sha256": "802f47e0640e2a27d2961cec78e9174261adfcc717a62d4b914cc32466c78adb",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2770,
-    "instances": 3059,
+    "bytecodeOrUnreadable": 3187,
+    "instances": 3510,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/ManageCollaborators.rbxm",
-    "sha256": "f1f2957b6e50de8cc28dd5b026f69c620b47a9c05a80e2f23e23bc27234b3b61",
+    "sha256": "d5251b0580e018faba394146c1b8501ac07d1a0e17b5035fec1e91e545d491e7",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3118,
-    "instances": 3447,
+    "bytecodeOrUnreadable": 3012,
+    "instances": 3315,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/MaterialGenerator.rbxm",
-    "sha256": "9008c6eff6e4529f7e383acc78859a129543c2527064fd88d86f62cf19d5c161",
+    "sha256": "bd58d14d11fff93ff5ee279c2c21ba908adf3f44de8b69f87e27fffa9825d1f3",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3076,
-    "instances": 3399,
+    "bytecodeOrUnreadable": 2970,
+    "instances": 3267,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/MaterialManager.rbxm",
-    "sha256": "12c2e3bda9a246956d1b004bb5be3bd4acdd295d0a500dc8eab8db9230e4f8b5",
+    "sha256": "236c058bebe0df9c52a3599cf822dd6f4d76bc9147758b0c6965a1988eb858a9",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3156,
-    "instances": 3512,
+    "bytecodeOrUnreadable": 3196,
+    "instances": 3548,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/MaterialPicker.rbxm",
-    "sha256": "f208a92a23c30b7b23ce672616d1bb9522c8782cb9d51e43f131bc7a605e0b7e",
+    "sha256": "c467b52de917515b67108cc193e04f023c218977c15ebdbe3a636cfe094f4d27",
     "sources": 0
   },
   {
@@ -264,59 +264,59 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2980,
-    "instances": 3300,
+    "bytecodeOrUnreadable": 2873,
+    "instances": 3167,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/NestedPackagePublisher.rbxm",
-    "sha256": "efa1191109de2b983626409b1a452995b3dfe54004b77133aa1aa4d9f4cf0b12",
+    "sha256": "785378dcc7067f4e41349e34ec4f499e20577dedde4d4bf9b0a4309347ed5167",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3167,
-    "instances": 3515,
+    "bytecodeOrUnreadable": 2859,
+    "instances": 3156,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/PathEditor.rbxm",
-    "sha256": "b8cb3b8c85a9218b14e79cf11e345340c82d5e0dd0ead7917f1604aaa3629653",
+    "sha256": "796501e4b1d4a87a60095e5811cb9ce1e170357cec4397adb9e274d0591e8262",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3061,
-    "instances": 3383,
+    "bytecodeOrUnreadable": 2954,
+    "instances": 3250,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/PivotEditor.rbxm",
-    "sha256": "1ef023e644ad9482dabd7b3e992f64c44ce01c3a0a9cfcfb7179bc12354baf8f",
+    "sha256": "2c9f2b6e97ca907b011213484be0d7d0e31ee82fce9edac3a11b7cca7718b255",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2952,
-    "instances": 3270,
+    "bytecodeOrUnreadable": 2845,
+    "instances": 3137,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/PlayerEmulator.rbxm",
-    "sha256": "01714137f9f4290536553a64bc30ae9dbc2844245730af2fdaa108bed61e1f57",
+    "sha256": "843e22597395d691a2ae1242e31457ab6ebb6eb87db68f255187800e0822fea2",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2888,
-    "instances": 3191,
+    "bytecodeOrUnreadable": 2932,
+    "instances": 3231,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/PublishPlaceAs.rbxm",
-    "sha256": "51130ecbdadfed0d60c8ebca7c267cb7ecfc673552728665141ac50d4d7a28ae",
+    "sha256": "5757e47814e864aa4d7841c879fca5c2e7f5273ced2d4202ed83ce28d4a07931",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2868,
-    "instances": 3177,
+    "bytecodeOrUnreadable": 2912,
+    "instances": 3203,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/RigGenerator.rbxm",
-    "sha256": "c9521fefc3bb39255f65120b2576680d8cc493fd55a6c07e2aaeab76fdf15880",
+    "sha256": "23bc3a6d03b954339191fba4a32ed2d4cd8b73d5dd8a56c584fcea8fb12b9404",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2792,
-    "instances": 3095,
+    "bytecodeOrUnreadable": 2685,
+    "instances": 2962,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/RoduxDevtools.rbxm",
-    "sha256": "5fa6dc5b85c378e36e5f9be85e1d892551f1d0eb0179d164360ce91db28d52a1",
+    "sha256": "44888c5c4ec6856adc96543b6a972546bd3ccd0d247a72666c7b6d590150c601",
     "sources": 0
   },
   {
@@ -352,75 +352,75 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3006,
-    "instances": 3328,
+    "bytecodeOrUnreadable": 2899,
+    "instances": 3195,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/SocialPresence.rbxm",
-    "sha256": "9668cdb2c24985ca5b17fa371f54d7480b30d69b621d36ffcda69c3aecc3954a",
+    "sha256": "69a643ac65c6118683c920c6aef9d594dada3b7d517bf79b2ad9d2819397c6e6",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2979,
-    "instances": 3300,
+    "bytecodeOrUnreadable": 3018,
+    "instances": 3335,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/StudioCameraUI.rbxm",
-    "sha256": "35460ae9f5da596dd1a30cdcd3266ca3edd6e8c591e95105579445ca4e9abbab",
+    "sha256": "12996e7e2adc8d74ac9354b2b10c39c3cca7d7bb1fe43b38ccd45cba88d45dd7",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3361,
-    "instances": 3728,
+    "bytecodeOrUnreadable": 3233,
+    "instances": 3571,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/StyleEditor.rbxm",
-    "sha256": "9d96b4aaad0d30a917293fd258defaf33f502195ed9f823e0bf0a33cc67a495d",
+    "sha256": "c17c139459c2837925fb717506ad0b345a3c1f0c3fbb7c21824c5aa9c41cbf0d",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3052,
-    "instances": 3372,
+    "bytecodeOrUnreadable": 2945,
+    "instances": 3239,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/TagEditor.rbxm",
-    "sha256": "2956f6a0965d51e3affa51daf51e64f956ba7e3293ee6c7c4ded2152ab237606",
+    "sha256": "630250579325438d5f7a2fd62cefaad2c1e925c7736ef01fa751cf86ed94596c",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3537,
-    "instances": 3915,
+    "bytecodeOrUnreadable": 3564,
+    "instances": 3935,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/TerrainEditor.rbxm",
-    "sha256": "50780de286820fe0fb4c0c14ec9fdc855faa0fb969a48970f907487283054c51",
+    "sha256": "1318688109e23440a9dae14b32e3312b3449b341dfa7b47b6d3c59a2efc812ea",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3109,
-    "instances": 3456,
+    "bytecodeOrUnreadable": 3148,
+    "instances": 3491,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/TerrainPaletteEditor.rbxm",
-    "sha256": "a39108c3fd2ee872ad21f108fdeaf74356b1afc3e9e5cf984bbd940814759d29",
+    "sha256": "817647c35b8f979dda4789641008b70b35baa17366e26ea0760da6602db1dd9e",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2961,
-    "instances": 3281,
+    "bytecodeOrUnreadable": 3000,
+    "instances": 3316,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/TextureGenerator.rbxm",
-    "sha256": "f2d40bfe6aefad09787669b55493ad68aca4a44e6fc436ee2070c35ec6fed17d",
+    "sha256": "e7f1598a7975c6eda941f1ce9587957c6e5e335ab078c44a78729b4bcfb47a8a",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2917,
-    "instances": 3224,
+    "bytecodeOrUnreadable": 2810,
+    "instances": 3091,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/TextureViewer.rbxm",
-    "sha256": "fbddcd468f9289c51331c88164fbf93ed0ca069b93b5163a708f5da2c39eea82",
+    "sha256": "07656126919fa70ba0801e2b16bf5f2ac05955fee9a38cd40672ecd85c549e3e",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 4914,
-    "instances": 5584,
+    "bytecodeOrUnreadable": 4614,
+    "instances": 5232,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/Toolbox.rbxm",
-    "sha256": "029e7b71bca07a972e5364016d4bb162e6b657a658511f4fa7d399ac642112e6",
+    "sha256": "e364950ffe61037969c132c303d042950d396cbdee7f20618b2c34477ea9369e",
     "sources": 0
   },
   {
@@ -432,11 +432,11 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 38,
-    "instances": 43,
+    "bytecodeOrUnreadable": 39,
+    "instances": 44,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/UIEditor.rbxm",
-    "sha256": "5bf32b6cefedc09d9b6ee121090867c23308a884132fab6954b4164a1c777ba3",
+    "sha256": "2ebf58c67cc828aa8fe9e300b4442cb3a80f64dab558a6b18ab2c3f4056a4135",
     "sources": 0
   },
   {
@@ -456,267 +456,267 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2856,
-    "instances": 3161,
+    "bytecodeOrUnreadable": 2749,
+    "instances": 3028,
     "package": "BuiltInPlugins.zip",
     "path": "Optimized_Embedded_Signature/WindControl.rbxm",
-    "sha256": "8bef7fd12c8a16d0030017924cfb6ede85465593ab556cb040c859483696e176",
+    "sha256": "59827155c472745f699f438bc499fa77b497e92fb3897a315f7fa1acc5f21a0b",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3305,
-    "instances": 3671,
+    "bytecodeOrUnreadable": 3343,
+    "instances": 3704,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/ActivityFeed.rbxm",
-    "sha256": "cd458ef7966424abcf9057466363159d34b28c7d4ea9f60335ea445e5185663a",
+    "sha256": "873f22d30da1aaf001fc368f53340db102155dd036b140d27f29af3cfcb5cb5c",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 4266,
-    "instances": 4808,
+    "bytecodeOrUnreadable": 4341,
+    "instances": 4886,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AnimationGraphEditor.rbxm",
-    "sha256": "c49fda808bbddb4ef14da3cbee5e4426768592ff88a7eadafc95badf4bb821f0",
+    "sha256": "35103928d28b9d28a4a7179cf3a5b603b5e6717ab4637e2f54508351150e4647",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3073,
-    "instances": 3414,
+    "bytecodeOrUnreadable": 3151,
+    "instances": 3502,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AnnotationsEditor.rbxm",
-    "sha256": "0833c022409238e6b7db055d51f964fb713f7d35f95dedd1c89e788ff6f306bd",
+    "sha256": "3c632b9cc9b11c72984c126f009124cca15d05a1b1abca3da954374cd73e2343",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3223,
-    "instances": 3587,
+    "bytecodeOrUnreadable": 3115,
+    "instances": 3453,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AssetAccess.rbxm",
-    "sha256": "462ce22b3e3bffb6997ed8fc4303cbf910a12701f91cdd642cba7bc4f871d7b4",
+    "sha256": "4056ab551e6f245ae9b734c799d0157861a537e3a230526278ea87ce4c991684",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3109,
-    "instances": 3451,
+    "bytecodeOrUnreadable": 3148,
+    "instances": 3486,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AssetExport.rbxm",
-    "sha256": "1413763e549f50906cdfe85e4f8d7e2d962765ec5ca04920735e4fd31cfd527a",
+    "sha256": "38bb886be3c9bd55a127d717701b5395b8e381ceefe296a208bf75a6ca89243b",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3444,
-    "instances": 3864,
+    "bytecodeOrUnreadable": 3485,
+    "instances": 3901,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AssetManager.rbxm",
-    "sha256": "a0c726d15dc249458a228a60774303cb56f28303bbb7e2f83340395cfa025b05",
+    "sha256": "5725e47b54178d96f428b626748ffeb870e772b9d086204ff63f21a4afe5de6c",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3568,
-    "instances": 4051,
+    "bytecodeOrUnreadable": 3607,
+    "instances": 4086,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AssetQualityValidation.rbxm",
-    "sha256": "bc0d5387cb6719d004f07ec02ffac2fdc446e97208a52535f09f626d5e196791",
+    "sha256": "75686cae49deede193e3c7a03afaa2af1d006c81b9d2fe0c62f58989f071a2d1",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 6048,
-    "instances": 6958,
+    "bytecodeOrUnreadable": 6094,
+    "instances": 7001,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Assistant.rbxm",
-    "sha256": "e5f7b99b3e78c0737b195154c09edf995269f1606a852f7d6b1881cff1b042ae",
+    "sha256": "e9d11ab4308f7f28ef5237ca44dd6f606029a93c0e18cd1b76c12e2af57b758a",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2996,
-    "instances": 3326,
+    "bytecodeOrUnreadable": 2889,
+    "instances": 3193,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AttenuationCurveEditor.rbxm",
-    "sha256": "64b9cc99e9f9dfc4519c0136906ff08b75a46d15cb136b441c4f4e6e2985d605",
+    "sha256": "201cbc6f720264b0dd042a4902883b98e866b7debe66f413b7a88069a6351610",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3132,
-    "instances": 3477,
+    "bytecodeOrUnreadable": 3025,
+    "instances": 3344,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AudioActions.rbxm",
-    "sha256": "f27c3527523868341d91c8136aa83b813927a44074a448c17167c30b41bd6cc5",
+    "sha256": "ed274545bd583ec69775083ca73ade5f2cec94396c3e2a3bead5319adf642bcd",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3233,
-    "instances": 3583,
+    "bytecodeOrUnreadable": 3272,
+    "instances": 3618,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AudioActivityMonitor.rbxm",
-    "sha256": "deb9afd99f9b4e041cceb6199611bfe01f8f25df0be24de3a2eb08f1d38692e6",
+    "sha256": "4c560dcd1e2cac8be294949cbe4e11a0c68489d90742ccdaed5490c5e5ca2198",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3145,
-    "instances": 3491,
+    "bytecodeOrUnreadable": 3038,
+    "instances": 3358,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AudioCompressorEditor.rbxm",
-    "sha256": "c88fb52798685ed93ca9a94b94287eb5d79afc898c23cb7f9a1af60f743e1a1f",
+    "sha256": "9fd23eae211d5f0c665e384967cf4a53ee2f9b74cfacbf21d7bce075af48067a",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3143,
-    "instances": 3489,
+    "bytecodeOrUnreadable": 3036,
+    "instances": 3356,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AudioEqualizerEditor.rbxm",
-    "sha256": "124d0f92eb4c391cb6f56b507e8e2dcc1f0f4d701b8a455aa394b2773a763755",
+    "sha256": "9263fe67f9586cf27d2cbd55a129b99adeb8bef040574ce2608cfb795e98b01f",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3212,
-    "instances": 3559,
+    "bytecodeOrUnreadable": 3251,
+    "instances": 3594,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AudioPlayerEditor.rbxm",
-    "sha256": "b31f079ce0776618f6e8588136ffad38b745d8a41171d1e65bfb18dfaf30f813",
+    "sha256": "1e0486d0bc8704cf6b37d8e87a2a7a4f2820d041c1334cd61a1fe81c0d105303",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3082,
-    "instances": 3418,
+    "bytecodeOrUnreadable": 3121,
+    "instances": 3453,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AudioViewportVisualizations.rbxm",
-    "sha256": "d7ba99447509db0d2426768dd5404f96e220d56f4ce0959b76e56ee19ef11b31",
+    "sha256": "0e7950790545a69257a5bc039318a5a6fabe176654f0a214ea69cc46bffc745e",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3576,
-    "instances": 3990,
+    "bytecodeOrUnreadable": 3471,
+    "instances": 3859,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/AvatarSettings.rbxm",
-    "sha256": "01a9169fb8f308e2f839703bd779bda613e8b63dd2c94b0ce8b0477a5320d7ac",
+    "sha256": "c8f4f3534a3a6ee40416c010c583ebfed9c73fb0de4ae4d2e4dd666d2cd6e262",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3133,
-    "instances": 3478,
+    "bytecodeOrUnreadable": 3026,
+    "instances": 3345,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/CancellableDialog.rbxm",
-    "sha256": "547614a058c9f6e6e75772dde83567a88008866d900bc2992f9983b775680e32",
+    "sha256": "9d98c7d9930771ab891207155354191393e63128a7bb8b4e4dd0a5be582fef63",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2925,
-    "instances": 3243,
+    "bytecodeOrUnreadable": 2964,
+    "instances": 3278,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/CollectionDebugger.rbxm",
-    "sha256": "2f58980126aad97c1decb0a3f17e8307f694f1327165cdae5f64c515480adfea",
+    "sha256": "254aefaae5421f2bd5717ab6a7ba4bcfeb4e28cbfd1fc00b4b6db616199b50ab",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2997,
-    "instances": 3315,
+    "bytecodeOrUnreadable": 2890,
+    "instances": 3182,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/CollisionGroupsEditor.rbxm",
-    "sha256": "084369f369c0225904f9245c3cca7fe4787746d81e76df6f914a24a5ee951cb9",
+    "sha256": "cfe3da2d4f3ca9b9a1e632ff9d7567f8011345ed7f4c028fd6b1d02e0ca36762",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2915,
-    "instances": 3236,
+    "bytecodeOrUnreadable": 2954,
+    "instances": 3271,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/ConnectionIndicator.rbxm",
-    "sha256": "cc41fea411368db6e26ebe6ef28b1402b6741efcd8ef560369a16eb6c2b1516e",
+    "sha256": "fd7804289beb1c144646dc59786aff40b024f34b8e8392a44ba846f1dddc3f8e",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3179,
-    "instances": 3526,
+    "bytecodeOrUnreadable": 3075,
+    "instances": 3396,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/ControlsEmulator.rbxm",
-    "sha256": "f28e0f15bf47959379875c76a13309defeb8920c14bb9110c66623798a70d8fc",
+    "sha256": "482fbde7eb1275a6e45c9df591ece91b905d913ea5839e8fa8fd6beb52330150",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3110,
-    "instances": 3452,
+    "bytecodeOrUnreadable": 3148,
+    "instances": 3486,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/CreatorConfig.rbxm",
-    "sha256": "0e3e24d0b08230af033e992e26fefd51f1d1de4823b4f93d343f0b76488d2c1c",
+    "sha256": "3d983eccb1385a3328b368873f626e2d7b96a84c21228f2705d3fbc764c41036",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2679,
-    "instances": 2980,
+    "bytecodeOrUnreadable": 2981,
+    "instances": 3298,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Debugger.rbxm",
-    "sha256": "73e3450cb2375471b572f3e197f40cdc65babdba57fe15c765a74ad0f6ed6ed9",
+    "sha256": "d621286b9a6a409c66ae27b7a971a7c2d104962c53fd256a4141291483a4ca57",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2952,
-    "instances": 3276,
+    "bytecodeOrUnreadable": 2991,
+    "instances": 3311,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/DeviceSimulatorToolbar.rbxm",
-    "sha256": "23c5301eae5ac20d16d9c4449cd9981ec5b66d720311ada02cfaed60474b5011",
+    "sha256": "0de6f02b3fcb9b61864f21365a4ded16d728fc563a11cf4118cfde39490b6f85",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3146,
-    "instances": 3489,
+    "bytecodeOrUnreadable": 3185,
+    "instances": 3524,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Dialog.rbxm",
-    "sha256": "deac93e834246782544d4f47c6f3f64242f8bacaac1e7e9bc87b66e2e4ac2cfb",
+    "sha256": "bbf4c8891cb9b838ea552dc28c0b5c93ed0d0e02fcaf6f83a4ed35b2e278ced5",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3001,
-    "instances": 3332,
+    "bytecodeOrUnreadable": 2894,
+    "instances": 3199,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/DirectionalCurveEditor.rbxm",
-    "sha256": "e752875b57c6655b24315de069a8c91d0ecdf3cf83124e4929f9a69566bcc8c0",
+    "sha256": "06b4d82f27923ef889af0ac35ac26a564a278dfafcddd54dae8ca752e9cbaf49",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3377,
-    "instances": 3745,
+    "bytecodeOrUnreadable": 3271,
+    "instances": 3613,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/ExplorerPlugin.rbxm",
-    "sha256": "7653558e794fcb9fb91710b6662f848fc7173e781bb871c181d3819b0065ea1f",
+    "sha256": "79d4cf9b71a489b0105dfc6c42a5029592bded7cff778352f9991d0e018a62c4",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3192,
-    "instances": 3543,
+    "bytecodeOrUnreadable": 3085,
+    "instances": 3410,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/FindReplaceAll.rbxm",
-    "sha256": "6b17e5b025f0e3685503d9c14203d092a00fa6a22d7d81a06aec70140596d04a",
+    "sha256": "24d08762456d4cdc665bc608cfabb2ba790ebe56a7c4ce37ce22e591df7c2876",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2961,
-    "instances": 3277,
+    "bytecodeOrUnreadable": 3000,
+    "instances": 3312,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/FlagEditor.rbxm",
-    "sha256": "d1eaebc17d78d66a35108d4210d53dc33ac644adea7bdca886779e685746a969",
+    "sha256": "b993d68d632a1a3091fbc7604443c657b298bdeb96348b2c2ad7305567095808",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 5336,
-    "instances": 5884,
+    "bytecodeOrUnreadable": 5229,
+    "instances": 5751,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Flipbook.rbxm",
-    "sha256": "d2701b5f1a1e6b432be437b9f78f866032d69f08e073ef8bfd473b3fb26fd2fe",
+    "sha256": "321a756c6674ce62ae9bd79be8f8ebf1e6b4cfdd014fffda05eecd4ef122c0c1",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3116,
-    "instances": 3462,
+    "bytecodeOrUnreadable": 3155,
+    "instances": 3497,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Footer.rbxm",
-    "sha256": "79402a4cbde58d8c2b62c4369c04000938e15dd5b759a3eea312ce9d0f7fd2b2",
+    "sha256": "6c47b28ef66ad46c4b0663d089b3d4151973d8be11d024a2815d7829ac6f542e",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3327,
-    "instances": 3690,
+    "bytecodeOrUnreadable": 3389,
+    "instances": 3749,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Gen3d.rbxm",
-    "sha256": "1fd3326d2ba9eac23f1dff09e88a7684fbd24441a7f25680a6c52b41b1155622",
+    "sha256": "2deba3b650d93219d772f24cc4d4c42e430f5f696671ffc8f1e64dc9f35a14dd",
     "sources": 0
   },
   {
@@ -728,51 +728,51 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3259,
-    "instances": 3727,
+    "bytecodeOrUnreadable": 3298,
+    "instances": 3762,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/InputActionManager.rbxm",
-    "sha256": "ccf7d73acba8cc3b2e038049d50527a335e62897ab11d479337753b2f6964382",
+    "sha256": "5bb1f7c548054d5458b9fde0891314c068f8893b826b132a70d56bb14f0df5ac",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3074,
-    "instances": 3414,
+    "bytecodeOrUnreadable": 3113,
+    "instances": 3449,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/LoginPage.rbxm",
-    "sha256": "f2e45259bd012d276b876bd239206e461965427635423444ecd4957f9bd2870c",
+    "sha256": "ddba32d35e96951f3e32f724b328594af0d141af7acac2d9d5fce77edf8c5307",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3141,
-    "instances": 3487,
+    "bytecodeOrUnreadable": 3034,
+    "instances": 3354,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/ModerationDialog.rbxm",
-    "sha256": "919585e8e032aafc7efd1fa0017a73b685851d25229c85a6f6da7d53b4a73069",
+    "sha256": "33695c1df2e996fb1a83a67a05128d80b5a555e08c65e9415a258373ff15c90f",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3065,
-    "instances": 3402,
+    "bytecodeOrUnreadable": 3104,
+    "instances": 3437,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/MultitouchEmulator.rbxm",
-    "sha256": "bad4f1575b949b9a3ff9fce0af3f4a229c1f26bf8dc0d01bda8db64feb41cb65",
+    "sha256": "c9fc8d9869cbbbf18e2bf337fde00a9331686772eeb093ab9859593bd84a4330",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2800,
-    "instances": 3104,
+    "bytecodeOrUnreadable": 2851,
+    "instances": 3140,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Notifications.rbxm",
-    "sha256": "3c86dcbcd35789bce99ce042bf923fc42333a23e889e5991e20f9376e62db9e1",
+    "sha256": "bef26062a65092d076845a07c03182e010c80b465c5d513828dd188878e93191",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3085,
-    "instances": 3425,
+    "bytecodeOrUnreadable": 3124,
+    "instances": 3460,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/PartyEmulator.rbxm",
-    "sha256": "c5abb0a5618d4d8fbe052e6ed69432fc5798dccd99513d9443a3569f62eb9fc2",
+    "sha256": "2dc609493500d44a6cf0cb10899ced07fef477ea87ff78849a3a2b0f7954da5f",
     "sources": 0
   },
   {
@@ -784,75 +784,75 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3232,
-    "instances": 3582,
+    "bytecodeOrUnreadable": 3289,
+    "instances": 3636,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/PlaceAnnotations.rbxm",
-    "sha256": "8454d8a4770789a67dace0051ba084b42283191431f1ab2f6da415a007d541f8",
+    "sha256": "f80c3ab2ef89291895328da2635fa3b259edb533b186caed8307a63c925678cf",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3166,
-    "instances": 3517,
+    "bytecodeOrUnreadable": 3205,
+    "instances": 3552,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/PlaceVersionHistory.rbxm",
-    "sha256": "8602bf58648e474d5e16dd5b8b3de199c535bdbb8f14bb59be03f067d7e73406",
+    "sha256": "0e2ed362bfbcd9164750dba8aa50d95da3453a20cb920a9f029915950cdeb215",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3287,
-    "instances": 3651,
+    "bytecodeOrUnreadable": 3326,
+    "instances": 3686,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/PluginManagement.rbxm",
-    "sha256": "acdd1ee6fffaa8a1e4818ca7c945354e3a4e6567ab1e6791bf6fb800a35a0a07",
+    "sha256": "65acc9466a9caed3057e6e3df6951d6c2d7d8606f9318f2d20e40fe76b3a48b5",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3822,
-    "instances": 4323,
+    "bytecodeOrUnreadable": 3715,
+    "instances": 4190,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/PropertiesPlugin.rbxm",
-    "sha256": "62ab315cff720fd04cf2979a7d443850fa0843c45d7b1e9b6160fda2ea9d4d1d",
+    "sha256": "ccf6ed97482f15b68d21cd053b32b84f9fafab0d90def8a01377069749185b37",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3188,
-    "instances": 3611,
+    "bytecodeOrUnreadable": 3227,
+    "instances": 3646,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Reimport.rbxm",
-    "sha256": "8cf4f1c73347bf71c321b08bac58a31d3e52a1a24ce564fbde3944a4f9e5c90f",
+    "sha256": "3e1c76edca49ab79ea072aa90e6f52805e30513f2e35ade2f17f86d078b5c460",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3279,
-    "instances": 3633,
+    "bytecodeOrUnreadable": 3318,
+    "instances": 3668,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Ribbon.rbxm",
-    "sha256": "7bd1a6a1d63d26f085fb027a3754acff12f8b60259544253cc99b81d4b2252fa",
+    "sha256": "74e3262319d1fc4957ce1b6c3354ccf7301e748739aa8fa8000630b915ee4e6b",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3133,
-    "instances": 3491,
+    "bytecodeOrUnreadable": 3172,
+    "instances": 3526,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/SceneAnalysis.rbxm",
-    "sha256": "bdb2a1aa389d29fd343a8c31579ae4a103063fe2504498d86d1cb177bda32a10",
+    "sha256": "241e0dc8bd0ef2414271e3ed2394bd63e2a4970de48ee06c37cfe2cdba9efc63",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3207,
-    "instances": 3541,
+    "bytecodeOrUnreadable": 3248,
+    "instances": 3578,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/StartPage.rbxm",
-    "sha256": "df74844e709fa7c0ac7412a171b1372c466441a22c75b5fe7f96e436cfc746fb",
+    "sha256": "cbdf7496a5d6ac06bc8c65f210845cbc435f4fec82f89a9ef33f86d9c9425cd6",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3074,
-    "instances": 3414,
+    "bytecodeOrUnreadable": 3113,
+    "instances": 3449,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/SuperTemplate.rbxm",
-    "sha256": "9e999b99be4c4d1fb226e8e28d2f994021509098feaca705041e1e336ac81d8a",
+    "sha256": "8696a2911c5f6d3b4147dbd8b33839fa5f904b85ed293561ec7d6b52fef50677",
     "sources": 0
   },
   {
@@ -860,23 +860,23 @@
     "instances": 769,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/SystemMenu.rbxm",
-    "sha256": "fc5a5c99c9bcd49efa43533945e9e163969451802335d824ad0f815de758a353",
+    "sha256": "4cb30b6dcf1a22ba832da1257341b974d2a5d115591563de1a50b4792cc5fc09",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3130,
-    "instances": 3482,
+    "bytecodeOrUnreadable": 3169,
+    "instances": 3517,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/TeamCreateCollaborators.rbxm",
-    "sha256": "aaa69a6f467add875aa68fb0dca5074d9adf88a7a4c51e5829f9b913473b6c72",
+    "sha256": "f9d7ab8c69dfaa1847a64bb48e41c9512fadea3911e727c54c044d0547f5a4ea",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3058,
-    "instances": 3387,
+    "bytecodeOrUnreadable": 3097,
+    "instances": 3422,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/TextDocumentAssetEditor.rbxm",
-    "sha256": "7a8cb5a5520b7612865661de19ee0ea1b02a8b74f00af94116bf21541d3dfa4e",
+    "sha256": "9e6437ab6c4044c5308a4e780d6a92dbd88662977bdb1fc22f51e0d032a29a92",
     "sources": 0
   },
   {
@@ -888,27 +888,27 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 2919,
-    "instances": 3235,
+    "bytecodeOrUnreadable": 2812,
+    "instances": 3102,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/Tutorials.rbxm",
-    "sha256": "eaa7edfee30e8b1c73a54e999920305d3b128e39c4585a52f99904c6ffdbd05b",
+    "sha256": "41d0d3f636a6b6efa7746ab3789bc08c3475af78f01af11df2fb4087592010bd",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3005,
-    "instances": 3329,
+    "bytecodeOrUnreadable": 2898,
+    "instances": 3196,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/UserInputPlayback.rbxm",
-    "sha256": "69b6e246ce627bf8ee96cde3a7a8194686108365bc4d3f38fe89f6104ad8a21a",
+    "sha256": "c17d42ce7c19103194400bca99d763db55aaa85f8046264b2036eae960965153",
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 3102,
-    "instances": 3443,
+    "bytecodeOrUnreadable": 2996,
+    "instances": 3311,
     "package": "BuiltInStandalonePlugins.zip",
     "path": "Optimized_Embedded_Signature/VisualizationModes.rbxm",
-    "sha256": "73a11a0922c695a8efe9d0a1119a40422dc8c40a8487662b67ddaea1b329667b",
+    "sha256": "806cc3180abd40801bcb14a290857670f2e1911600334d9846be451f173a7273",
     "sources": 0
   }
 ]

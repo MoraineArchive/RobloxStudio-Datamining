@@ -1,43 +1,43 @@
 {
   "hashes": {
-    "FileManifest.json": "8752ba3262b1a0f95c7258c0bc2c3391e58a785705e828fbb6803d21150a5b4d",
-    "Packages.json": "091c9e79a766ab5af9d35e0639fb55841c84b55dc41ea85f785bd681af0965c5",
-    "metadata.json": "aa71e78843153cffefeb2d88efc8bbc65d70192c08de47c22fc707e19760345a",
-    "version.json": "d770f1015a9884c5938181b174252595a29fff24b4ab30fa75676ab5bb05c0da"
+    "FileManifest.json": "fe1efc57b65eb684812bbcb33c88c591e89bd7418d31a5338b33774244ec88a5",
+    "Packages.json": "5ca51bfff8a89a74435d9d90ed7667ed5c9e89b94251ec764600013703a4734f",
+    "metadata.json": "fa64fa42d61d46e3b3932ca53bc4a5efb3eea3e8af5ab81ff96b94a169c73e04",
+    "version.json": "683b5413a5914959872807029401bcd4cbb94f59a137aa84c905277d83cf8025"
   },
-  "id": "345e2ae5a426feec3840006e22d48024311b85ccbac72d8ebd90c96d7c34220c",
+  "id": "db7dbe865f470ff57b6ca3d83655845fd024f7ea6d115b0d73b01dc172460365",
   "observationMode": "live",
-  "observedAt": "2026-11-17T22:18:16.583Z",
+  "observedAt": "2026-12-01T21:43:09.057Z",
   "provenance": [
     {
       "bytes": 103,
-      "sha256": "65f85f3667888238fd7d7e575550f05a3b08c4fe0a0f2fada59d71855ce605cf",
+      "sha256": "73421cca8f3cde138eabdac9b5bca9a8222bf9576a216c0fd3805ee95b350ff0",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/WindowsStudio64"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 2529,
-      "sha256": "51a8a0004372758ace335304452ba877c547963f3f7a7c8f0b94da78e0aaf39a",
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 2527,
+      "sha256": "4c8c001e29dfc1ce2087db43079d8df5cd0b89020372405c1cea608e50ce5532",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-rbxPkgManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-rbxPkgManifest.txt"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 2238393,
-      "sha256": "2241c50e392d3ecb3271d27d0d907c689ced6a1b7caadac1d295dea62c49dd51",
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 2249906,
+      "sha256": "f6fb2155eedebc505b0f0e8ec5ae4161a3d29615bd5edf0fa892797b0a26b007",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-rbxManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-rbxManifest.txt"
     }
   ],
-  "sequence": 14,
+  "sequence": 15,
   "status": "available",
   "summary": {
     "engineRevision": 1,
-    "guid": "version-8d7a1009c17e4ff8",
-    "manifestFiles": 19343,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
     "packages": 34,
-    "version": "0.748.0.7481526"
+    "version": "0.749.0.7491426"
   },
   "surface": "Build",
   "target": "WindowsStudio64"

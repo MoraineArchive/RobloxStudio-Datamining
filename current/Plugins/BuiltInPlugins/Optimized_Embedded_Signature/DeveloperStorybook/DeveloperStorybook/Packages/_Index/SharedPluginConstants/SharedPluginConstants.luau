@@ -1,10 +1,14 @@
 -- Constants that need to be shared across plugins, but which are not appropriate for DeveloperFramework
+local AnimatedImageImporter = require(script.plugins.AnimatedImageImporter)
 local AssetManager = require(script.plugins.AssetManager)
 
+export type AnimatedImageImporterOpenWithAssetsConfig = AnimatedImageImporter.OpenWithAssetsConfig
 export type AssetManagerOpenFromExternalTriggerConfig = AssetManager.OpenFromExternalTriggerConfig
 export type AssetManagerScopeType = AssetManager.ScopeType
 export type AssetManagerCreatorInventoryItemType = AssetManager.CreatorInventoryItemType
 export type AssetManagerViewType = AssetManager.ViewType
+export type AssetManagerDragPayloadItem = AssetManager.DragPayloadItem
+export type AssetManagerDragPayload = AssetManager.DragPayload
 
 return {
 	SHOW_TOOLBOX_PLUGINS_EVENT = "ShowToolboxPlugins",
@@ -21,4 +25,5 @@ return {
 	TERRAIN = require(script.plugins.Terrain),
 	CONTENT_EDIT = require(script.plugins.ContentEdit),
 	TEXT_DOCUMENT_ASSET_EDITOR = require(script.plugins.TextDocumentAssetEditor),
+	ANIMATED_IMAGE_IMPORTER = AnimatedImageImporter,
 }

@@ -41,6 +41,18 @@ local CreatorInventoryItemType = {
 	Folder = "Folder" :: "Folder",
 }
 
+export type DragPayloadItem = {
+	AssetId: number,
+	VersionNumber: number?,
+	Name: string?,
+	AssetType: CreatorInventoryItemType,
+	IsPackage: boolean?,
+}
+
+export type DragPayload = {
+	Items: { DragPayloadItem },
+}
+
 export type ViewType = "List" | "Grid"
 local ViewType = {
 	List = "List" :: "List",
@@ -69,6 +81,8 @@ local ASSET_MANAGER = {
 	CPC_ID = "CPC::AssetManager",
 	CPC_EVENTS = {
 		IMPORT_ASSET_VERSION = "ImportAssetVersion",
+		-- Asset Manager's "Add to Project", fired in the Edit DataModel for ProjectView to add the assets to its root.
+		ADD_TO_PROJECT = "AddToProject",
 	},
 	MEMSTORAGE_EVENTS = {
 		OPEN_FROM_EXTERNAL_TRIGGER = "OpenAssetManagerFromExternalTrigger",

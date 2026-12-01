@@ -5,10 +5,13 @@ local PackageIndex = script.Parent.Parent.Parent._Index
 
 local Package = require(PackageIndex["SharedPluginConstants"]["SharedPluginConstants"])
 
+export type AnimatedImageImporterOpenWithAssetsConfig = Package.AnimatedImageImporterOpenWithAssetsConfig
 export type AssetManagerOpenFromExternalTriggerConfig = Package.AssetManagerOpenFromExternalTriggerConfig
 export type AssetManagerScopeType = Package.AssetManagerScopeType
 export type AssetManagerCreatorInventoryItemType = Package.AssetManagerCreatorInventoryItemType
 export type AssetManagerViewType = Package.AssetManagerViewType
+export type AssetManagerDragPayloadItem = Package.AssetManagerDragPayloadItem
+export type AssetManagerDragPayload = Package.AssetManagerDragPayload
 
 
 return Package

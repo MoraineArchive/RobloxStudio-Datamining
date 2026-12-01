@@ -8,6 +8,7 @@ local ReactOtter = require(Packages.ReactOtter)
 local ReactRoblox = require(Packages.ReactRoblox)
 local useAnimatedBinding = ReactOtter.useAnimatedBinding
 
+local Backdrop = require(Foundation.Components.Backdrop)
 local CloseAffordance = require(Foundation.Components.CloseAffordance)
 local Constants = require(Foundation.Constants)
 local Image = require(Foundation.Components.Image)
@@ -19,6 +20,7 @@ local DialogSize = require(Foundation.Enums.DialogSize)
 local OnCloseCallbackReason = require(Foundation.Enums.OnCloseCallbackReason)
 local StateLayerAffordance = require(Foundation.Enums.StateLayerAffordance)
 
+local Flags = require(Foundation.Utility.Flags)
 local useScaledValue = require(Foundation.Utility.useScaledValue)
 local useTokens = require(Foundation.Providers.Style.useTokens)
 local withCommonProps = require(Foundation.Utility.withCommonProps)
@@ -42,13 +44,17 @@ type DialogSize = DialogSize.DialogSize
 type OnCloseCallbackReason = OnCloseCallbackReason.OnCloseCallbackReason
 
 export type DialogProps = {
+	-- Called when the dialog requests to close. Receives an optional close reason.
 	onClose: ((reason: OnCloseCallbackReason?) -> ())?,
+	-- Width tier of the dialog. Defaults to the dialog's responsive size.
 	size: DialogSize?,
-	-- **DEPRECATED**: Dialog should always use the overlay portal. Set `disablePortal` to false.
+	-- **DEPRECATED**: Dialog should always use the overlay portal. Set `disablePortal` to false. Still accepted.
 	disablePortal: boolean?,
-	-- **DEPRECATED**: Dialog should always render with a backdrop. Set `hasBackdrop` to true.
+	-- **DEPRECATED**: Dialog should always render with a backdrop. Set `hasBackdrop` to true. Still accepted.
 	hasBackdrop: boolean?,
+	-- Dialog subcomponents such as Title, Content, and Actions.
 	children: React.ReactNode,
+	-- Identifier for the dialog root. Defaults to `--foundation-dialog`.
 	testId: string?,
 } & Types.NativeCallbackProps
 
@@ -104,6 +110,7 @@ local function Dialog(dialogProps: DialogInternalProps)
 		end
 	end)
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	React.useEffect(function()
 		if reducedMotion then
 			setBottomPositionGoal(Otter.instant(0) :: Otter.Goal<any>)
@@ -119,6 +126,7 @@ local function Dialog(dialogProps: DialogInternalProps)
 		end
 	end, {})
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	local closeDialog = React.useCallback(function(reason: OnCloseCallbackReason?)
 		if closing.current then
 			return
@@ -168,18 +176,27 @@ local function Dialog(dialogProps: DialogInternalProps)
 		tag = variants.container.tag,
 		ZIndex = 2,
 	}, {
-		Shadow = React.createElement(Image, {
-			Image = SHADOW_IMAGE,
-			Size = dialogSizeBinding:map(function(size: Vector2): UDim2
-				return UDim2.fromOffset(size.X + SHADOW_SIZE * 2, size.Y + SHADOW_SIZE * 2)
-			end),
-			slice = {
-				center = Rect.new(SHADOW_SIZE, SHADOW_SIZE, SHADOW_SIZE, SHADOW_SIZE),
-				scale = 2,
-			},
-			imageStyle = variants.shadow.imageStyle,
-			testId = `{props.testId}--shadow`,
-		}),
+		Shadow = if Flags.FoundationDialogOverlayShadow
+			then React.createElement(View, {
+				-- lute-lint-ignore(mixedTagStrings) UIBLOX-5675
+				tag = "shadow-overlay-300 radius-large",
+				Size = dialogSizeBinding:map(function(size: Vector2): UDim2
+					return UDim2.fromOffset(size.X, size.Y)
+				end),
+				testId = `{props.testId}--shadow`,
+			})
+			else React.createElement(Image, {
+				Image = SHADOW_IMAGE,
+				Size = dialogSizeBinding:map(function(size: Vector2): UDim2
+					return UDim2.fromOffset(size.X + SHADOW_SIZE * 2, size.Y + SHADOW_SIZE * 2)
+				end),
+				slice = {
+					center = Rect.new(SHADOW_SIZE, SHADOW_SIZE, SHADOW_SIZE, SHADOW_SIZE),
+					scale = 2,
+				},
+				imageStyle = variants.shadow.imageStyle,
+				testId = `{props.testId}--shadow`,
+			}),
 	})
 
 	local DialogNode = React.createElement(View, {
@@ -234,36 +251,51 @@ local function Dialog(dialogProps: DialogInternalProps)
 		testId = `{props.testId}--container`,
 	}, {
 		Backdrop = if props.hasBackdrop
-			then React.createElement(View, {
-				tag = "position-center-center anchor-center-center",
-				Size = UDim2.fromScale(2, 2),
-				stateLayer = {
-					affordance = StateLayerAffordance.None,
-				},
-				onActivated = function()
-					if props.onClose then
-						if closeDialog and not reducedMotion then
-							closeDialog(OnCloseCallbackReason.BackdropClick :: OnCloseCallbackReason)
-						else
-							props.onClose(OnCloseCallbackReason.BackdropClick)
+			then if Flags.FoundationDialogInternalBackdrop
+				then React.createElement(Backdrop, {
+					transparency = if reducedMotion then nil else backdropTransparency,
+					onActivated = function()
+						if props.onClose then
+							if closeDialog and not reducedMotion then
+								closeDialog(OnCloseCallbackReason.BackdropClick :: OnCloseCallbackReason)
+							else
+								props.onClose(OnCloseCallbackReason.BackdropClick)
+							end
 						end
-					end
-				end,
-				backgroundStyle = if not reducedMotion and backdropTransparency
-					then backdropTransparency:map(function(value: number)
-						return {
-							Color3 = variants.backdrop.backgroundStyle.Color3,
-							Transparency = math.lerp(
-								variants.backdrop.backgroundStyle.Transparency :: number,
-								1,
-								value
-							),
-						}
-					end)
-					else variants.backdrop.backgroundStyle,
-				ZIndex = 2,
-				testId = `{props.testId}--backdrop`,
-			})
+					end,
+					ZIndex = 2,
+					testId = `{props.testId}--backdrop`,
+				})
+				else React.createElement(View, {
+					tag = "position-center-center anchor-center-center",
+					Size = UDim2.fromScale(2, 2),
+					stateLayer = {
+						affordance = StateLayerAffordance.None,
+					},
+					onActivated = function()
+						if props.onClose then
+							if closeDialog and not reducedMotion then
+								closeDialog(OnCloseCallbackReason.BackdropClick :: OnCloseCallbackReason)
+							else
+								props.onClose(OnCloseCallbackReason.BackdropClick)
+							end
+						end
+					end,
+					backgroundStyle = if not reducedMotion and backdropTransparency
+						then backdropTransparency:map(function(value: number)
+							return {
+								Color3 = variants.backdrop.backgroundStyle.Color3,
+								Transparency = math.lerp(
+									variants.backdrop.backgroundStyle.Transparency :: number,
+									1,
+									value
+								),
+							}
+						end)
+						else variants.backdrop.backgroundStyle,
+					ZIndex = 2,
+					testId = `{props.testId}--backdrop`,
+				})
 			else nil,
 		DialogContentWrapper = React.createElement(
 			View,
@@ -275,20 +307,38 @@ local function Dialog(dialogProps: DialogInternalProps)
 					end)
 					else nil,
 				sizeConstraint = if not reducedMotion
-					then { MaxSize = Vector2.new(maxWidth + SHADOW_SIZE * 2, math.huge) }
+					then {
+						MaxSize = Vector2.new(
+							maxWidth
+								+ (
+									if Flags.FoundationDialogOverlayShadow
+										then tokens.Size.Size_1400 * 2
+										else SHADOW_SIZE * 2
+								),
+							math.huge
+						),
+					}
 					else nil,
+				testId = `{props.testId}--content-wrapper`,
 				tag = {
 					["anchor-center-center size-full"] = not reducedMotion,
 					["size-full"] = reducedMotion,
 				},
 				ZIndex = 2,
-				GroupTransparency = if not reducedMotion
-						and animating
-						and bottomPosition
-					then bottomPosition:map(function(value: number)
-						return value / animationOffset
-					end)
-					else nil,
+				-- Swapping CanvasGroup for Frame remounts the overlay shadow, which reads as a flicker.
+				GroupTransparency = if Flags.FoundationDialogOverlayShadow
+					then if not reducedMotion and bottomPosition
+						then bottomPosition:map(function(value: number)
+							return value / animationOffset
+						end)
+						else nil
+					else if not reducedMotion
+							and animating
+							and bottomPosition
+						then bottomPosition:map(function(value: number)
+							return value / animationOffset
+						end)
+						else nil,
 			},
 			if reducedMotion
 				then {

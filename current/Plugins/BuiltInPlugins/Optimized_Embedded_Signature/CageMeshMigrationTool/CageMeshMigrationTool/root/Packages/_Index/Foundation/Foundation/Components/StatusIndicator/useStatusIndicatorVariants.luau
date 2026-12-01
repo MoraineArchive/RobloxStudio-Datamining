@@ -1,7 +1,5 @@
 local Foundation = script:FindFirstAncestor("Foundation")
 
-local Flags = require(Foundation.Utility.Flags)
-
 local StatusIndicatorSize = require(Foundation.Enums.StatusIndicatorSize)
 type StatusIndicatorSize = StatusIndicatorSize.StatusIndicatorSize
 local StatusIndicatorVariant = require(Foundation.Enums.StatusIndicatorVariant)
@@ -21,13 +19,15 @@ local Tokens = require(Foundation.Providers.Style.Tokens)
 type Tokens = Tokens.Tokens
 
 local VariantsContext = require(Foundation.Providers.Style.VariantsContext)
-local isDevMode = _G.__DEV__ == true
+local devAssert = require(Foundation.Utility.devAssert)
 
 local Constants = require(Foundation.Constants)
+local getStatusIndicatorMaskWidth = require(script.Parent.getStatusIndicatorMaskWidth)
+local getStatusIndicatorSize = require(script.Parent.getStatusIndicatorSize)
 
 type StatusIndicatorVariantProps = {
 	container: { tag: string, backgroundStyle: ColorStyleValue?, size: UDim2? }, -- only populated if bg tag is non-compliant },
-	content: { tag: string, style: ColorStyleValue?, font: Font, typography: { FontSize: number, LineHeight: number }? },
+	content: { tag: string, style: ColorStyleValue?, font: Font, typography: { FontSize: number, LineHeight: number } },
 	ring: { tag: string, size: UDim2? }?,
 	stroke: Types.Stroke?,
 }
@@ -41,8 +41,9 @@ function variantsFactory(tokens: Tokens)
 			tag = "auto-xy text-align-x-left",
 			-- To-Do: Use tag for font when BuilderSansSemiBold is supported as token / tag
 			font = BuilderSansSemiBold,
+			typography = tokens.Typography.LabelSmall,
 		},
-		stroke = if Flags.FoundationStatusIndicatorDesignUpdate then { Thickness = tokens.Stroke.Thicker } else nil,
+		stroke = { Thickness = getStatusIndicatorMaskWidth(tokens) },
 	}
 
 	local variants: { [StatusIndicatorVariant]: VariantProps } = {
@@ -113,9 +114,7 @@ function variantsFactory(tokens: Tokens)
 	local hasValue: { [boolean]: any } = {
 		[true] = {
 			container = {
-				tag = if Flags.FoundationStatusIndicatorDesignUpdate
-					then "row align-x-center align-y-center auto-x padding-xsmall"
-					else "row align-x-center align-y-center size-400-400 auto-x padding-xsmall",
+				tag = "row align-x-center align-y-center auto-x padding-xsmall",
 			},
 		},
 	}
@@ -138,46 +137,48 @@ function variantsFactory(tokens: Tokens)
 		},
 	}
 
+	local function squareSize(size: StatusIndicatorSize, isNumeric: boolean, ratio: number?): UDim2
+		local diameter = getStatusIndicatorSize(tokens, size, isNumeric) * (ratio or 1)
+		return UDim2.fromOffset(diameter, diameter)
+	end
+
 	local sizes: { [StatusIndicatorSize]: VariantProps } = {
+		[StatusIndicatorSize.XXSmall] = {
+			container = { size = squareSize(StatusIndicatorSize.XXSmall, false) },
+			ring = { size = squareSize(StatusIndicatorSize.XXSmall, false, 0.5) },
+		},
 		[StatusIndicatorSize.XSmall] = {
-			container = { size = UDim2.fromOffset(tokens.Size.Size_150, tokens.Size.Size_150) },
-			ring = { size = UDim2.fromOffset(tokens.Size.Size_150 / 2, tokens.Size.Size_150 / 2) },
-			stroke = if Flags.FoundationStatusIndicatorDesignUpdate
-				then nil
-				else { Thickness = tokens.Stroke.Standard },
+			container = { size = squareSize(StatusIndicatorSize.XSmall, false) },
+			ring = { size = squareSize(StatusIndicatorSize.XSmall, false, 0.5) },
 		},
 		[StatusIndicatorSize.Small] = {
-			container = { size = UDim2.fromOffset(tokens.Size.Size_200, tokens.Size.Size_200) },
-			ring = { size = UDim2.fromOffset(tokens.Size.Size_200 / 2, tokens.Size.Size_200 / 2) },
-			stroke = if Flags.FoundationStatusIndicatorDesignUpdate then nil else { Thickness = tokens.Size.Size_50 },
+			container = { size = squareSize(StatusIndicatorSize.Small, false) },
+			ring = { size = squareSize(StatusIndicatorSize.Small, false, 0.5) },
 		},
 		[StatusIndicatorSize.Medium] = {
-			container = { size = UDim2.fromOffset(tokens.Size.Size_250, tokens.Size.Size_250) },
-			ring = { size = UDim2.fromOffset(tokens.Size.Size_250 / 2, tokens.Size.Size_250 / 2) },
-			stroke = if Flags.FoundationStatusIndicatorDesignUpdate then nil else { Thickness = tokens.Size.Size_50 },
+			container = { size = squareSize(StatusIndicatorSize.Medium, false) },
+			ring = { size = squareSize(StatusIndicatorSize.Medium, false, 0.5) },
 		},
 		[StatusIndicatorSize.Large] = {
-			container = { size = UDim2.fromOffset(tokens.Size.Size_500, tokens.Size.Size_500) },
-			ring = { size = UDim2.fromOffset(tokens.Size.Size_500 / 2, tokens.Size.Size_500 / 2) },
-			stroke = { Thickness = tokens.Stroke.Thicker },
+			container = { size = squareSize(StatusIndicatorSize.Large, false) },
+			ring = { size = squareSize(StatusIndicatorSize.Large, false, 0.5) },
 		},
 		[StatusIndicatorSize.Pictogram] = {
-			container = { size = UDim2.fromOffset(tokens.Size.Size_500, tokens.Size.Size_500) },
-			ring = { size = UDim2.fromOffset(tokens.Size.Size_500 / 2, tokens.Size.Size_500 / 2) },
-			stroke = { Thickness = tokens.Stroke.Thicker },
+			container = { size = squareSize(StatusIndicatorSize.Pictogram, false) },
+			ring = { size = squareSize(StatusIndicatorSize.Pictogram, false, 0.5) },
 		},
 	}
 
 	local numericDefault = {
-		container = { size = UDim2.fromOffset(tokens.Size.Size_400, tokens.Size.Size_400) },
-		content = { typography = tokens.Typography.LabelSmall },
+		container = { size = squareSize(StatusIndicatorSize.Small, true) },
 	}
 	local numericLarge = {
-		container = { size = UDim2.fromOffset(tokens.Size.Size_500, tokens.Size.Size_500) },
+		container = { size = squareSize(StatusIndicatorSize.Large, true) },
 		content = { typography = tokens.Typography.LabelMedium },
 	}
 
 	local numericSizes: { [StatusIndicatorSize]: VariantProps } = {
+		[StatusIndicatorSize.XXSmall] = numericDefault,
 		[StatusIndicatorSize.XSmall] = numericDefault,
 		[StatusIndicatorSize.Small] = numericDefault,
 		[StatusIndicatorSize.Medium] = numericDefault,
@@ -191,7 +192,7 @@ function variantsFactory(tokens: Tokens)
 		hasValue = hasValue,
 		shape = shape,
 		sizes = sizes,
-		numericSizes = if Flags.FoundationStatusIndicatorDesignUpdate then numericSizes else nil :: never,
+		numericSizes = numericSizes,
 	}
 end
 
@@ -203,14 +204,14 @@ return function(
 	size: StatusIndicatorSize,
 	mask: Types.ColorStyle?
 ): StatusIndicatorVariantProps
-	if isDevMode then
-		if variant == StatusIndicatorVariant.Contrast_Experiment then
-			error("Contrast is not a supported StatusIndicator variant.")
-		end
-		if variant == StatusIndicatorVariant.Alert and hasValue then
-			error("Alert is not a supported numeric StatusIndicator variant.")
-		end
-	end
+	devAssert(
+		variant ~= StatusIndicatorVariant.Contrast_Experiment,
+		"Contrast is not a supported StatusIndicator variant."
+	)
+	devAssert(
+		not (variant == StatusIndicatorVariant.Alert and hasValue),
+		"Alert is not a supported numeric StatusIndicator variant."
+	)
 
 	local commonMask = if mask
 		then {
@@ -228,10 +229,7 @@ return function(
 		props.variants[variant],
 		props.hasValue[hasValue],
 		props.shape[shape],
-		if Flags.FoundationStatusIndicatorDesignUpdate
-			then if hasValue then props.numericSizes[size] else props.sizes[size]
-			elseif not hasValue then props.sizes[size]
-			else {},
+		if hasValue then props.numericSizes[size] else props.sizes[size],
 		commonMask
 	)
 end

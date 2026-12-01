@@ -62,14 +62,17 @@ local ChipGroupVariant = require(script.Enums.ChipGroupVariant)
 local ChipSize = require(script.Enums.ChipSize)
 local ChipVariant = require(script.Enums.ChipVariant)
 local ColorMode = require(script.Enums.ColorMode)
+local ColorSliderType = require(script.Enums.ColorSliderType)
 local ControlState = require(script.Enums.ControlState)
 local CursorType = require(script.Enums.CursorType)
+local DataSliderAccessoryPlacement = require(script.Enums.DataSliderAccessoryPlacement)
 local DateTimePickerVariant = require(script.Enums.DateTimePickerVariant)
 local Device = require(script.Enums.Device)
 local DialogSize = require(script.Enums.DialogSize)
 local DividerVariant = require(script.Enums.DividerVariant)
 local FillBehavior = require(script.Enums.FillBehavior)
 local FontName = require(script.Enums.FontName)
+local IconButtonIndicatorType = require(script.Enums.IconButtonIndicatorType)
 local IconName = BuilderIcons.Icon
 local IconPosition = require(script.Enums.IconPosition)
 local IconSize = require(script.Enums.IconSize)
@@ -83,6 +86,7 @@ local LinkVariant = require(script.Enums.LinkVariant)
 local ListItemInputType = require(script.Enums.ListItemInputType)
 local MediaAspectRatio = require(script.Enums.MediaAspectRatio)
 local MediaOrientation = require(script.Enums.MediaOrientation)
+local MetadataSize = require(script.Enums.MetadataSize)
 local NumberInputControlsVariant = require(script.Enums.NumberInputControlsVariant)
 local OnChangeCallbackReason = require(script.Enums.OnChangeCallbackReason)
 local OnCloseCallbackReason = require(script.Enums.OnCloseCallbackReason)
@@ -97,6 +101,7 @@ local ProgressShape = require(script.Enums.ProgressShape)
 local ProgressSize = require(script.Enums.ProgressSize)
 local Radius = require(script.Enums.Radius)
 local RatingValue = require(script.Enums.RatingValue)
+local ScrollBarVisibility = require(script.Enums.ScrollBarVisibility)
 local ScrubBehavior = require(script.Enums.ScrubBehavior)
 local SearchInputShape = require(script.Enums.SearchInputShape)
 local SegmentedControlVariant = require(script.Enums.SegmentedControlVariant)
@@ -112,6 +117,8 @@ local StatusBadgeVariant = require(script.Enums.StatusBadgeVariant)
 local StatusIndicatorShape = require(script.Enums.StatusIndicatorShape)
 local StatusIndicatorSize = require(script.Enums.StatusIndicatorSize)
 local StatusIndicatorVariant = require(script.Enums.StatusIndicatorVariant)
+local SwipeBehavior = require(script.Enums.SwipeBehavior)
+local TextOverflow = require(script.Enums.TextOverflow)
 -- **DEPRECATED**: Theme is deprecated. Use ColorMode instead.
 local Theme = require(script.Enums.Theme)
 local ThemeName = require(script.Enums.ThemeName)
@@ -144,14 +151,17 @@ export type ChipGroupVariant = ChipGroupVariant.ChipGroupVariant
 export type ChipSize = ChipSize.ChipSize
 export type ChipVariant = ChipVariant.ChipVariant
 export type ColorMode = ColorMode.ColorMode
+export type ColorSliderType = ColorSliderType.ColorSliderType
 export type ControlState = ControlState.ControlState
 export type CursorType = CursorType.CursorType
+export type DataSliderAccessoryPlacement = DataSliderAccessoryPlacement.DataSliderAccessoryPlacement
 export type DateTimePickerVariant = DateTimePickerVariant.DateTimePickerVariant
 export type Device = Device.Device
 export type DialogSize = DialogSize.DialogSize
 export type DividerVariant = DividerVariant.DividerVariant
 export type FillBehavior = FillBehavior.FillBehavior
 export type FontName = FontName.FontName
+export type IconButtonIndicatorType = IconButtonIndicatorType.IconButtonIndicatorType
 export type IconName = BuilderIcons.Icon
 export type IconPosition = IconPosition.IconPosition
 export type IconSize = IconSize.IconSize
@@ -165,6 +175,7 @@ export type LinkVariant = LinkVariant.LinkVariant
 export type ListItemInputType = ListItemInputType.ListItemInputType
 export type MediaAspectRatio = MediaAspectRatio.MediaAspectRatio
 export type MediaOrientation = MediaOrientation.MediaOrientation
+export type MetadataSize = MetadataSize.MetadataSize
 export type NumberInputControlsVariant = NumberInputControlsVariant.NumberInputControlsVariant
 export type ScrubBehavior = ScrubBehavior.ScrubBehavior
 export type OnChangeCallbackReason = OnChangeCallbackReason.OnChangeCallbackReason
@@ -180,6 +191,7 @@ export type ProgressShape = ProgressShape.ProgressShape
 export type ProgressSize = ProgressSize.ProgressSize
 export type RatingValue = RatingValue.RatingValue
 export type Radius = Radius.Radius
+export type ScrollBarVisibility = ScrollBarVisibility.ScrollBarVisibility
 export type SearchInputShape = SearchInputShape.SearchInputShape
 export type SegmentedControlVariant = SegmentedControlVariant.SegmentedControlVariant
 export type ShortcutSeparator = ShortcutSeparator.ShortcutSeparator
@@ -194,6 +206,8 @@ export type StatusBadgeVariant = StatusBadgeVariant.StatusBadgeVariant
 export type StatusIndicatorShape = StatusIndicatorShape.StatusIndicatorShape
 export type StatusIndicatorSize = StatusIndicatorSize.StatusIndicatorSize
 export type StatusIndicatorVariant = StatusIndicatorVariant.StatusIndicatorVariant
+export type SwipeBehavior = SwipeBehavior.SwipeBehavior
+export type TextOverflow = TextOverflow.TextOverflow
 -- **DEPRECATED**: Theme is deprecated. Use ColorMode instead.
 export type Theme = Theme.Theme
 export type ThemeName = ThemeName.ThemeName
@@ -275,6 +289,13 @@ export type ChipGroupItem = ChipGroup.ChipGroupItem
 local ColorPicker = require(script.Components.ColorPicker)
 export type ColorPickerProps = ColorPicker.ColorPickerProps
 
+local ColorSlider = require(script.Components.ColorSlider)
+export type ColorSliderProps = ColorSlider.ColorSliderProps
+
+local DataSlider = require(script.Components.DataSlider)
+export type DataSliderProps = DataSlider.DataSliderProps
+export type DataSliderAccessory = DataSlider.DataSliderAccessory
+
 local Dialog = require(script.Components.Dialog)
 export type DialogProps = Dialog.DialogProps
 export type DialogActionsProps = Dialog.DialogActionsProps
@@ -313,11 +334,15 @@ export type EmptyProps = Empty.EmptyProps
 local FeedbackAlert = require(script.Components.FeedbackAlert)
 export type FeedbackAlertProps = FeedbackAlert.FeedbackAlertProps
 
+local FloatingBanner = require(script.Components.FloatingBanner)
+export type FloatingBannerProps = FloatingBanner.FloatingBannerProps
+
 local Icon = require(script.Components.Icon)
 export type IconProps = Icon.IconProps
 
 local IconButton = require(script.Components.IconButton)
 export type IconButtonProps = IconButton.IconButtonProps
+export type IconButtonIndicator = IconButton.IconButtonIndicator
 
 local Image = require(script.Components.Image)
 export type ImageProps = Image.ImageProps
@@ -327,6 +352,9 @@ export type InputChipProps = InputChip.InputChipProps
 
 local InputLabel = require(script.Components.InputLabel)
 export type InputLabelProps = InputLabel.InputLabelProps
+
+local InputSlider = require(script.Components.InputSlider)
+export type InputSliderProps = InputSlider.InputSliderProps
 
 -- **DEPRECATED**: KeyLabel is deprecated. Use Shortcut instead.
 local KeyLabel = require(script.Components.KeyLabel)
@@ -351,10 +379,26 @@ export type MediaProps = Media.MediaProps
 export type MediaContent = Media.MediaContent
 export type MediaImage = Media.MediaImage
 
+local Metadata = require(script.Components.Metadata)
+export type MetadataProps = Metadata.MetadataProps
+export type MetadataAccessory = Metadata.MetadataAccessory
+export type MetadataItem = Metadata.MetadataItem
+
 local Menu = require(script.Components.Menu)
 export type MenuProps = Menu.MenuProps
 export type MenuItem = Menu.MenuItem
 export type MenuItems = Menu.MenuItems
+
+local NavigationBar = require(script.Components.NavigationBar)
+export type NavigationBarProps = NavigationBar.NavigationBarProps
+export type NavigationBarItem = NavigationBar.NavigationBarItem
+
+local NavigationDrawer = require(script.Components.NavigationDrawer)
+export type NavigationDrawerProps = NavigationDrawer.NavigationDrawerProps
+
+local NavigationRail = require(script.Components.NavigationRail)
+export type NavigationRailProps = NavigationRail.NavigationRailProps
+export type NavigationRailItem = NavigationRail.NavigationRailItem
 
 local NumberInput = require(script.Components.NumberInput)
 export type NumberInputProps = NumberInput.NumberInputProps
@@ -409,9 +453,13 @@ export type SkeletonProps = Skeleton.SkeletonProps
 local Slider = require(script.Components.Slider)
 export type SliderProps = Slider.SliderProps
 
-local Snackbar = require(script.Components.Snackbar)
-export type SnackbarProps = Snackbar.SnackbarProps
-export type SnackbarAction = Snackbar.SnackbarAction
+local Snackbar_DEPRECATED = require(script.Components.Snackbar_DEPRECATED)
+export type SnackbarProps_DEPRECATED = Snackbar_DEPRECATED.SnackbarProps_DEPRECATED
+export type SnackbarAction_DEPRECATED = Snackbar_DEPRECATED.SnackbarAction_DEPRECATED
+-- **DEPRECATED**: SnackbarProps is deprecated. Use SnackbarProps_DEPRECATED instead.
+export type SnackbarProps = SnackbarProps_DEPRECATED
+-- **DEPRECATED**: SnackbarAction is deprecated. Use SnackbarAction_DEPRECATED instead.
+export type SnackbarAction = SnackbarAction_DEPRECATED
 
 local StatusBadge = require(script.Components.StatusBadge)
 export type StatusBadgeProps = StatusBadge.StatusBadgeProps
@@ -432,6 +480,7 @@ export type SystemBannerProps = SystemBanner.SystemBannerProps
 local Tabs = require(script.Components.Tabs)
 export type TabsProps = Tabs.TabsProps
 export type TabItem = Tabs.TabItem
+export type TabsAccessory = Tabs.TabsAccessory
 
 local Text = require(script.Components.Text)
 export type TextProps = Text.TextProps
@@ -442,6 +491,13 @@ export type TextAreaProps = TextArea.TextAreaProps
 local TextInput = require(script.Components.TextInput)
 export type TextInputProps = TextInput.TextInputProps
 export type TextInputRef = Types.TextInputRef
+
+local TileIcon = require(script.Components.TileIcon)
+export type TileIconProps = TileIcon.TileIconProps
+export type TileIconIndicator = TileIcon.TileIconIndicator
+
+local TilePlayer = require(script.Components.TilePlayer)
+export type TilePlayerProps = TilePlayer.TilePlayerProps
 
 local Toggle = require(script.Components.Toggle)
 export type ToggleProps = Toggle.ToggleProps
@@ -480,6 +536,8 @@ local Foundation = strict({
 	ChipGroup = ChipGroup,
 	Coachmark = Coachmark,
 	ColorPicker = ColorPicker,
+	ColorSlider = ColorSlider,
+	DataSlider = DataSlider,
 	DateTimePicker = DateTimePicker,
 	Dialog = Dialog,
 	Divider = Divider,
@@ -489,11 +547,13 @@ local Foundation = strict({
 	HeaderBar = HeaderBar,
 	Empty = Empty,
 	FeedbackAlert = FeedbackAlert,
+	FloatingBanner = FloatingBanner,
 	Icon = Icon,
 	IconButton = IconButton,
 	Image = Image,
 	InputChip = InputChip,
 	InputLabel = InputLabel,
+	InputSlider = InputSlider,
 	-- **DEPRECATED**: KeyLabel is deprecated. Use Shortcut instead.
 	KeyLabel = KeyLabel,
 	Knob = Knob,
@@ -501,7 +561,11 @@ local Foundation = strict({
 	List = List,
 	Loading = Loading,
 	Media = Media,
+	Metadata = Metadata,
 	Menu = Menu,
+	NavigationBar = NavigationBar,
+	NavigationDrawer = NavigationDrawer,
+	NavigationRail = NavigationRail,
 	NumberInput = NumberInput,
 	OptionSelectorGroup = OptionSelectorGroup,
 	Pagination = Pagination,
@@ -517,7 +581,7 @@ local Foundation = strict({
 	Shortcut = Shortcut,
 	Skeleton = Skeleton,
 	Slider = Slider,
-	Snackbar = Snackbar,
+	Snackbar_DEPRECATED = Snackbar_DEPRECATED,
 	StatusBadge = StatusBadge,
 	StatusIndicator = StatusIndicator,
 	Stepper = Stepper,
@@ -526,6 +590,8 @@ local Foundation = strict({
 	Text = Text,
 	TextArea = TextArea,
 	TextInput = TextInput,
+	TileIcon = TileIcon,
+	TilePlayer = TilePlayer,
 	Toggle = Toggle,
 	ToggleGroup = ToggleGroup,
 	Tooltip = Tooltip,
@@ -548,6 +614,7 @@ local Foundation = strict({
 		useDefaultTags = require(script.Utility.useDefaultTags),
 		useDialogNavigation = require(script.Components.Dialog.useDialogNavigation),
 		useSheetNavigation = require(script.Components.Sheet.useSheetNavigation),
+		useHeaderBarHeight = require(script.Components.HeaderBar.useHeaderBarHeight),
 		useIconSize = require(script.Utility.useIconSize),
 		useMeasurableRef = require(script.Components.Popover.useMeasurableRef),
 		useOverlay = require(script.Providers.Overlay.useOverlay),
@@ -596,7 +663,9 @@ local Foundation = strict({
 		ChipSize = ChipSize,
 		ChipVariant = ChipVariant,
 		ColorMode = ColorMode,
+		ColorSliderType = ColorSliderType,
 		CursorType = CursorType,
+		DataSliderAccessoryPlacement = DataSliderAccessoryPlacement,
 		DateTimePickerVariant = DateTimePickerVariant,
 		Device = Device,
 		DialogSize = DialogSize,
@@ -605,6 +674,7 @@ local Foundation = strict({
 		DividerVariant = DividerVariant,
 		FillBehavior = FillBehavior,
 		FontName = FontName,
+		IconButtonIndicatorType = IconButtonIndicatorType,
 		IconName = IconName,
 		IconPosition = IconPosition,
 		IconSize = IconSize,
@@ -618,6 +688,7 @@ local Foundation = strict({
 		ListItemInputType = ListItemInputType,
 		MediaAspectRatio = MediaAspectRatio,
 		MediaOrientation = MediaOrientation,
+		MetadataSize = MetadataSize,
 		NumberInputControlsVariant = NumberInputControlsVariant,
 		ScrubBehavior = ScrubBehavior,
 		OnChangeCallbackReason = OnChangeCallbackReason,
@@ -637,8 +708,7 @@ local Foundation = strict({
 		SegmentedControlVariant = SegmentedControlVariant,
 		ShortcutSeparator = ShortcutSeparator,
 		ShortcutVariant = ShortcutVariant,
-		-- **DEPRECATED**: ScrollBarVisibility is deprecated. Use Visibility instead.
-		ScrollBarVisibility = require(script.Enums.Visibility),
+		ScrollBarVisibility = ScrollBarVisibility,
 		SliderType = SliderType,
 		SliderVariant = SliderVariant,
 		StateLayerAffordance = StateLayerAffordance,
@@ -649,6 +719,8 @@ local Foundation = strict({
 		StatusIndicatorShape = StatusIndicatorShape,
 		StatusIndicatorSize = StatusIndicatorSize,
 		StatusIndicatorVariant = StatusIndicatorVariant,
+		SwipeBehavior = SwipeBehavior,
+		TextOverflow = TextOverflow,
 		-- **DEPRECATED**: Theme is deprecated. Use ColorMode instead.
 		Theme = Theme,
 		ThemeName = ThemeName,

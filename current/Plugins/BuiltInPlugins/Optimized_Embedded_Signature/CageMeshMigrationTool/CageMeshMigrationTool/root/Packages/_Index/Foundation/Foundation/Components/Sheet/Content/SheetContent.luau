@@ -28,11 +28,14 @@ local function getMaxCanvasPositionY(rbx: ScrollingFrame): number
 end
 
 export type SheetContentProps = {
+	-- When true, content extends edge-to-edge without horizontal inset.
 	isContentFullBleed: boolean?,
 	-- Anchors content to the bottom edge, like a chat log: content starts scrolled to the end and follows new content while scrolled to the end.
 	-- In a bottom sheet with multiple snap points, lower snap points hide the top of the content instead of the bottom.
 	isReversed: boolean?,
+	-- Ref forwarded to the inner ScrollingFrame.
 	scrollingFrameRef: React.Ref<ScrollingFrame>?,
+	-- Body content of the sheet.
 	children: React.ReactNode,
 } & Types.SelectionProps
 
@@ -64,35 +67,26 @@ local function SheetContent(props: SheetContentProps, ref: React.Ref<GuiObject>?
 		"SheetContent must be used within a Sheet"
 	)
 
-	local isReversed = if Flags.FoundationSheetReversedContent then props.isReversed == true else false
+	local isReversed = props.isReversed == true
 	local contentRevealOffset = if isReversed then sheet.contentRevealOffset else nil
-	if Flags.FoundationSheetReversedContent then
-		devAssert(
-			not (isReversed and hasFullBleed),
-			"Sheet.Content with isReversed=true is unsupported when used with Sheet.FullBleed"
-		)
-	end
-
-	if Flags.FoundationSheetReversedContent then
-		local setIsContentReversed = sheet.setIsContentReversed
-		React.useLayoutEffect(function(): (() -> ())?
-			if not isReversed or not setIsContentReversed then
-				return nil
-			end
-			setIsContentReversed(true)
-			return function()
-				setIsContentReversed(false)
-			end
-		end, { isReversed, setIsContentReversed } :: { unknown })
-	end
+	devAssert(
+		not (isReversed and hasFullBleed),
+		"Sheet.Content with isReversed=true is unsupported when used with Sheet.FullBleed"
+	)
+	local setIsContentReversed = sheet.setIsContentReversed
+	React.useLayoutEffect(function(): (() -> ())?
+		if not isReversed or not setIsContentReversed then
+			return nil
+		end
+		setIsContentReversed(true)
+		return function()
+			setIsContentReversed(false)
+		end
+	end, { isReversed, setIsContentReversed } :: { unknown })
 
 	local hasOverflowY, setHasOverflowY = React.useBinding(false)
-	local isAtEnd = if Flags.FoundationSheetReversedContent then React.useRef(true) else nil :: never
-	local windowSizeY: React.Binding<number> = nil :: never
-	local setWindowSizeY: (number) -> () = nil :: never
-	if Flags.FoundationSheetReversedContent then
-		windowSizeY, setWindowSizeY = React.useBinding(0)
-	end
+	local isAtEnd = React.useRef(true)
+	local windowSizeY, setWindowSizeY = React.useBinding(0)
 
 	local updateScrollState = React.useCallback(function(rbx: ScrollingFrame)
 		if isReversed and isAtEnd.current then
@@ -137,6 +131,7 @@ local function SheetContent(props: SheetContentProps, ref: React.Ref<GuiObject>?
 	local isBottomSheet = sheetType == SheetType.Bottom
 
 	local horizontalPadding = if props.isContentFullBleed then nil else UDim.new(0, tokens.Padding.Small)
+	local isScrollBarAtEdge = sheetType == SheetType.Side and not props.isContentFullBleed
 
 	local isSelectableEnabled = if props.Selectable == nil then true else props.Selectable
 	local selectable = if hasOverflowY
@@ -176,9 +171,17 @@ local function SheetContent(props: SheetContentProps, ref: React.Ref<GuiObject>?
 		onAbsoluteSizeChanged = updateScrollViewCanvasSize,
 		Position = reversedContentPosition,
 		Size = reversedContentSize,
+		padding = if Flags.FoundationSideSheetInternalDrawer and isScrollBarAtEdge
+			then {
+				left = UDim.new(0, tokens.Padding.Medium),
+				right = UDim.new(0, tokens.Padding.Medium + tokens.Padding.Small),
+			}
+			else nil,
 		tag = {
 			["col align-x-center gap-medium size-full-0 auto-y"] = true,
-			["padding-x-medium"] = not props.isContentFullBleed,
+			["padding-x-medium"] = if Flags.FoundationSideSheetInternalDrawer
+				then not props.isContentFullBleed and not isScrollBarAtEdge
+				else not props.isContentFullBleed,
 			["align-y-bottom"] = isReversed :: boolean,
 		},
 	}, {
@@ -233,7 +236,7 @@ local function SheetContent(props: SheetContentProps, ref: React.Ref<GuiObject>?
 				end)
 				else UDim.new(0, tokens.Padding.Small),
 			left = horizontalPadding,
-			right = horizontalPadding,
+			right = if Flags.FoundationSideSheetInternalDrawer and isScrollBarAtEdge then nil else horizontalPadding,
 		},
 		ClipsDescendants = if isBottomSheet then hasHeader else true,
 		onCanvasPositionChanged = function(rbx: ScrollingFrame)

@@ -2,81 +2,81 @@
   "observationMode": "live",
   "provenance": [
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 307051,
       "derivedFrom": "content-configs.zip",
-      "sha256": "e3d515573338c760fd32353a4397f18f4723bfb3dd2a2bc33dec4962bfa2091c",
+      "sha256": "d91ffae3f5b3f86cf307dd1494592357c1e3206403f16dad08a5b792287a8c80",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-content-configs.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-content-configs.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 620166,
       "derivedFrom": "content-models.zip",
       "sha256": "bd9d84b18399042e0478ccdc989081d48a82279a498b36efaa197a317e01df76",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-content-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-content-models.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 650142,
       "derivedFrom": "content-qt_translations.zip",
       "sha256": "66526e43d2c9c9a18141ac2d41a0629fec1f11a21ebd6a12a9997f33b0fcc8ff",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-content-qt_translations.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-content-qt_translations.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 9788442,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 9541936,
       "derivedFrom": "extracontent-luapackages.zip",
-      "sha256": "a9e56494d74ab24df0e71c61c7ca7acbc46207633059022271fdd356cd736e51",
+      "sha256": "1dabaa55a8511bc33d18ed12d75e36da7f7701087d7de1e67a7d90198e6a8d25",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-luapackages.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-luapackages.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 18013406,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 18404961,
       "derivedFrom": "extracontent-models.zip",
-      "sha256": "45e833d2c19d2e642fe79beadc8091a30807e6739349305f3062cf93851ea597",
+      "sha256": "48729fa3e5a5cc85d674e588d95c059bbd2b02408e3057528590a9adcc18fdb9",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-models.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 3414744,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 3485027,
       "derivedFrom": "extracontent-scripts.zip",
-      "sha256": "0b310f6237691f637dcd367f3c91ee5ab2ae9964d2c1f178c92b67caa30e83be",
+      "sha256": "7aeb4f34f1e6b195256e3a33d245edd72587218de4dea1041dfb4a8ad9117ddf",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-scripts.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-scripts.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 610717,
       "derivedFrom": "extracontent-translations.zip",
       "sha256": "16cd03787910fec0340c58cd4efd4ba47d1f00d61395c76693cd5db695db58a4",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-extracontent-translations.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-extracontent-translations.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 212559,
       "derivedFrom": "studiocontent-models.zip",
       "sha256": "0f5d7984686372cc18973f5b06207cf858ccea3cc689ce43c248b7a33d3b9d38",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-studiocontent-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-studiocontent-models.zip"
     }
   ],
   "reason": "Some distributed models contain bytecode rather than original script source.",
   "status": "partial",
   "summary": {
     "engineRevision": 1,
-    "guid": "version-8d7a1009c17e4ff8",
+    "guid": "version-7f4fdf0456f844a4",
     "localizationFiles": 50,
     "models": 29,
     "packages": 8,
-    "sources": 7502,
-    "textFiles": 7896,
-    "unreadableScripts": 49315
+    "sources": 7579,
+    "textFiles": 7975,
+    "unreadableScripts": 50804
   },
   "target": "WindowsStudio64"
 }

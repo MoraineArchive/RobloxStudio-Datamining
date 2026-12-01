@@ -37,6 +37,7 @@ export type RadioGroupItemProps = {
 	hint: string?,
 	-- Size of the radio item
 	size: InputSize?,
+	-- Side of the label where the radio sits. Defaults from the parent group.
 	placement: InputPlacement?,
 } & Types.CommonProps
 
@@ -63,6 +64,7 @@ local function RadioGroupItem(radioGroupItemProps: RadioGroupItemProps, ref: Rea
 	-- Have to keep variantProps here for checkmark tag
 	local variantProps = useRadioGroupItemVariants(tokens, props.size)
 
+	-- lute-lint-ignore(immutability) UIBLOX-5675
 	props.testId = `{radioGroupContext.testId}--item-{props.value}`
 
 	return React.createElement(

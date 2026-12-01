@@ -16,7 +16,6 @@ local View = Foundation.View
 local FoundationProvider = Foundation.FoundationProvider
 local FoundationDevice = Foundation.Enums.Device
 local FFlagStudioFoundationThemeContext = require(Main.SharedFlags.getFFlagStudioFoundationThemeContext)()
-local FFlagStudioFoundationPluginPropSupport = require(Main.SharedFlags.getFFlagStudioFoundationPluginPropSupport)()
 local useThemeName = require(Main.Hooks.useThemeName)
 local StudioThemeContextProvider = require(Main.Contexts.StudioThemeContextProvider)
 local ThemeContext = require(Main.Contexts.ThemeContext)
@@ -119,7 +118,7 @@ local function FoundationProviderAdapter(props: FoundationProviderAdapterProps)
 					theme = colorMode,
 					themeName = props.themeName,
 					overlayGui = overlayGui,
-					plugin = if FFlagStudioFoundationPluginPropSupport then props.plugin else nil,
+					plugin = props.plugin,
 				},
 				React.createElement(
 					StyleSheetWrapper,

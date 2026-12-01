@@ -96,20 +96,20 @@
     "sources": 0
   },
   {
-    "bytecodeOrUnreadable": 49314,
-    "instances": 53472,
+    "bytecodeOrUnreadable": 50803,
+    "instances": 55034,
     "package": "extracontent-models.zip",
     "path": "DataModelPatch/DataModelPatch.rbxm",
-    "sha256": "a46a32c1d1cba8465cad5f81b9572d23f27aa5a7577f3f460803925d9b42d20c",
+    "sha256": "9a25dca91fd9f6284a4da613e22e8769aa2347f2ff8f5b5be21d52b4aa567c02",
     "sources": 0
   },
   {
     "bytecodeOrUnreadable": 1,
-    "instances": 133,
+    "instances": 137,
     "package": "extracontent-models.zip",
     "path": "ServerCoreScripts.rbxm",
-    "sha256": "c08130b4b4ebdbcfba650e9078f20e8f27abd473aa29d00a9d80d860ecaf0d7b",
-    "sources": 102
+    "sha256": "735ca7dbc74bc54b7d8f4c40486fabed98cc968fd6bcd1af8bf180dc179f0adc",
+    "sources": 106
   },
   {
     "bytecodeOrUnreadable": 0,

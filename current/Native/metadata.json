@@ -2,30 +2,30 @@
   "observationMode": "live",
   "provenance": [
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 121733637,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 122495393,
       "derivedFrom": "RobloxStudioBeta.exe",
-      "sha256": "5d8d87300973407318074555b90ed3e22aa08ba72b7b56fbbf97b408326e00a4",
+      "sha256": "ae40932222ae8ecf348412259a11ed5b635b3523049fd5cf993b339d65836364",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-RobloxStudio.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-RobloxStudio.zip"
     }
   ],
   "status": "available",
   "summary": {
-    "ascii": 722118,
+    "ascii": 723885,
     "demangleStatus": "Windows DbgHelp offline undecoration; no Roblox process",
-    "demangled": 4630,
+    "demangled": 4624,
     "engineRevision": 1,
     "executable": "RobloxStudioBeta.exe",
     "fastVariableMethod": "Explicit prefixed identifier strings only; unclassified registration candidates stored separately without guessed prefixes.",
     "fastVariables": 34,
-    "guid": "version-8d7a1009c17e4ff8",
-    "identifiers": 125727,
-    "sha256": "c862fc233283a246197fa6ff167e99a31bcb90008e69f39b4a5743ed54a79017",
-    "symbols": 35585,
+    "guid": "version-7f4fdf0456f844a4",
+    "identifiers": 125662,
+    "sha256": "b1ef72619341b1944801c62fcc552b030392885b252b41f24d88840f1d16382b",
+    "symbols": 35723,
     "unclassifiedRegistrationCandidates": 0,
-    "utf16": 189975,
-    "utf8": 623
+    "utf16": 190536,
+    "utf8": 599
   },
   "target": "WindowsStudio64"
 }

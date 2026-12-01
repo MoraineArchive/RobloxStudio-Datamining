@@ -275,6 +275,22 @@
   },
   {
     "class": "ModuleScript",
+    "name": "GetFFlagUIEditorSelectObjectsWithDecorations",
+    "path": "UIEditor/Plugin/Flags/GetFFlagUIEditorSelectObjectsWithDecorations",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "SourceBytecodeBytes": "225",
+      "SourceBytecodeSha256": "5926a0f314c430e5debd1f59af70413e67e6a5a6ea3ed5ec1c1b587b368794e6",
+      "Tags": ""
+    },
+    "unreadable": [
+      "Source:compiled-bytecode"
+    ]
+  },
+  {
+    "class": "ModuleScript",
     "name": "GlobalValues",
     "path": "UIEditor/Plugin/GlobalValues",
     "properties": {
@@ -297,8 +313,8 @@
       "AttributesSerialize": "",
       "LinkedSource": "",
       "ScriptGuid": "",
-      "SourceBytecodeBytes": "1271",
-      "SourceBytecodeSha256": "3be317f981087abb88642b42fb560247d4c14272830cb2fec512b9a3412ea769",
+      "SourceBytecodeBytes": "2806",
+      "SourceBytecodeSha256": "c36a7df19fd1acd1269528e0bb57af76aa3fcbf1c3f08a9ebf35aff43c427026",
       "Tags": ""
     },
     "unreadable": [

@@ -5203,11 +5203,259 @@
             "textures",
             "widget"
           ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "LiveSettings",
+          "id": "095374938dcbf0d31bf5df37cf009dc41819d877ab8be352ab5ad3f80a1d4e5f",
+          "key": "FFlagAnimatedImageImporter_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "image",
+            "importer"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Distribution",
+          "id": "59b7f0638ac6009dd32e8cd1e0d5149da9d0e3b5f3f299b6c76f9cf249cf379e",
+          "key": "BuiltInPlugins/Optimized_Embedded_Signature/AnimatedImageImporter.rbxm",
+          "kind": "files",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Build",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "built",
+            "embedded",
+            "image",
+            "importer",
+            "optimized",
+            "plugins",
+            "signature"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "623c8b93a376ab3a1b702ca8dd6bc44b49a10c1b298cb328290af3534a5ce5b4",
+          "key": "BuiltInPlugins/Optimized_Embedded_Signature/AnimatedImageImporter/instances.json",
+          "kind": "file",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Plugins",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "built",
+            "embedded",
+            "image",
+            "importer",
+            "instances",
+            "optimized",
+            "plugins",
+            "signature"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "FastVariables",
+          "id": "98099cf39b9f5e373b5025fbee8b319910b0e5ce86495afa094b7d94a272d597",
+          "key": "C++:FFlagAssetImportServicePickAnimatedImageFileWithPrompt",
+          "kind": "variables",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "FastVariables",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "asset",
+            "file",
+            "image",
+            "import",
+            "pick",
+            "prompt",
+            "with"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "b2d1d90a52f714cda63f53243e67f6fdb71e53b8bd731aa4485cb49fbcc3decd",
+          "key": "BuiltInPlugins/Optimized_Embedded_Signature/AnimatedImageImporter/AnimatedImageImporter/Src/Resources/Localization/LocalizedStrings.json",
+          "kind": "file",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Plugins",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "built",
+            "embedded",
+            "image",
+            "importer",
+            "localization",
+            "localized",
+            "optimized",
+            "plugins",
+            "resources",
+            "signature",
+            "src",
+            "strings"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "LiveSettings",
+          "id": "c96c95f56453d66ae5c5cb820a8ee4b8c0426e3c4bbeb2e8093990e1a667f3cb",
+          "key": "FFlagAnimatedImageStudioAutoPlaySetting",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "auto",
+            "image",
+            "play",
+            "setting"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "cadd618a1874d4c25c3ba44ff19a80da0570772b95acfce2619eb1b597ddf1c5",
+          "key": "BuiltInPlugins/Optimized_Embedded_Signature/DeveloperStorybook/DeveloperStorybook/Packages/_Index/SharedPluginConstants/SharedPluginConstants/plugins/AnimatedImageImporter.luau",
+          "kind": "file",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "Plugins",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "built",
+            "constants",
+            "developer",
+            "embedded",
+            "image",
+            "importer",
+            "index",
+            "optimized",
+            "plugin",
+            "plugins",
+            "shared",
+            "signature",
+            "storybook"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "eae7bc180dd63755e124474157361dfe7b4790a94a245e232cbb741567efe640",
+          "key": "BuiltInPlugins/Optimized_Embedded_Signature/AnimatedImageImporter/AnimatedImageImporter/Src/Resources/Localization/SourceStrings.json",
+          "kind": "file",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Plugins",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "built",
+            "embedded",
+            "image",
+            "importer",
+            "localization",
+            "optimized",
+            "plugins",
+            "resources",
+            "signature",
+            "src",
+            "strings"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "f911343bbae8173165339cc8b1d9fb8c253dec4b7e8520a09ed3849ef22cae87",
+          "key": "BuiltInPlugins/Optimized_Embedded_Signature/DeveloperStorybook/DeveloperStorybook/Packages/_Index/SharedPluginConstants/SharedPluginConstants/plugins/AnimatedImageImporter.luau",
+          "kind": "sources",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "Plugins",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "built",
+            "constants",
+            "developer",
+            "embedded",
+            "image",
+            "importer",
+            "index",
+            "optimized",
+            "plugin",
+            "plugins",
+            "shared",
+            "signature",
+            "storybook"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "animated-images",
-      "lastObservedAt": "2026-11-17T22:21:18.506Z",
+      "lastObservedAt": "2026-12-01T21:46:02.867Z",
       "lifecycle": [
         {
           "observedAt": "2026-11-12T21:45:24.953Z",
@@ -6795,11 +7043,130 @@
             "one",
             "settings"
           ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "FastVariables",
+          "id": "298779309f0ea0bc2664931e7c093de73ac7cfc98f8bce13403da6c25b09df69",
+          "key": "C++:FFlagAvatarSettingsAbilityManagerOneLineInit",
+          "kind": "variables",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "FastVariables",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "ability",
+            "avatar",
+            "init",
+            "line",
+            "one",
+            "settings"
+          ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "87c16be52d4cccfbba97e49b4cb28d960aaf5d04ae699e2a1469d44ff1da4034",
+          "key": "extracontent-scripts/PlayerScripts/StarterPlayer/PlayerModule/ControlModule/AvatarAbilitiesInterface.lua",
+          "kind": "sources",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "LuaPackages",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "control",
+            "extracontent",
+            "interface",
+            "starter"
+          ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "98973e1923c3214d7add56ed2512be475ce61ab4d19e22ab2795b49957edf48e",
+          "key": "extracontent-scripts/PlayerScripts/StarterPlayer/PlayerModule/ControlModule/AvatarAbilitiesInterface.lua",
+          "kind": "file",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "LuaPackages",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "control",
+            "extracontent",
+            "interface",
+            "starter"
+          ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Distribution",
+          "id": "abfb8ae9feb1667d32593ff1b58cf8d8e97ef73442d2ad5de0eacf3f9e5a288e",
+          "key": "ExtraContent/scripts/PlayerScripts/StarterPlayer/PlayerModule/ControlModule/AvatarAbilitiesInterface.lua",
+          "kind": "files",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Build",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "content",
+            "control",
+            "extra",
+            "interface",
+            "starter"
+          ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "API",
+          "id": "d2b29780cc7ef71d30063ee96509bf49116d43aeea3b0db6ab68918150f3d3f6",
+          "key": "AvatarAbilityRules.Property.HighFidelityMotionEnabled",
+          "kind": "members",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "API",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "ability",
+            "avatar",
+            "property",
+            "rules"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-01T02:49:20.862Z",
+      "lastObservedAt": "2026-12-01T21:46:02.867Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T01:54:39.846Z",
@@ -18853,11 +19220,312 @@
             "moments",
             "post"
           ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Distribution",
+          "id": "2fe31fdca0c31b7d2181641684449d30f8203328976808f9a172c0b4285ebe3f",
+          "key": "ExtraContent/LuaPackages/Packages/_Index/MomentsCommon/lock.toml",
+          "kind": "files",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Build",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "common",
+            "content",
+            "extra",
+            "index",
+            "lock",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "LiveSettings",
+          "id": "3ee5ad399780bb442679c5a638abb069747b89a53a6b221bc54c7c1300df043f",
+          "key": "FFlagMomentsFixDeepLinkRefocusStaleNavigation",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "deep",
+            "fix",
+            "link",
+            "moments",
+            "navigation",
+            "refocus",
+            "stale"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "4620cdf84447b4be99df9788f22ce55b365f4081d6e19b17bd89ac1018c22c1b",
+          "key": "extracontent-luapackages/Packages/_Index/MomentsCreationFlow/Foundation.lua",
+          "kind": "file",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "LuaPackages",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "creation",
+            "extracontent",
+            "flow",
+            "foundation",
+            "index",
+            "luapackages",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "4b15cab627df78549facb89be2a530e06d5fb5e14f94889b6afc053883129327",
+          "key": "extracontent-luapackages/Packages/_Index/MomentsCommon/Foundation.lua",
+          "kind": "file",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "LuaPackages",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "common",
+            "extracontent",
+            "foundation",
+            "index",
+            "luapackages",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "LiveSettings",
+          "id": "50fe7d233d1d947f4701e20bb91e139487fd498e878da69ddedcce638cf502bb",
+          "key": "FFlagMomentsEngagementToastSwipe",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "engagement",
+            "moments",
+            "swipe",
+            "toast"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Distribution",
+          "id": "657ba13e87de22d47f2791e3031d21becfe3d233d90227f6aa015e127699cf9f",
+          "key": "ExtraContent/LuaPackages/Packages/_Index/MomentsCommon/Foundation.lua",
+          "kind": "files",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Build",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "common",
+            "content",
+            "extra",
+            "foundation",
+            "index",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Distribution",
+          "id": "7da15a210ea6c4377c9089282205e6272cd5bf4126e6b64f5013dd530e19693c",
+          "key": "ExtraContent/LuaPackages/Packages/_Index/MomentsCreationFlow/lock.toml",
+          "kind": "files",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Build",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "content",
+            "creation",
+            "extra",
+            "flow",
+            "index",
+            "lock",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "974b6febb2fb6b94e80bf2c031777264de772902727499e5c1057613f83c70d1",
+          "key": "extracontent-luapackages/Packages/_Index/MomentsCommon/Foundation.lua",
+          "kind": "sources",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "LuaPackages",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "common",
+            "extracontent",
+            "foundation",
+            "index",
+            "luapackages",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Source",
+          "id": "977632e14eea0dae6771fc9ffda4c6bebc5b4a1342eec4c9bb3d69eb9790d6c4",
+          "key": "extracontent-luapackages/Packages/_Index/MomentsCreationFlow/Foundation.lua",
+          "kind": "sources",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "LuaPackages",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "creation",
+            "extracontent",
+            "flow",
+            "foundation",
+            "index",
+            "luapackages",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "LiveSettings",
+          "id": "a080c7573dd0e5561083ddb809966e1066a3d0e80efb881d2fa8df0637afbae8",
+          "key": "FFlagMomentsCommentRowTrailingReaction",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "comment",
+            "moments",
+            "reaction",
+            "row",
+            "trailing"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "Distribution",
+          "id": "c2296afe1d64a437d87e397163a5bd4b14b6e09358df6e83b10303a7d1430567",
+          "key": "ExtraContent/LuaPackages/Packages/_Index/MomentsCreationFlow/Foundation.lua",
+          "kind": "files",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "changed",
+          "surface": "Build",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "content",
+            "creation",
+            "extra",
+            "flow",
+            "foundation",
+            "index",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+          "evidencePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4/changes.json",
+          "family": "LiveSettings",
+          "id": "da598019d2e488ac2ab57be858795e9319b7fe0e439991978bea876c0a828d2c",
+          "key": "FFlagMomentsPersonalizedRecommendationsEntryPoint",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T21:46:02.867Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "entry",
+            "moments",
+            "personalized",
+            "point",
+            "recommendations"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "moments-api",
-      "lastObservedAt": "2026-12-01T02:49:20.862Z",
+      "lastObservedAt": "2026-12-01T21:46:02.867Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T19:49:12.343Z",

@@ -177,7 +177,7 @@
     "bytes": 252,
     "extension": "json",
     "path": "InExperiencePatchConfig/InExperiencePatchConfig.json",
-    "sha256": "889eb1c92efa26bd598c87b89822ccb2c7c534f476682048037dadfb70a92a2d"
+    "sha256": "7f8e2991e74813816315a06b8ecd1e741dc1257cd0e44d792a21f7832405bd29"
   },
   {
     "bytes": 179,
@@ -219,6 +219,6 @@
     "bytes": 253,
     "extension": "json",
     "path": "UniversalAppPatchConfig/UniversalAppPatchConfig.json",
-    "sha256": "f28284cba27a76e03f88f9f682d5c41418a3ced332870dd09bc3117be2e7d3d6"
+    "sha256": "49e10041da457a6b5da26149e272c8a1f7c3db1515dc2d28f1fa1ed8c2716646"
   }
 ]

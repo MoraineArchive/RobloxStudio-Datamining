@@ -242,16 +242,6 @@
   {
     "class": "Folder",
     "name": "BuilderSans",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy/Typography/BuilderSans",
-    "properties": {
-      "AttributesSerialize": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "Folder",
-    "name": "BuilderSans",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Typography/BuilderSans",
     "properties": {
       "AttributesSerialize": "",
@@ -263,16 +253,6 @@
     "class": "Folder",
     "name": "Calendar",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/DateTimePicker/Calendar",
-    "properties": {
-      "AttributesSerialize": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "Folder",
-    "name": "Cartoon",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy/Typography/Cartoon",
     "properties": {
       "AttributesSerialize": "",
       "Tags": ""
@@ -453,6 +433,16 @@
     "class": "Folder",
     "name": "Components",
     "path": "DeveloperStorybook/Src/Components",
+    "properties": {
+      "AttributesSerialize": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "Folder",
+    "name": "Components",
+    "path": "DeveloperStorybook/Src/Redesign/Components",
     "properties": {
       "AttributesSerialize": "",
       "Tags": ""
@@ -833,6 +823,16 @@
     "class": "Folder",
     "name": "Flags",
     "path": "DeveloperStorybook/Packages/_Index/ViewportToolingFramework/ViewportToolingFramework/Flags",
+    "properties": {
+      "AttributesSerialize": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "Folder",
+    "name": "Flags",
+    "path": "DeveloperStorybook/Src/Flags",
     "properties": {
       "AttributesSerialize": "",
       "Tags": ""
@@ -1461,16 +1461,6 @@
   },
   {
     "class": "Folder",
-    "name": "Legacy",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy",
-    "properties": {
-      "AttributesSerialize": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "Folder",
     "name": "lib",
     "path": "DeveloperStorybook/Packages/_Index/JestCore/JestCore/lib",
     "properties": {
@@ -2001,18 +1991,8 @@
   },
   {
     "class": "Folder",
-    "name": "RbxDesignFoundations-31ab8d40-4.0.11",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11",
-    "properties": {
-      "AttributesSerialize": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "Folder",
-    "name": "RbxDesignFoundations-31ab8d40-6.1.1",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1",
+    "name": "RbxDesignFoundations-31ab8d40-6.3.0",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0",
     "properties": {
       "AttributesSerialize": "",
       "Tags": ""
@@ -2103,6 +2083,16 @@
     "class": "Folder",
     "name": "ReactUtils",
     "path": "DeveloperStorybook/Packages/_Index/ReactUtils",
+    "properties": {
+      "AttributesSerialize": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "Folder",
+    "name": "Redesign",
+    "path": "DeveloperStorybook/Src/Redesign",
     "properties": {
       "AttributesSerialize": "",
       "Tags": ""
@@ -2263,6 +2253,16 @@
     "class": "Folder",
     "name": "Scheduler",
     "path": "DeveloperStorybook/Packages/_Index/Scheduler",
+    "properties": {
+      "AttributesSerialize": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "Folder",
+    "name": "ScreenRegion",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion",
     "properties": {
       "AttributesSerialize": "",
       "Tags": ""
@@ -2541,6 +2541,16 @@
   },
   {
     "class": "Folder",
+    "name": "TestStories",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories",
+    "properties": {
+      "AttributesSerialize": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "Folder",
     "name": "TestUtils",
     "path": "DeveloperStorybook/Packages/_Index/TestUtils",
     "properties": {
@@ -2672,16 +2682,6 @@
   {
     "class": "Folder",
     "name": "Typography",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy/Typography",
-    "properties": {
-      "AttributesSerialize": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "Folder",
-    "name": "Typography",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Typography",
     "properties": {
       "AttributesSerialize": "",
@@ -2803,6 +2803,16 @@
     "class": "Folder",
     "name": "Util",
     "path": "DeveloperStorybook/Packages/_Index/ViewportToolingFramework/ViewportToolingFramework/Util",
+    "properties": {
+      "AttributesSerialize": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "Folder",
+    "name": "Util",
+    "path": "DeveloperStorybook/Src/Redesign/Util",
     "properties": {
       "AttributesSerialize": "",
       "Tags": ""
@@ -3623,6 +3633,18 @@
     "class": "ModuleScript",
     "name": "Anchor",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Popover/Anchor",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "AnimatedImageImporter",
+    "path": "DeveloperStorybook/Packages/_Index/SharedPluginConstants/SharedPluginConstants/plugins/AnimatedImageImporter",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -4809,6 +4831,30 @@
   },
   {
     "class": "ModuleScript",
+    "name": "BaseTileMediaClipping",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/BaseTileMediaClipping",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "BaseTileMediaCorner",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Tile/BaseTileMediaCorner",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Basic.style",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/Style/__test__/Basic.style",
     "properties": {
@@ -5121,6 +5167,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "BrokenStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/BrokenStory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "BufferedConsole",
     "path": "DeveloperStorybook/Packages/_Index/JestConsole/JestConsole/BufferedConsole",
     "properties": {
@@ -5374,7 +5432,7 @@
   {
     "class": "ModuleScript",
     "name": "calculateAdjacentStepValue",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/calculateAdjacentStepValue",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/calculateAdjacentStepValue",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -5387,6 +5445,18 @@
     "class": "ModuleScript",
     "name": "calculateDirectionalStepValue",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/calculateDirectionalStepValue",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "calculateInputSliderValue",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InputSlider/calculateInputSliderValue",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -5410,7 +5480,7 @@
   {
     "class": "ModuleScript",
     "name": "calculateSliderFraction",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/calculateSliderFraction",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/calculateSliderFraction",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -5422,7 +5492,7 @@
   {
     "class": "ModuleScript",
     "name": "calculateSliderStepValue",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/calculateSliderStepValue",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/calculateSliderStepValue",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -5434,7 +5504,7 @@
   {
     "class": "ModuleScript",
     "name": "calculateSliderValueFraction",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/calculateSliderValueFraction",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/calculateSliderValueFraction",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -5519,6 +5589,30 @@
     "class": "ModuleScript",
     "name": "canManage",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/RobloxAPI/Develop/V1/User/Groups/canManage",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "canOpenInBrowser.test",
+    "path": "DeveloperStorybook/Src/Redesign/Util/canOpenInBrowser.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "canOpenInBrowser",
+    "path": "DeveloperStorybook/Src/Redesign/Util/canOpenInBrowser",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -6274,19 +6368,7 @@
   {
     "class": "ModuleScript",
     "name": "CircuitRush",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/CircuitRush",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "CircuitRush",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/CircuitRush",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CircuitRush",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -6382,19 +6464,7 @@
   {
     "class": "ModuleScript",
     "name": "Classic",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Classic",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Classic",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Classic",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Classic",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -6419,6 +6489,30 @@
     "class": "ModuleScript",
     "name": "CleanupSemantic",
     "path": "DeveloperStorybook/Packages/_Index/JestDiff/JestDiff/CleanupSemantic",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "clearFlagDependents.test",
+    "path": "DeveloperStorybook/Src/Redesign/Util/clearFlagDependents.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "clearFlagDependents",
+    "path": "DeveloperStorybook/Src/Redesign/Util/clearFlagDependents",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -6921,6 +7015,222 @@
   },
   {
     "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CircuitRush/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Classic/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CosmicDust/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Default/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/ElectricLime/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Halloween2026/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/HyperPlum/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/InfernoBlast/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Kids/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/KineticEnergy/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/LavaGlow/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NebulaDrift/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NitroFrost/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PixelPop/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PolarFreeze/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/QuantumPulse/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/StarBurst/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Colors",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/SuperCharge/Colors",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "colorScopeKeepPrefix",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/StyleSheet/colorScopeKeepPrefix",
     "properties": {
@@ -6935,6 +7245,30 @@
     "class": "ModuleScript",
     "name": "ColorSlider",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/ColorPicker/ColorSlider",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "ColorSlider",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/ColorSlider",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "ColorSlider",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/ColorSlider/ColorSlider",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -7127,6 +7461,18 @@
     "class": "ModuleScript",
     "name": "Components",
     "path": "DeveloperStorybook/Packages/_Index/MaterialFrameworkDeprecated/MaterialFrameworkDeprecated/Components",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "ComponentStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/ComponentStory",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -7390,30 +7736,6 @@
   {
     "class": "ModuleScript",
     "name": "ConsoleAttribute",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy/Typography/BuilderSans/ConsoleAttribute",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "ConsoleAttribute",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy/Typography/Cartoon/ConsoleAttribute",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "ConsoleAttribute",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Typography/BuilderSans/ConsoleAttribute",
     "properties": {
       "AttributesSerialize": "",
@@ -7498,7 +7820,7 @@
   {
     "class": "ModuleScript",
     "name": "constants",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Progress/constants",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/constants",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -7510,7 +7832,7 @@
   {
     "class": "ModuleScript",
     "name": "constants",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/constants",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Progress/constants",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -7617,6 +7939,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "Constants",
+    "path": "DeveloperStorybook/Src/Redesign/Constants",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "contacts",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/RobloxAPI/APIS/StudioModeration/contacts",
     "properties": {
@@ -7703,6 +8037,18 @@
     "class": "ModuleScript",
     "name": "ContentEdit",
     "path": "DeveloperStorybook/Packages/_Index/SharedPluginConstants/SharedPluginConstants/plugins/ContentEdit",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "contentLock",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/contentLock",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -7809,8 +8155,44 @@
   },
   {
     "class": "ModuleScript",
+    "name": "ControlledStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/ControlledStory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Controls",
     "path": "DeveloperStorybook/Src/Components/Controls",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Controls",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Controls",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "ControlsStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/ControlsStory",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -7966,19 +8348,7 @@
   {
     "class": "ModuleScript",
     "name": "CosmicDust",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/CosmicDust",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "CosmicDust",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/CosmicDust",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CosmicDust",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8734,7 +9104,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/CircuitRush/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CircuitRush/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8746,7 +9116,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Classic/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Classic/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8758,7 +9128,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/CosmicDust/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CosmicDust/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8770,7 +9140,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Default/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Default/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8782,7 +9152,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/ElectricLime/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/ElectricLime/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8794,7 +9164,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/HyperPlum/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Halloween2026/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8806,7 +9176,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/InfernoBlast/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/HyperPlum/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8818,7 +9188,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Kids/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/InfernoBlast/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8830,7 +9200,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/KidsClassic/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Kids/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8842,7 +9212,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/KineticEnergy/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/KineticEnergy/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8854,7 +9224,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/LavaGlow/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/LavaGlow/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8866,7 +9236,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/NebulaDrift/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NebulaDrift/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8878,7 +9248,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/NitroFrost/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NitroFrost/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8890,7 +9260,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/PixelPop/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PixelPop/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8902,7 +9272,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/PolarFreeze/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PolarFreeze/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8914,7 +9284,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/QuantumPulse/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/QuantumPulse/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8926,7 +9296,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/StarBurst/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/StarBurst/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -8938,223 +9308,7 @@
   {
     "class": "ModuleScript",
     "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/SuperCharge/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/CircuitRush/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Classic/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/CosmicDust/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Default/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/ElectricLime/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Halloween2026/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/HyperPlum/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/InfernoBlast/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Kids/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/KineticEnergy/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/LavaGlow/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/NebulaDrift/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/NitroFrost/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/PixelPop/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/PolarFreeze/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/QuantumPulse/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/StarBurst/Dark",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Dark",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/SuperCharge/Dark",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/SuperCharge/Dark",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -9551,6 +9705,54 @@
     "class": "ModuleScript",
     "name": "DataModelMocker",
     "path": "DeveloperStorybook/Packages/_Index/JestMockRbx/JestMockRbx/DataModelMocker",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "DataSlider",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/DataSlider",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "DataSlider",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/DataSlider/DataSlider",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "DataSliderAccessory",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/DataSlider/DataSliderAccessory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "DataSliderAccessoryPlacement",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/DataSliderAccessoryPlacement",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -10042,19 +10244,7 @@
   {
     "class": "ModuleScript",
     "name": "Default",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Default",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Default",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Default",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Default",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -10271,30 +10461,6 @@
     "class": "ModuleScript",
     "name": "DesktopAttribute",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/DesktopAttribute",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "DesktopAttribute",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy/Typography/BuilderSans/DesktopAttribute",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "DesktopAttribute",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Generated/StyleRules/Legacy/Typography/Cartoon/DesktopAttribute",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -10833,8 +10999,32 @@
   },
   {
     "class": "ModuleScript",
+    "name": "dismissSwipeHandlers",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/dismissSwipeHandlers",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "dispatchEvent",
     "path": "DeveloperStorybook/Packages/_Index/DomTestingLibrary/DomTestingLibrary/jsHelpers/dispatchEvent",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "DisplacedBehavior",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/DisplacedBehavior",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -11133,6 +11323,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "DragIntent",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/DragIntent",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "DragListener",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Components/DragListener",
     "properties": {
@@ -11159,6 +11361,18 @@
     "class": "ModuleScript",
     "name": "DragSource",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Components/DragSource",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "drawerMotion",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/drawerMotion",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -11277,6 +11491,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "edgeSwipeHandlers",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/edgeSwipeHandlers",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "EditableTreeTable.story",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Components/TreeTable/EditableTreeTable.story",
     "properties": {
@@ -11326,19 +11552,7 @@
   {
     "class": "ModuleScript",
     "name": "ElectricLime",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/ElectricLime",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "ElectricLime",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/ElectricLime",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/ElectricLime",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -11351,6 +11565,18 @@
     "class": "ModuleScript",
     "name": "Element",
     "path": "DeveloperStorybook/Packages/_Index/ReactTestingLibrary/ReactTestingLibrary/jsHelpers/Element",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "ElementStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/ElementStory",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -11710,19 +11936,7 @@
   {
     "class": "ModuleScript",
     "name": "enums",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/enums",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "enums",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/enums",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/enums",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -12131,6 +12345,18 @@
     "class": "ModuleScript",
     "name": "ExecutionEnvironment",
     "path": "DeveloperStorybook/Packages/_Index/Shared/Shared/ExecutionEnvironment",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Expandable",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Expandable",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -12717,6 +12943,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "FixedStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/FixedStory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Flags.stub",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/Util/Flags.stub",
     "properties": {
@@ -12777,6 +13015,42 @@
   },
   {
     "class": "ModuleScript",
+    "name": "FlagsLookup.test",
+    "path": "DeveloperStorybook/Src/Redesign/Util/FlagsLookup.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "FlagsLookup",
+    "path": "DeveloperStorybook/Src/Redesign/Util/FlagsLookup",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "FlagsPanel",
+    "path": "DeveloperStorybook/Src/Redesign/Components/FlagsPanel",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "flat",
     "path": "DeveloperStorybook/Packages/_Index/Collections/Collections/Array/flat",
     "properties": {
@@ -12827,6 +13101,30 @@
     "class": "ModuleScript",
     "name": "flatMap",
     "path": "DeveloperStorybook/Packages/_Index/Collections/Collections/Array/flatMap",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "FloatingBanner",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/FloatingBanner",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "FloatingBanner",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/FloatingBanner/FloatingBanner",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -12923,6 +13221,18 @@
     "class": "ModuleScript",
     "name": "Footer",
     "path": "DeveloperStorybook/Src/Components/Footer",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Footer",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Footer",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -13091,6 +13401,18 @@
     "class": "ModuleScript",
     "name": "formatDuration",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/Util/formatDuration",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "formatInputSliderValue",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InputSlider/formatInputSliderValue",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -13773,6 +14095,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "gestureInput",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/gestureInput",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "get-node-test-id",
     "path": "DeveloperStorybook/Packages/_Index/DomTestingLibrary/DomTestingLibrary/get-node-test-id",
     "properties": {
@@ -13943,6 +14277,18 @@
     "class": "ModuleScript",
     "name": "getAvatarSize",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Avatar/getAvatarSize",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getBaseTileMediaCorners",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Tile/getBaseTileMediaCorners",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -14157,8 +14503,32 @@
   },
   {
     "class": "ModuleScript",
+    "name": "getControlDefaults",
+    "path": "DeveloperStorybook/Src/Redesign/Util/getControlDefaults",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "getDataModelService",
     "path": "DeveloperStorybook/Packages/_Index/RobloxShared/RobloxShared/getDataModelService",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getDataSliderAccessoryForm",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/DataSlider/getDataSliderAccessoryForm",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -14253,6 +14623,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "getFFlagDeveloperStorybookFoundationRedesign",
+    "path": "DeveloperStorybook/Src/Flags/getFFlagDeveloperStorybookFoundationRedesign",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "getFFlagDevFrameworkFixMissingKeyErrors",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/SharedFlags/getFFlagDevFrameworkFixMissingKeyErrors",
     "properties": {
@@ -14337,30 +14719,6 @@
   },
   {
     "class": "ModuleScript",
-    "name": "getFFlagDevFrameworkUsesFoundationDialog",
-    "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/SharedFlags/getFFlagDevFrameworkUsesFoundationDialog",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "getFFlagDevFrameworkUsesFoundationDialog",
-    "path": "DeveloperStorybook/Packages/_Index/StudioFoundation/StudioFoundation/SharedFlags/getFFlagDevFrameworkUsesFoundationDialog",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
     "name": "getFFlagDFVideoStudioPreviewPermissionFix",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/SharedFlags/getFFlagDFVideoStudioPreviewPermissionFix",
     "properties": {
@@ -14397,8 +14755,8 @@
   },
   {
     "class": "ModuleScript",
-    "name": "getFFlagMaterialGridExtraProps",
-    "path": "DeveloperStorybook/Packages/_Index/MaterialFrameworkDeprecated/MaterialFrameworkDeprecated/Flags/getFFlagMaterialGridExtraProps",
+    "name": "getFFlagMaterialGridShowTooltipWithLabel",
+    "path": "DeveloperStorybook/Packages/_Index/MaterialFrameworkDeprecated/MaterialFrameworkDeprecated/Flags/getFFlagMaterialGridShowTooltipWithLabel",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -14409,8 +14767,8 @@
   },
   {
     "class": "ModuleScript",
-    "name": "getFFlagMaterialGridShowTooltipWithLabel",
-    "path": "DeveloperStorybook/Packages/_Index/MaterialFrameworkDeprecated/MaterialFrameworkDeprecated/Flags/getFFlagMaterialGridShowTooltipWithLabel",
+    "name": "getFFlagMaterialPreviewAnchorBackdropSpheres",
+    "path": "DeveloperStorybook/Packages/_Index/MaterialFrameworkDeprecated/MaterialFrameworkDeprecated/Flags/getFFlagMaterialPreviewAnchorBackdropSpheres",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -14457,6 +14815,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "getFFlagStudioFoundationDialogFooterContent",
+    "path": "DeveloperStorybook/Packages/_Index/StudioFoundation/StudioFoundation/SharedFlags/getFFlagStudioFoundationDialogFooterContent",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "getFFlagStudioFoundationDialogWidthRenderFix",
     "path": "DeveloperStorybook/Packages/_Index/StudioFoundation/StudioFoundation/SharedFlags/getFFlagStudioFoundationDialogWidthRenderFix",
     "properties": {
@@ -14471,18 +14841,6 @@
     "class": "ModuleScript",
     "name": "getFFlagStudioFoundationOpenPlaceDialogFixes",
     "path": "DeveloperStorybook/Packages/_Index/StudioFoundation/StudioFoundation/SharedFlags/getFFlagStudioFoundationOpenPlaceDialogFixes",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "getFFlagStudioFoundationPluginPropSupport",
-    "path": "DeveloperStorybook/Packages/_Index/StudioFoundation/StudioFoundation/SharedFlags/getFFlagStudioFoundationPluginPropSupport",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -14638,7 +14996,7 @@
   {
     "class": "ModuleScript",
     "name": "getGuiInputPosition",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/getGuiInputPosition",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/getGuiInputPosition",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -14723,6 +15081,18 @@
     "class": "ModuleScript",
     "name": "GetImageSetData",
     "path": "DeveloperStorybook/Packages/_Index/FoundationImages/FoundationImages/Generated/GetImageSetData",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getIndicatorRing",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/getIndicatorRing",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -15238,7 +15608,7 @@
   {
     "class": "ModuleScript",
     "name": "getSelectionEntryDirection",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/getSelectionEntryDirection",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/getSelectionEntryDirection",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -15323,6 +15693,42 @@
     "class": "ModuleScript",
     "name": "getStateLayerStyle",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Interactable/getStateLayerStyle",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getStatusIndicatorMaskWidth",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/StatusIndicator/getStatusIndicatorMaskWidth",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getStatusIndicatorSize",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/StatusIndicator/getStatusIndicatorSize",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getStepGridPosition",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InputSlider/getStepGridPosition",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -15850,7 +16256,7 @@
   {
     "class": "ModuleScript",
     "name": "Halloween2026",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Halloween2026",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Halloween2026",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -16246,19 +16652,7 @@
   {
     "class": "ModuleScript",
     "name": "HyperPlum",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/HyperPlum",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "HyperPlum",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/HyperPlum",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/HyperPlum",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -16355,6 +16749,30 @@
     "class": "ModuleScript",
     "name": "IconButton",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/IconButton/IconButton",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "IconButtonIndicator",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/IconButton/IconButtonIndicator",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "IconButtonIndicatorType",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/IconButtonIndicatorType",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -16726,19 +17144,7 @@
   {
     "class": "ModuleScript",
     "name": "InfernoBlast",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/InfernoBlast",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "InfernoBlast",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/InfernoBlast",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/InfernoBlast",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -16787,6 +17193,18 @@
     "class": "ModuleScript",
     "name": "InfoPanel",
     "path": "DeveloperStorybook/Src/Components/InfoPanel",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "InfoPanel",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -16943,6 +17361,138 @@
     "class": "ModuleScript",
     "name": "init.test",
     "path": "DeveloperStorybook/Src/Components/Window/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Controls/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Expandable/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/FlagsPanel/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Footer/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/PanelEntry/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/SectionToc/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/StoryHost/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/StoryTree/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/TopBar/init.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "init.test",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Window/init.test",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -17217,6 +17767,30 @@
   },
   {
     "class": "ModuleScript",
+    "name": "InputSlider",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InputSlider",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "InputSlider",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InputSlider/InputSlider",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "InputValidation.roblox",
     "path": "DeveloperStorybook/Packages/_Index/DomTestingLibrary/DomTestingLibrary/jsHelpers/InputValidation.roblox",
     "properties": {
@@ -17409,6 +17983,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "InstanceStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/InstanceStory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "InstanceTreeRow",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Components/InstanceTreeView/InstanceTreeRow",
     "properties": {
@@ -17553,8 +18139,44 @@
   },
   {
     "class": "ModuleScript",
+    "name": "InternalDrawerDismissSwipe",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/InternalDrawerDismissSwipe",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "InternalDrawerEdgeSwipe",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/InternalDrawerEdgeSwipe",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "InternalDrawerLayout",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/InternalDrawerLayout",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "InternalDrawerOpenPhase",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/InternalDrawerOpenPhase",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -17591,6 +18213,30 @@
     "class": "ModuleScript",
     "name": "InternalDrawerSide",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/InternalDrawerSide",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "InternalFloatingElement",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalFloatingElement",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "InternalFloatingElement",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalFloatingElement/InternalFloatingElement",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20506,31 +21152,7 @@
   {
     "class": "ModuleScript",
     "name": "Kids",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Kids",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Kids",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Kids",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "KidsClassic",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/KidsClassic",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Kids",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20542,19 +21164,7 @@
   {
     "class": "ModuleScript",
     "name": "KineticEnergy",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/KineticEnergy",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "KineticEnergy",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/KineticEnergy",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/KineticEnergy",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20698,19 +21308,7 @@
   {
     "class": "ModuleScript",
     "name": "LavaGlow",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/LavaGlow",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "LavaGlow",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/LavaGlow",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/LavaGlow",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20901,6 +21499,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "LifecycleStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/LifecycleStory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Light",
     "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-2.0.194/RbxDesignFoundations/tokens/Light",
     "properties": {
@@ -20914,7 +21524,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/CircuitRush/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CircuitRush/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20926,7 +21536,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Classic/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Classic/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20938,7 +21548,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/CosmicDust/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/CosmicDust/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20950,7 +21560,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Default/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Default/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20962,7 +21572,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/ElectricLime/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/ElectricLime/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20974,7 +21584,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/HyperPlum/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Halloween2026/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20986,7 +21596,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/InfernoBlast/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/HyperPlum/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -20998,7 +21608,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/Kids/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/InfernoBlast/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21010,7 +21620,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/KidsClassic/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Kids/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21022,7 +21632,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/KineticEnergy/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/KineticEnergy/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21034,7 +21644,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/LavaGlow/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/LavaGlow/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21046,7 +21656,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/NebulaDrift/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NebulaDrift/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21058,7 +21668,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/NitroFrost/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NitroFrost/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21070,7 +21680,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/PixelPop/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PixelPop/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21082,7 +21692,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/PolarFreeze/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PolarFreeze/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21094,7 +21704,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/QuantumPulse/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/QuantumPulse/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21106,7 +21716,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/StarBurst/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/StarBurst/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -21118,223 +21728,7 @@
   {
     "class": "ModuleScript",
     "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/SuperCharge/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/CircuitRush/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Classic/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/CosmicDust/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Default/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/ElectricLime/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Halloween2026/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/HyperPlum/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/InfernoBlast/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/Kids/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/KineticEnergy/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/LavaGlow/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/NebulaDrift/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/NitroFrost/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/PixelPop/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/PolarFreeze/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/QuantumPulse/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/StarBurst/Light",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "Light",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/SuperCharge/Light",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/SuperCharge/Light",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -23589,6 +23983,42 @@
   },
   {
     "class": "ModuleScript",
+    "name": "MetadataAccessory",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Metadata/MetadataAccessory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "MetadataItem",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Metadata/MetadataItem",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "MetadataItems",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Metadata/MetadataItems",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "MetadataSize",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/MetadataSize",
     "properties": {
@@ -24033,6 +24463,30 @@
   },
   {
     "class": "ModuleScript",
+    "name": "MorphingRow",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/MorphingRow",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "MorphingRowIndicator",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/MorphingRowIndicator",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Motion",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Motion",
     "properties": {
@@ -24213,8 +24667,128 @@
   },
   {
     "class": "ModuleScript",
+    "name": "NavigationBarActiveIndicator",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationBar/NavigationBarActiveIndicator",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "NavigationBarTab",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationBar/NavigationBarTab",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationDrawer",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationDrawer",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationDrawer",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationDrawer/NavigationDrawer",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationRail",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationRail",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRail",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationRailItem",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationRailItem",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/NavigationRailItem",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationRailItemContext",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/NavigationRailItemContext",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationRailItemIcon",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/NavigationRailItemIcon",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "NavigationRailTooltip",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/NavigationRailTooltip",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -24238,19 +24812,7 @@
   {
     "class": "ModuleScript",
     "name": "NebulaDrift",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/NebulaDrift",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "NebulaDrift",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/NebulaDrift",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NebulaDrift",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -24310,19 +24872,7 @@
   {
     "class": "ModuleScript",
     "name": "NitroFrost",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/NitroFrost",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "NitroFrost",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/NitroFrost",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/NitroFrost",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -24969,6 +25519,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "Otter",
+    "path": "DeveloperStorybook/Packages/Dev/Otter",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "OverflowScrollContainer",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/OverflowScrollContainer",
     "properties": {
@@ -24983,18 +25545,6 @@
     "class": "ModuleScript",
     "name": "OverflowScrollContainer",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/OverflowScrollContainer/OverflowScrollContainer",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "OverflowScrollContainer",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Tabs/OverflowScrollContainer",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -25317,6 +25867,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "PanelEntry",
+    "path": "DeveloperStorybook/Src/Redesign/Components/PanelEntry",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "PanelsContext",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/StudioPanels/PanelsContext",
     "properties": {
@@ -25582,19 +26144,7 @@
   {
     "class": "ModuleScript",
     "name": "PixelPop",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/PixelPop",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "PixelPop",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/PixelPop",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PixelPop",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -25641,6 +26191,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "PlainStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/PlainStory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Platform.story",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Stories/General/Platform.story",
     "properties": {
@@ -25667,6 +26229,18 @@
     "class": "ModuleScript",
     "name": "PlatformIconMap",
     "path": "DeveloperStorybook/Packages/_Index/BuilderIcons/BuilderIcons/builderIconPlatformUtils/PlatformIconMap",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "PlaygroundStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/PlaygroundStory",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -25942,19 +26516,7 @@
   {
     "class": "ModuleScript",
     "name": "PolarFreeze",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/PolarFreeze",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "PolarFreeze",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/PolarFreeze",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/PolarFreeze",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -26625,6 +27187,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "PreviewFlagsChanged",
+    "path": "DeveloperStorybook/Src/Actions/PreviewFlagsChanged",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "PreviewThumbnailDialog",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Components/MultiImagePicker/PreviewThumbnailDialog",
     "properties": {
@@ -27154,19 +27728,7 @@
   {
     "class": "ModuleScript",
     "name": "QuantumPulse",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/QuantumPulse",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "QuantumPulse",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/QuantumPulse",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/QuantumPulse",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -27478,31 +28040,7 @@
   {
     "class": "ModuleScript",
     "name": "RbxDesignFoundations",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "RbxDesignFoundations",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "RbxDesignFoundationsV4",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/RbxDesignFoundationsV4",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -28725,6 +29263,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "ReactOtter",
+    "path": "DeveloperStorybook/Packages/ReactOtter",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "ReactPortal",
     "path": "DeveloperStorybook/Packages/_Index/ReactReconciler/ReactReconciler/ReactPortal",
     "properties": {
@@ -29181,6 +29731,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "ReactUtils",
+    "path": "DeveloperStorybook/Packages/ReactUtils",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "ReactVersion",
     "path": "DeveloperStorybook/Packages/_Index/Shared/Shared/ReactVersion",
     "properties": {
@@ -29541,6 +30103,30 @@
   },
   {
     "class": "ModuleScript",
+    "name": "RegionOrder",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/RegionOrder",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "regionPolicies",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/regionPolicies",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "registerPluginStyles",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/Styling/registerPluginStyles",
     "properties": {
@@ -29805,6 +30391,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "resolveRegion",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/resolveRegion",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Resources",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/Resources",
     "properties": {
@@ -29901,6 +30499,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "RestoreState.test",
+    "path": "DeveloperStorybook/Src/Thunks/RestoreState.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "RestoreState",
     "path": "DeveloperStorybook/Src/Thunks/RestoreState",
     "properties": {
@@ -29975,6 +30585,18 @@
     "class": "ModuleScript",
     "name": "reverse",
     "path": "DeveloperStorybook/Packages/_Index/Dash-31ab8d40-3.4.0/Dash/reverse",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "RichStory",
+    "path": "DeveloperStorybook/Src/Redesign/Components/InfoPanel/TestStories/RichStory",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -31113,6 +31735,42 @@
   },
   {
     "class": "ModuleScript",
+    "name": "ScreenRegion",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/ScreenRegion",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "ScreenRegionKind",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/ScreenRegionKind",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "ScreenRegionProvider",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/ScreenRegionProvider",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Scrim",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/OverflowScrollContainer/Scrim",
     "properties": {
@@ -31329,6 +31987,42 @@
   },
   {
     "class": "ModuleScript",
+    "name": "SectionHeader",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/SectionHeader",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "SectionHeaderFade",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/SectionHeaderFade",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "SectionToc",
+    "path": "DeveloperStorybook/Src/Redesign/Components/SectionToc",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Segment",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/SegmentedControl/Segment",
     "properties": {
@@ -31415,6 +32109,18 @@
     "class": "ModuleScript",
     "name": "SelectColorMode",
     "path": "DeveloperStorybook/Src/Actions/SelectColorMode",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "SelectedStoryRef",
+    "path": "DeveloperStorybook/Src/Redesign/Util/SelectedStoryRef",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -31713,6 +32419,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "SetShowFlagsTab",
+    "path": "DeveloperStorybook/Src/Actions/SetShowFlagsTab",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "SetStories",
     "path": "DeveloperStorybook/Src/Actions/SetStories",
     "properties": {
@@ -31835,6 +32553,18 @@
     "class": "ModuleScript",
     "name": "shallowEqual",
     "path": "DeveloperStorybook/Packages/_Index/tutils/tutils/shallowEqual",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Shared",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/Shared",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -32493,6 +33223,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "SizeAnchor",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/SizeAnchor",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "Skeleton",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Skeleton",
     "properties": {
@@ -32637,6 +33379,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "SliderKnob",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/SliderKnob",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "SliderRenderer",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Components/PropertyCell/Renderers/SliderRenderer",
     "properties": {
@@ -32650,7 +33404,7 @@
   {
     "class": "ModuleScript",
     "name": "SliderStepDirection",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/SliderStepDirection",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/SliderStepDirection",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -32662,7 +33416,7 @@
   {
     "class": "ModuleScript",
     "name": "SliderStepSize",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/SliderStepSize",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/SliderStepSize",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -32674,7 +33428,19 @@
   {
     "class": "ModuleScript",
     "name": "SliderThumb",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/SliderThumb",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/SliderThumb",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "SliderTrack",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/SliderTrack",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -32709,8 +33475,8 @@
   },
   {
     "class": "ModuleScript",
-    "name": "Snackbar",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Snackbar",
+    "name": "Snackbar_DEPRECATED",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Snackbar_DEPRECATED",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -32721,8 +33487,20 @@
   },
   {
     "class": "ModuleScript",
-    "name": "Snackbar",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Snackbar/Snackbar",
+    "name": "Snackbar_DEPRECATED",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Snackbar_DEPRECATED/Snackbar_DEPRECATED",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "snapInputSliderValue",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InputSlider/snapInputSliderValue",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -33046,19 +33824,7 @@
   {
     "class": "ModuleScript",
     "name": "StarBurst",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/StarBurst",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "StarBurst",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/StarBurst",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/StarBurst",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -33765,6 +34531,30 @@
   },
   {
     "class": "ModuleScript",
+    "name": "StoryHost",
+    "path": "DeveloperStorybook/Src/Redesign/Components/StoryHost",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "StoryLoader",
+    "path": "DeveloperStorybook/Src/Redesign/Util/StoryLoader",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "StoryMiddleware",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Stories/StoryMiddleware",
     "properties": {
@@ -33837,8 +34627,44 @@
   },
   {
     "class": "ModuleScript",
+    "name": "StoryTree",
+    "path": "DeveloperStorybook/Src/Redesign/Components/StoryTree",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "StoryTreeUtils.test",
+    "path": "DeveloperStorybook/Src/Redesign/Util/StoryTreeUtils.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "StoryTreeUtils.test",
     "path": "DeveloperStorybook/Src/Util/StoryTreeUtils.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "StoryTreeUtils",
+    "path": "DeveloperStorybook/Src/Redesign/Util/StoryTreeUtils",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -35650,19 +36476,7 @@
   {
     "class": "ModuleScript",
     "name": "SuperCharge",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/SuperCharge",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "SuperCharge",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/SuperCharge",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/SuperCharge",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -35687,6 +36501,30 @@
     "class": "ModuleScript",
     "name": "SVPicker",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/ColorPicker/SVPicker",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "SwipeBehavior",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Enums/SwipeBehavior",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "swipeMath",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/swipeMath",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -37197,6 +38035,90 @@
   },
   {
     "class": "ModuleScript",
+    "name": "TileIcon",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/TileIcon",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "TileIcon",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/TileIcon/TileIcon",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "TileIconIndicator",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/TileIcon/TileIconIndicator",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "TileIconMedia",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/TileIcon/TileIconMedia",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "TilePlayer",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/TilePlayer",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "TilePlayer",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/TilePlayer/TilePlayer",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "TilePlayerAvatar",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/TilePlayer/TilePlayerAvatar",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "TimeDropdown",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/DateTimePicker/Time/TimeDropdown",
     "properties": {
@@ -37763,6 +38685,18 @@
     "class": "ModuleScript",
     "name": "TopBar",
     "path": "DeveloperStorybook/Src/Components/TopBar",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "TopBar",
+    "path": "DeveloperStorybook/Src/Redesign/Components/TopBar",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -38698,19 +39632,7 @@
   {
     "class": "ModuleScript",
     "name": "types",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-4.0.11/RbxDesignFoundations/types",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "types",
-    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.1.1/RbxDesignFoundations/types",
+    "path": "DeveloperStorybook/Packages/_Index/RbxDesignFoundations-31ab8d40-6.3.0/RbxDesignFoundations/types",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -39382,18 +40304,6 @@
   {
     "class": "ModuleScript",
     "name": "useClippingRect",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/ChipGroup/useClippingRect",
-    "properties": {
-      "AttributesSerialize": "",
-      "LinkedSource": "",
-      "ScriptGuid": "",
-      "Tags": ""
-    },
-    "unreadable": []
-  },
-  {
-    "class": "ModuleScript",
-    "name": "useClippingRect",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/OverflowScrollContainer/useClippingRect",
     "properties": {
       "AttributesSerialize": "",
@@ -39467,6 +40377,18 @@
     "class": "ModuleScript",
     "name": "useCursor",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/Cursor/useCursor",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useDataSliderAccessoryVariants",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/DataSlider/useDataSliderAccessoryVariants",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -39717,6 +40639,66 @@
   },
   {
     "class": "ModuleScript",
+    "name": "useEasedBinding.test",
+    "path": "DeveloperStorybook/Src/Redesign/Util/useEasedBinding.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useEasedBinding",
+    "path": "DeveloperStorybook/Src/Redesign/Util/useEasedBinding",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useEasedDriver",
+    "path": "DeveloperStorybook/Src/Redesign/Util/useEasedDriver",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useEasedNumber.test",
+    "path": "DeveloperStorybook/Src/Redesign/Util/useEasedNumber.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useEasedNumber",
+    "path": "DeveloperStorybook/Src/Redesign/Util/useEasedNumber",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "useElevation",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/Elevation/useElevation",
     "properties": {
@@ -39849,8 +40831,32 @@
   },
   {
     "class": "ModuleScript",
+    "name": "useHeaderBarHeight",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/HeaderBar/useHeaderBarHeight",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "useHistory",
     "path": "DeveloperStorybook/Packages/_Index/ReactUtils/ReactUtils/useHistory",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useIconButtonIndicatorVariants",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/IconButton/useIconButtonIndicatorVariants",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -39971,6 +40977,18 @@
     "class": "ModuleScript",
     "name": "useInputPlatform",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Utility/useInputPlatform/useInputPlatform",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useInputSliderFill",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InputSlider/useInputSliderFill",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -40245,6 +41263,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "useNavigationRailVariants",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/useNavigationRailVariants",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "useNumberInputVariants",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NumberInput/useNumberInputVariants",
     "properties": {
@@ -40319,6 +41349,18 @@
     "class": "ModuleScript",
     "name": "useOverlay",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/Overlay/useOverlay",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useOverlayTransition",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Utility/useOverlayTransition",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -40713,6 +41755,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "useRegionEntry",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/ScreenRegion/useRegionEntry",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "useRegistryStyleSheet",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/Style/useRegistryStyleSheet",
     "properties": {
@@ -40869,6 +41923,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "useSectionHeaderLayout",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/NavigationRail/NavigationRailItem/useSectionHeaderLayout",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "useSegmentedControlVariants",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/SegmentedControl/useSegmentedControlVariants",
     "properties": {
@@ -40883,6 +41949,18 @@
     "class": "ModuleScript",
     "name": "useSelection",
     "path": "DeveloperStorybook/Packages/_Index/ReactUtils/ReactUtils/useSelection",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useSharedViewportBreakpoint",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/Overlay/useSharedViewportBreakpoint",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -40954,7 +42032,7 @@
   {
     "class": "ModuleScript",
     "name": "useSliderCaptureKeys",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/useSliderCaptureKeys",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/useSliderCaptureKeys",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -41013,8 +42091,20 @@
   },
   {
     "class": "ModuleScript",
+    "name": "useSliderValue",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/useSliderValue",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "useSliderVariants",
-    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Slider/useSliderVariants",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalSlider/useSliderVariants",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -41027,6 +42117,18 @@
     "class": "ModuleScript",
     "name": "useSpinnerMotionStates",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Button/useSpinnerMotionStates",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useStableContainer",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Utility/useStableContainer",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -41147,6 +42249,30 @@
     "class": "ModuleScript",
     "name": "useSubmenuHover",
     "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/BaseMenu/useSubmenuHover",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useSurfaceWidth",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/useSurfaceWidth",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useSwipeSession",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/InternalDrawer/useSwipeSession",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -41303,6 +42429,18 @@
     "class": "ModuleScript",
     "name": "useTooltip",
     "path": "DeveloperStorybook/Packages/_Index/DeveloperFramework/DeveloperFramework/UI/Hooks/useTooltip",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "useTruncationFallback",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Components/Metadata/useTruncationFallback",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",
@@ -41817,6 +42955,18 @@
   },
   {
     "class": "ModuleScript",
+    "name": "ViewportBreakpointContext",
+    "path": "DeveloperStorybook/Packages/_Index/Foundation/Foundation/Providers/Overlay/ViewportBreakpointContext",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "viewportCamera",
     "path": "DeveloperStorybook/Packages/_Index/MaterialFramework/MaterialFramework/Util/viewportCamera",
     "properties": {
@@ -42239,6 +43389,18 @@
     "class": "ModuleScript",
     "name": "Window",
     "path": "DeveloperStorybook/Src/Components/Window",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "Window",
+    "path": "DeveloperStorybook/Src/Redesign/Components/Window",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",

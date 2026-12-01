@@ -2120,6 +2120,20 @@
             "Monetization"
           ],
           "MemberType": "Function",
+          "Name": "GetInterstitialAdStatus",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "string"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Monetization"
+          ],
+          "MemberType": "Function",
           "Name": "GetReportAdInfo",
           "Parameters": [],
           "ReturnType": {
@@ -4575,7 +4589,7 @@
             "Category": "Primitive",
             "Name": "null"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "Tags": [
             "Yields"
           ],
@@ -4607,7 +4621,7 @@
             "Category": "Group",
             "Name": "Array"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "Tags": [
             "Yields"
           ],
@@ -4632,7 +4646,7 @@
             "Category": "Group",
             "Name": "Array"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "Tags": [
             "Yields"
           ],
@@ -4657,7 +4671,7 @@
             "Category": "DataType",
             "Name": "RBXScriptSignal"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -4693,7 +4707,7 @@
             "Category": "Primitive",
             "Name": "int"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "Tags": [
             "Yields"
           ],
@@ -5906,14 +5920,14 @@
           "MemberType": "Event",
           "Name": "Ended",
           "Parameters": [],
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
           "MemberType": "Event",
           "Name": "Stopped",
           "Parameters": [],
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -5932,7 +5946,7 @@
             "Category": "Group",
             "Name": "Variant"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -5954,7 +5968,7 @@
             "Category": "Primitive",
             "Name": "null"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -5965,7 +5979,7 @@
             "Category": "Primitive",
             "Name": "null"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -5991,7 +6005,7 @@
             "Category": "Primitive",
             "Name": "null"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -6002,7 +6016,7 @@
             "Category": "Primitive",
             "Name": "null"
           },
-          "Security": "RobloxScriptSecurity",
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -6011,8 +6025,8 @@
           "MemberType": "Property",
           "Name": "AnimationContent",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "None",
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": true,
@@ -6026,12 +6040,12 @@
         },
         {
           "Category": "Playback",
-          "Default": "false",
+          "Default": "true",
           "MemberType": "Property",
           "Name": "AutoPlay",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "None",
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": true,
@@ -6071,8 +6085,8 @@
           "MemberType": "Property",
           "Name": "Enabled",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "None",
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": true,
@@ -6090,8 +6104,8 @@
           "MemberType": "Property",
           "Name": "IsPlaying",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "None",
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": false,
@@ -6109,12 +6123,12 @@
         },
         {
           "Category": "Playback",
-          "Default": "false",
+          "Default": "true",
           "MemberType": "Property",
           "Name": "Loop",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "None",
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": true,
@@ -6155,8 +6169,8 @@
           "MemberType": "Property",
           "Name": "ParametersSerialize",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "RobloxSecurity",
+            "Write": "RobloxSecurity"
           },
           "Serialization": {
             "CanLoad": true,
@@ -6178,8 +6192,8 @@
           "MemberType": "Property",
           "Name": "Speed",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "None",
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": true,
@@ -6197,8 +6211,8 @@
           "MemberType": "Property",
           "Name": "TimePosition",
           "Security": {
-            "Read": "RobloxScriptSecurity",
-            "Write": "RobloxScriptSecurity"
+            "Read": "None",
+            "Write": "None"
           },
           "Serialization": {
             "CanLoad": false,
@@ -7034,6 +7048,22 @@
             "Name": "Dictionary"
           },
           "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Animation",
+            "InternalTest"
+          ],
+          "MemberType": "Function",
+          "Name": "GetInternalDebugData",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Dictionary"
+          },
+          "Security": "None",
+          "SimulationAccess": true,
           "ThreadSafety": "Unsafe"
         },
         {
@@ -13434,6 +13464,25 @@
       "Members": [
         {
           "MemberType": "Function",
+          "Name": "CloneAndFixUpForUpload",
+          "Parameters": [
+            {
+              "Name": "root",
+              "Type": {
+                "Category": "Class",
+                "Name": "Instance"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Class",
+            "Name": "Instance"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Function",
           "Name": "FetchAssetQualitySummaryFromGltfAsync",
           "Parameters": [
             {
@@ -13664,6 +13713,75 @@
           "ReturnType": {
             "Category": "Primitive",
             "Name": "string"
+          },
+          "Security": "RobloxScriptSecurity",
+          "Tags": [
+            "Yields"
+          ],
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Function",
+          "Name": "GetBundleUploadParts",
+          "Parameters": [
+            {
+              "Name": "root",
+              "Type": {
+                "Category": "Class",
+                "Name": "Instance"
+              }
+            },
+            {
+              "Name": "bundleTypeId",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "int"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Array"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Function",
+          "Name": "ValidateForUploadAsync",
+          "Parameters": [
+            {
+              "Name": "instances",
+              "Type": {
+                "Category": "Group",
+                "Name": "Array"
+              }
+            },
+            {
+              "Name": "assetTypeIds",
+              "Type": {
+                "Category": "Group",
+                "Name": "Array"
+              }
+            },
+            {
+              "Name": "bundleTypeId",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "int"
+              }
+            },
+            {
+              "Name": "consumerName",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Dictionary"
           },
           "Security": "RobloxScriptSecurity",
           "Tags": [
@@ -14458,6 +14576,28 @@
         },
         {
           "Capabilities": [
+            "PluginOrOpenCloud"
+          ],
+          "MemberType": "Function",
+          "Name": "GetComposedDecalLayers",
+          "Parameters": [
+            {
+              "Name": "decal",
+              "Type": {
+                "Category": "Class",
+                "Name": "Decal"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Array"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
             "AssetRead"
           ],
           "MemberType": "Function",
@@ -14922,6 +15062,36 @@
             "CanLoad": true,
             "CanSave": true
           },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "float"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Environment"
+            ],
+            "Write": [
+              "Environment"
+            ]
+          },
+          "Category": "Appearance",
+          "Default": "0",
+          "MemberType": "Property",
+          "Name": "StartDistance",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -20861,6 +21031,33 @@
           "Capabilities": {
             "Read": [
               "Audio"
+            ],
+            "Write": [
+              "Audio"
+            ]
+          },
+          "Category": "State",
+          "Default": "Stereo",
+          "MemberType": "Property",
+          "Name": "Layout",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Enum",
+            "Name": "AudioChannelLayout"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Audio"
             ]
           },
           "Category": "Data",
@@ -24997,6 +25194,25 @@
             "Category": "Primitive",
             "Name": "bool"
           }
+        },
+        {
+          "Category": "Data",
+          "Default": "false",
+          "MemberType": "Property",
+          "Name": "HighFidelityMotionEnabled",
+          "Security": {
+            "Read": "RobloxScriptSecurity",
+            "Write": "RobloxScriptSecurity"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
         }
       ],
       "MemoryCategory": "Instances",
@@ -25073,9 +25289,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "BackAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -25723,9 +25970,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "FaceAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -25747,9 +26025,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "FrontAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -25771,9 +26080,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "HairAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -25795,9 +26135,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "HeadAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -25867,9 +26238,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "NeckAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -25891,9 +26293,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "ShoulderAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -25915,9 +26348,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "WaistAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26001,9 +26465,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "ClimbAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26637,9 +27132,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "FallAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26661,9 +27187,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "IdleAltAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26685,9 +27242,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "IdleAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26709,9 +27297,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "JumpAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26733,9 +27352,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "MoodAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26757,9 +27407,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "RunAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26781,9 +27462,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "SwimAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26805,9 +27517,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "SwimIdleAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -26829,9 +27572,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "WalkAnimationOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -27919,9 +28693,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "HeadOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -27970,9 +28775,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "LeftArmOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -27994,9 +28830,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "LeftLegOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -28018,9 +28885,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "RightArmOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -28042,9 +28940,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "RightLegOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -28090,9 +29019,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "TorsoOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -28438,9 +29398,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "ClassicPantsOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -28462,9 +29453,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "ClassicShirtOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -28486,9 +29508,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "ClassicTShirtOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29309,9 +30362,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "DressSkirtAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29333,9 +30417,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "JacketAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29357,9 +30472,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "LeftShoeAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29405,9 +30551,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "PantsAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29429,9 +30606,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "RightShoeAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29453,9 +30661,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "ShirtAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29477,9 +30716,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "ShortsAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29501,9 +30771,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "SweaterAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -29525,9 +30826,40 @@
             "Write": "None"
           },
           "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "AvatarAppearance"
+            ]
+          },
+          "Category": "Data",
+          "Default": "-1",
+          "MemberType": "Property",
+          "Name": "TShirtAccessoryOverrideStorage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
             "CanLoad": true,
             "CanSave": true
           },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -30070,6 +31402,20 @@
           "ThreadSafety": "Unsafe"
         },
         {
+          "Capabilities": [
+            "InternalTest"
+          ],
+          "MemberType": "Function",
+          "Name": "ClearMockSelfieInput",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        },
+        {
           "MemberType": "Function",
           "Name": "CreateCageMeshPartsWithScaleForExportAsync",
           "Parameters": [
@@ -30515,10 +31861,33 @@
           "ThreadSafety": "Unsafe"
         },
         {
+          "Capabilities": [
+            "InternalTest"
+          ],
+          "MemberType": "Function",
+          "Name": "SetMockSelfieInput",
+          "Parameters": [
+            {
+              "Name": "mockImage",
+              "Type": {
+                "Category": "Class",
+                "Name": "EditableImage"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        },
+        {
           "MemberType": "Function",
           "Name": "ValidateUGCAccessoryAsync",
           "Parameters": [
             {
+              "Default": "nil",
               "Name": "player",
               "Type": {
                 "Category": "Class",
@@ -30526,6 +31895,7 @@
               }
             },
             {
+              "Default": "nil",
               "Name": "accessory",
               "Type": {
                 "Category": "Class",
@@ -30533,6 +31903,7 @@
               }
             },
             {
+              "Default": "Unknown",
               "Name": "accessoryType",
               "Type": {
                 "Category": "Enum",
@@ -30555,6 +31926,7 @@
           "Name": "ValidateUGCBodyPartAsync",
           "Parameters": [
             {
+              "Default": "nil",
               "Name": "player",
               "Type": {
                 "Category": "Class",
@@ -30562,6 +31934,7 @@
               }
             },
             {
+              "Default": "nil",
               "Name": "instance",
               "Type": {
                 "Category": "Class",
@@ -30569,6 +31942,7 @@
               }
             },
             {
+              "Default": "Head",
               "Name": "bodyPart",
               "Type": {
                 "Category": "Enum",
@@ -30591,6 +31965,7 @@
           "Name": "ValidateUGCFullBodyAsync",
           "Parameters": [
             {
+              "Default": "nil",
               "Name": "player",
               "Type": {
                 "Category": "Class",
@@ -30598,6 +31973,7 @@
               }
             },
             {
+              "Default": "nil",
               "Name": "humanoidDescription",
               "Type": {
                 "Category": "Class",
@@ -54578,6 +55954,102 @@
       "Members": [
         {
           "Capabilities": [
+            "Animation"
+          ],
+          "MemberType": "Function",
+          "Name": "GetControl",
+          "Parameters": [
+            {
+              "Name": "name",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "float"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Animation"
+          ],
+          "MemberType": "Function",
+          "Name": "GetControlNames",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Array"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Animation"
+          ],
+          "MemberType": "Function",
+          "Name": "SetControl",
+          "Parameters": [
+            {
+              "Name": "name",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            },
+            {
+              "Name": "value",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "float"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Animation"
+            ]
+          },
+          "Category": "Data",
+          "Default": "",
+          "MemberType": "Property",
+          "Name": "CustomControlNames",
+          "Security": {
+            "Read": "RobloxScriptSecurity",
+            "Write": "RobloxScriptSecurity"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "string"
+          }
+        }
+      ],
+      "MemoryCategory": "Animation",
+      "Name": "CustomFaceControls",
+      "Superclass": "FaceControls"
+    },
+    {
+      "Members": [
+        {
+          "Capabilities": [
             "InternalTest"
           ],
           "MemberType": "Function",
@@ -56810,6 +58282,17 @@
       "Superclass": "ServiceProvider",
       "Tags": [
         "NotCreatable"
+      ]
+    },
+    {
+      "Members": [],
+      "MemoryCategory": "Instances",
+      "Name": "DataModelChangeLogService",
+      "Superclass": "Instance",
+      "Tags": [
+        "NotCreatable",
+        "Service",
+        "NotReplicated"
       ]
     },
     {
@@ -70167,6 +71650,63 @@
           "ThreadSafety": "Unsafe"
         },
         {
+          "MemberType": "Event",
+          "Name": "ScreenContextReplaying",
+          "Parameters": [
+            {
+              "Name": "fullscreenViewport",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Rect"
+              }
+            },
+            {
+              "Name": "hardwareSafeAreaInsetTopLeft",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "hardwareSafeAreaInsetBottomRight",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "coreUISafeAreaInsetTopLeft",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "coreUISafeAreaInsetBottomRight",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Vector2"
+              }
+            },
+            {
+              "Name": "topbarInset",
+              "Type": {
+                "Category": "DataType",
+                "Name": "Rect"
+              }
+            },
+            {
+              "Name": "rawScreenScale",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "float"
+              }
+            }
+          ],
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
           "MemberType": "Function",
           "Name": "ExitPlayback",
           "Parameters": [],
@@ -76075,7 +77615,7 @@
         },
         {
           "Category": "State",
-          "Default": "0",
+          "Default": "",
           "MemberType": "Property",
           "Name": "ConversationId",
           "Security": {
@@ -76093,7 +77633,7 @@
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
-            "Name": "int64"
+            "Name": "string"
           }
         },
         {
@@ -79171,6 +80711,14 @@
               "Type": {
                 "Category": "Primitive",
                 "Name": "string"
+              }
+            },
+            {
+              "Default": "false",
+              "Name": "applyFlagsDangerous",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "bool"
               }
             }
           ],
@@ -98695,6 +100243,20 @@
           "ThreadSafety": "Unsafe"
         },
         {
+          "Capabilities": [
+            "Input"
+          ],
+          "MemberType": "Function",
+          "Name": "Recalibrate",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        },
+        {
           "Capabilities": {
             "Read": [
               "Input"
@@ -99040,6 +100602,35 @@
             "CanLoad": true,
             "CanSave": true
           },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "float"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Input"
+            ]
+          },
+          "Category": "Data",
+          "Default": "0.200000003",
+          "MemberType": "Property",
+          "Name": "ReleasedThresholdStorage",
+          "Security": {
+            "Read": "RobloxSecurity",
+            "Write": "RobloxSecurity"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "Hidden",
+            "NotReplicated",
+            "NotScriptable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "Primitive",
@@ -107549,6 +109140,29 @@
           "ValueType": {
             "Category": "Primitive",
             "Name": "bool"
+          }
+        },
+        {
+          "Category": "Data",
+          "Default": "1, 1, 1",
+          "MemberType": "Property",
+          "Name": "NormalizationScale",
+          "Security": {
+            "Read": "RobloxSecurity",
+            "Write": "RobloxSecurity"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": false
+          },
+          "Tags": [
+            "Hidden",
+            "NotScriptable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Vector3"
           }
         },
         {
@@ -119438,6 +121052,30 @@
           }
         },
         {
+          "Category": "Data",
+          "Default": "__api_dump_no_string_value__",
+          "MemberType": "Property",
+          "Name": "SlimNormalizationData",
+          "Security": {
+            "Read": "RobloxSecurity",
+            "Write": "RobloxSecurity"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "Hidden",
+            "NotReplicated",
+            "NotScriptable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "SharedString"
+          }
+        },
+        {
           "Category": "Pivot",
           "Default": "0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1",
           "MemberType": "Property",
@@ -120902,6 +122540,35 @@
       "Superclass": "Instance",
       "Tags": [
         "NotCreatable",
+        "NotReplicated"
+      ]
+    },
+    {
+      "Members": [],
+      "MemoryCategory": "Instances",
+      "Name": "NavigationGenerator",
+      "Superclass": "Instance"
+    },
+    {
+      "Members": [],
+      "MemoryCategory": "Instances",
+      "Name": "NavigationLink",
+      "Superclass": "Instance"
+    },
+    {
+      "Members": [],
+      "MemoryCategory": "Instances",
+      "Name": "NavigationModifier",
+      "Superclass": "Instance"
+    },
+    {
+      "Members": [],
+      "MemoryCategory": "Instances",
+      "Name": "NavigationService",
+      "Superclass": "Instance",
+      "Tags": [
+        "NotCreatable",
+        "Service",
         "NotReplicated"
       ]
     },
@@ -124884,6 +126551,60 @@
           "Capabilities": {
             "Read": [
               "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "Appearance",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "AlphaErosion",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "BaseWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
             ]
           },
           "Category": "Appearance",
@@ -124926,6 +126647,249 @@
           "ValueType": {
             "Category": "DataType",
             "Name": "ColorSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "__api_dump_no_string_value__",
+          "MemberType": "Property",
+          "Name": "DetailContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Content"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "false",
+          "MemberType": "Property",
+          "Name": "DetailEnabled",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailRotSpeed",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "DetailSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "DetailWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
           }
         },
         {
@@ -125766,6 +127730,222 @@
           "Capabilities": {
             "Read": [
               "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "__api_dump_no_string_value__",
+          "MemberType": "Property",
+          "Name": "WarpContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Content"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "false",
+          "MemberType": "Property",
+          "Name": "WarpEnabled",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpRotSpeed",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "WarpSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
             ]
           },
           "Category": "Particles",
@@ -125947,6 +128127,66 @@
             ]
           },
           "Category": "Appearance",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "AlphaErosion",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "BaseWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "Appearance",
           "Default": "0",
           "MemberType": "Property",
           "Name": "Blend",
@@ -126016,6 +128256,276 @@
           "ValueType": {
             "Category": "DataType",
             "Name": "ColorSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "__api_dump_no_string_value__",
+          "MemberType": "Property",
+          "Name": "DetailContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Content"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "false",
+          "MemberType": "Property",
+          "Name": "DetailEnabled",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailRotSpeed",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "DetailSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterDetail",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "DetailSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "DetailWarpStrength",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
           }
         },
         {
@@ -126714,6 +129224,246 @@
             "CanLoad": true,
             "CanSave": true
           },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "__api_dump_no_string_value__",
+          "MemberType": "Property",
+          "Name": "WarpContent",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "Content"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "false",
+          "MemberType": "Property",
+          "Name": "WarpEnabled",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpRotation",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpRotSpeed",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberRange"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedX",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpScrollSpeedY",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 1 0 1 1 0 ",
+          "MemberType": "Property",
+          "Name": "WarpSize",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "DataType",
+            "Name": "NumberSequence"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Basic"
+            ],
+            "Write": [
+              "Basic"
+            ]
+          },
+          "Category": "EmitterWarp",
+          "Default": "0 0 0 1 0 0 ",
+          "MemberType": "Property",
+          "Name": "WarpSquash",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "Tags": [
+            "NotBrowsable"
+          ],
           "ThreadSafety": "ReadSafe",
           "ValueType": {
             "Category": "DataType",
@@ -131736,6 +134486,27 @@
             "Players"
           ],
           "MemberType": "Event",
+          "Name": "InitialSpawnPredicted",
+          "Parameters": [
+            {
+              "Name": "spawnCFrame",
+              "Type": {
+                "Category": "DataType",
+                "Name": "CFrame"
+              }
+            }
+          ],
+          "Security": "RobloxSecurity",
+          "Tags": [
+            "Hidden"
+          ],
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Players"
+          ],
+          "MemberType": "Event",
           "Name": "InstancePinned",
           "Parameters": [
             {
@@ -131810,6 +134581,19 @@
               }
             }
           ],
+          "Security": "RobloxSecurity",
+          "Tags": [
+            "Hidden"
+          ],
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Players"
+          ],
+          "MemberType": "Event",
+          "Name": "JoinAdFinished",
+          "Parameters": [],
           "Security": "RobloxSecurity",
           "Tags": [
             "Hidden"
@@ -133377,7 +136161,12 @@
           },
           "Security": "LocalUserSecurity",
           "Tags": [
-            "Yields"
+            "Yields",
+            "Deprecated",
+            {
+              "PreferredDescriptorName": "LoadCharacterAsync",
+              "ThreadSafety": "Unknown"
+            }
           ],
           "ThreadSafety": "Unsafe"
         },
@@ -145206,6 +147995,124 @@
             "DataStore"
           ],
           "MemberType": "Function",
+          "Name": "GetValue",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Variant"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "DataStore"
+            ],
+            "Write": [
+              "DataStore"
+            ]
+          },
+          "Category": "Data",
+          "Default": "__api_dump_class_not_creatable__",
+          "MemberType": "Property",
+          "Name": "Id",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": true
+          },
+          "Tags": [
+            "ReadOnly",
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "string"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "DataStore"
+            ],
+            "Write": [
+              "DataStore"
+            ]
+          },
+          "Category": "Data",
+          "Default": "__api_dump_class_not_creatable__",
+          "MemberType": "Property",
+          "Name": "Key",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": true
+          },
+          "Tags": [
+            "ReadOnly",
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "string"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "DataStore"
+            ],
+            "Write": [
+              "DataStore"
+            ]
+          },
+          "Category": "Data",
+          "Default": "__api_dump_class_not_creatable__",
+          "MemberType": "Property",
+          "Name": "PublishedAt",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": false,
+            "CanSave": true
+          },
+          "Tags": [
+            "ReadOnly",
+            "NotReplicated"
+          ],
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "int64"
+          }
+        }
+      ],
+      "MemoryCategory": "Instances",
+      "Name": "QueueMessage",
+      "Superclass": "Instance",
+      "Tags": [
+        "NotCreatable",
+        "NotReplicated"
+      ]
+    },
+    {
+      "Members": [
+        {
+          "Capabilities": [
+            "DataStore"
+          ],
+          "MemberType": "Function",
           "Name": "GetStandardQueue",
           "Parameters": [
             {
@@ -155059,6 +157966,130 @@
       "Members": [
         {
           "MemberType": "Event",
+          "Name": "ActiveDocumentChanged",
+          "Parameters": [
+            {
+              "Name": "uri",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            }
+          ],
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Event",
+          "Name": "DiagnosticsChanged",
+          "Parameters": [
+            {
+              "Name": "updates",
+              "Type": {
+                "Category": "Group",
+                "Name": "Array"
+              }
+            }
+          ],
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Function",
+          "Name": "GetActiveDocumentUri",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "string"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Function",
+          "Name": "GetDiagnostics",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Group",
+            "Name": "Array"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Function",
+          "Name": "OpenDiagnostic",
+          "Parameters": [
+            {
+              "Name": "uri",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            },
+            {
+              "Name": "diagnosticIndex",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "int"
+              }
+            },
+            {
+              "Default": "false",
+              "Name": "tempTab",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "bool"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "MemberType": "Function",
+          "Name": "OpenDiagnosticDocumentation",
+          "Parameters": [
+            {
+              "Name": "uri",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "string"
+              }
+            },
+            {
+              "Name": "diagnosticIndex",
+              "Type": {
+                "Category": "Primitive",
+                "Name": "int"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        }
+      ],
+      "MemoryCategory": "Instances",
+      "Name": "ScriptDiagnosticsService",
+      "Superclass": "Instance",
+      "Tags": [
+        "NotCreatable",
+        "Service",
+        "NotReplicated"
+      ]
+    },
+    {
+      "Members": [
+        {
+          "MemberType": "Event",
           "Name": "SelectionChanged",
           "Parameters": [
             {
@@ -161445,6 +164476,9 @@
             "Name": "Instance"
           },
           "Security": "None",
+          "Tags": [
+            "Deprecated"
+          ],
           "ThreadSafety": "Unsafe"
         },
         {
@@ -161470,6 +164504,9 @@
             }
           ],
           "Security": "None",
+          "Tags": [
+            "Deprecated"
+          ],
           "ThreadSafety": "Unsafe"
         },
         {
@@ -161552,6 +164589,9 @@
             }
           ],
           "Security": "None",
+          "Tags": [
+            "Deprecated"
+          ],
           "ThreadSafety": "Unsafe"
         },
         {
@@ -161760,7 +164800,8 @@
           },
           "Security": "None",
           "Tags": [
-            "Yields"
+            "Yields",
+            "Deprecated"
           ],
           "ThreadSafety": "Unsafe"
         },
@@ -162179,6 +165220,9 @@
             "Name": "null"
           },
           "Security": "None",
+          "Tags": [
+            "Deprecated"
+          ],
           "ThreadSafety": "Unsafe"
         },
         {
@@ -166103,7 +169147,7 @@
           "Name": "PublishAsync",
           "Parameters": [
             {
-              "Name": "data",
+              "Name": "messageValue",
               "Type": {
                 "Category": "Group",
                 "Name": "Variant"
@@ -166439,6 +169483,34 @@
         {
           "Capabilities": {
             "Read": [
+              "UI",
+              "PluginOrOpenCloud"
+            ],
+            "Write": [
+              "PluginOrOpenCloud"
+            ]
+          },
+          "Category": "Behavior",
+          "Default": "__api_dump_class_not_creatable__",
+          "MemberType": "Property",
+          "Name": "InteractionMode",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Enum",
+            "Name": "UIInteractionMode"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
               "UI"
             ]
           },
@@ -166680,6 +169752,44 @@
             "Name": "null"
           },
           "Security": "RobloxScriptSecurity",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Players",
+            "PluginOrOpenCloud"
+          ],
+          "MemberType": "Function",
+          "Name": "GetLoadCharacterLayeredClothing",
+          "Parameters": [],
+          "ReturnType": {
+            "Category": "Enum",
+            "Name": "LoadCharacterLayeredClothing"
+          },
+          "Security": "None",
+          "ThreadSafety": "Unsafe"
+        },
+        {
+          "Capabilities": [
+            "Players",
+            "PluginOrOpenCloud"
+          ],
+          "MemberType": "Function",
+          "Name": "SetLoadCharacterLayeredClothing",
+          "Parameters": [
+            {
+              "Name": "mode",
+              "Type": {
+                "Category": "Enum",
+                "Name": "LoadCharacterLayeredClothing"
+              }
+            }
+          ],
+          "ReturnType": {
+            "Category": "Primitive",
+            "Name": "null"
+          },
+          "Security": "None",
           "ThreadSafety": "Unsafe"
         },
         {
@@ -190384,6 +193494,30 @@
             ]
           },
           "Category": "Behavior",
+          "Default": "false",
+          "MemberType": "Property",
+          "Name": "DeliverMessage",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Primitive",
+            "Name": "bool"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Chat"
+            ]
+          },
+          "Category": "Behavior",
           "Default": "true",
           "MemberType": "Property",
           "Name": "Enabled",
@@ -190399,6 +193533,30 @@
           "ValueType": {
             "Category": "Primitive",
             "Name": "bool"
+          }
+        },
+        {
+          "Capabilities": {
+            "Read": [
+              "Chat"
+            ]
+          },
+          "Category": "Behavior",
+          "Default": "StartsWith",
+          "MemberType": "Property",
+          "Name": "MatchMode",
+          "Security": {
+            "Read": "None",
+            "Write": "None"
+          },
+          "Serialization": {
+            "CanLoad": true,
+            "CanSave": true
+          },
+          "ThreadSafety": "ReadSafe",
+          "ValueType": {
+            "Category": "Enum",
+            "Name": "TextChatCommandMatchMode"
           }
         },
         {
@@ -219228,28 +222386,6 @@
           }
         },
         {
-          "Category": "Behavior",
-          "Default": "__api_dump_class_not_creatable__",
-          "MemberType": "Property",
-          "Name": "ReplicateInstanceDestroySetting",
-          "Security": {
-            "Read": "None",
-            "Write": "None"
-          },
-          "Serialization": {
-            "CanLoad": true,
-            "CanSave": true
-          },
-          "Tags": [
-            "NotScriptable"
-          ],
-          "ThreadSafety": "ReadSafe",
-          "ValueType": {
-            "Category": "Enum",
-            "Name": "ReplicateInstanceDestroySetting"
-          }
-        },
-        {
           "Capabilities": {
             "Read": [
               "PluginOrOpenCloud"
@@ -227791,6 +230927,10 @@
           "Value": 1
         },
         {
+          "Name": "Global",
+          "Value": 4
+        },
+        {
           "Name": "Group",
           "Value": 2
         },
@@ -230693,6 +233833,10 @@
           "Value": 0
         },
         {
+          "Name": "CFrame",
+          "Value": 5
+        },
+        {
           "Name": "Direction1D",
           "Value": 1
         },
@@ -230822,6 +233966,10 @@
         {
           "Name": "HomeCarousel",
           "Value": 2
+        },
+        {
+          "Name": "InterstitialAd",
+          "Value": 4
         },
         {
           "Name": "WatchPage",
@@ -231223,6 +234371,10 @@
           "Value": 103
         },
         {
+          "Name": "Gravity",
+          "Value": 1075
+        },
+        {
           "Name": "GreaterThan",
           "Value": 62
         },
@@ -231371,6 +234523,10 @@
           "Value": 60
         },
         {
+          "Name": "LinearAcceleration",
+          "Value": 1070
+        },
+        {
           "Name": "M",
           "Value": 109
         },
@@ -231494,6 +234650,14 @@
           "Value": 124
         },
         {
+          "Name": "PitchRate",
+          "Value": 1062
+        },
+        {
+          "Name": "PitchTilt",
+          "Value": 1080
+        },
+        {
           "Name": "Plus",
           "Value": 43
         },
@@ -231566,6 +234730,18 @@
           "Value": 312
         },
         {
+          "Name": "RollRate",
+          "Value": 1064
+        },
+        {
+          "Name": "RollTilt",
+          "Value": 1081
+        },
+        {
+          "Name": "RotationRate",
+          "Value": 1061
+        },
+        {
           "Name": "S",
           "Value": 115
         },
@@ -231592,6 +234768,10 @@
         {
           "Name": "Space",
           "Value": 32
+        },
+        {
+          "Name": "SpatialOrientation",
+          "Value": 1082
         },
         {
           "Name": "SysReq",
@@ -232383,6 +235563,10 @@
         {
           "Name": "Y",
           "Value": 121
+        },
+        {
+          "Name": "YawRate",
+          "Value": 1063
         },
         {
           "Name": "Z",
@@ -233562,16 +236746,16 @@
     {
       "Items": [
         {
-          "Name": "ChildExploitation",
-          "Value": 0
+          "Name": "Bullying",
+          "Value": 11
         },
         {
-          "Name": "DiscriminationSlursAndHateSpeech",
-          "Value": 4
+          "Name": "Discrimination",
+          "Value": 12
         },
         {
-          "Name": "IllegalAndRegulatedGoodsAndActivities",
-          "Value": 8
+          "Name": "HighSeverity",
+          "Value": 10
         },
         {
           "Name": "Other",
@@ -233582,28 +236766,12 @@
           "Value": 9
         },
         {
-          "Name": "RealWorldSensitiveEvents",
-          "Value": 5
+          "Name": "RomanticOrSexual",
+          "Value": 14
         },
         {
-          "Name": "RomanticAndSexualContent",
-          "Value": 7
-        },
-        {
-          "Name": "SuicideSelfInjuryAndHarmfulBehavior",
-          "Value": 1
-        },
-        {
-          "Name": "TerrorismAndViolentExtremism",
-          "Value": 3
-        },
-        {
-          "Name": "ThreatsBullyingAndHarassment",
-          "Value": 2
-        },
-        {
-          "Name": "ViolentContentAndGore",
-          "Value": 6
+          "Name": "Violence",
+          "Value": 13
         }
       ],
       "Name": "ModerationResultLabel"
@@ -239410,6 +242578,23 @@
     {
       "Items": [
         {
+          "Name": "Exact",
+          "Value": 1
+        },
+        {
+          "Name": "StartsWith",
+          "Value": 0
+        },
+        {
+          "Name": "WholeWord",
+          "Value": 2
+        }
+      ],
+      "Name": "TextChatCommandMatchMode"
+    },
+    {
+      "Items": [
+        {
           "Name": "Floodchecked",
           "Value": 5
         },
@@ -240261,6 +243446,23 @@
         }
       ],
       "Name": "UIFlexMode"
+    },
+    {
+      "Items": [
+        {
+          "Name": "AllowUserChoice",
+          "Value": 0
+        },
+        {
+          "Name": "FocusSelection",
+          "Value": 1
+        },
+        {
+          "Name": "VirtualCursor",
+          "Value": 2
+        }
+      ],
+      "Name": "UIInteractionMode"
     },
     {
       "Items": [
@@ -241408,6 +244610,31 @@
         }
       ],
       "Name": "WhisperChatPrivacyMode"
+    },
+    {
+      "Items": [
+        {
+          "Name": "InGameMenu",
+          "Value": 2
+        },
+        {
+          "Name": "KeyboardShortcut",
+          "Value": 1
+        },
+        {
+          "Name": "OsWindowControl",
+          "Value": 0
+        },
+        {
+          "Name": "Programmatic",
+          "Value": 4
+        },
+        {
+          "Name": "TitleBar",
+          "Value": 3
+        }
+      ],
+      "Name": "WindowFullscreenMethod"
     },
     {
       "Items": [

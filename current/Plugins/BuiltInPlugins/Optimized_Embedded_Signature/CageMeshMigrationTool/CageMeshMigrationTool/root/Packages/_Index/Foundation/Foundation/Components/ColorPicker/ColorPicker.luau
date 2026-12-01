@@ -8,8 +8,10 @@ local ColorInputs = require(Foundation.Components.ColorPicker.ColorInputs)
 local ColorSlider = require(Foundation.Components.ColorPicker.ColorSlider)
 local ColorSliderType = require(Foundation.Enums.ColorSliderType)
 local SVPicker = require(Foundation.Components.ColorPicker.SVPicker)
+local StandaloneColorSlider = require(Foundation.Components.ColorSlider)
 local View = require(Foundation.Components.View)
 type ColorInputMode = ColorInputMode.ColorInputMode
+local Flags = require(Foundation.Utility.Flags)
 local colorUtils = require(Foundation.Components.ColorPicker.colorUtils)
 local useTokens = require(Foundation.Providers.Style.useTokens)
 local withCommonProps = require(Foundation.Utility.withCommonProps)
@@ -20,14 +22,22 @@ type CommonProps = Types.CommonProps
 type PartialColorHSV = Types.PartialColorHSV
 
 export type ColorPickerProps = {
+	-- Starting color as Color3 or partial HSV.
 	initialColor: Color3? | PartialColorHSV?,
+	-- Starting alpha in `0`–`1`. Defaults to `1`.
 	initialAlpha: number?,
+	-- Called whenever the selected color changes.
 	onColorChanged: (newColor: Color3, brickColor: BrickColor?) -> (),
+	-- Called whenever the alpha slider changes. Omit to hide alpha controls.
 	onAlphaChanged: ((newAlpha: number) -> ())?,
+	-- Called when a drag interaction on a picker surface starts.
 	onDragStarted: (() -> ())?,
+	-- Called when a drag interaction on a picker surface ends.
 	onDragEnded: (() -> ())?,
+	-- Input modes offered in the mode switcher.
 	availableModes: { ColorInputMode }?,
 
+	-- Initially selected input mode. Defaults to `ColorInputMode.RGB`.
 	initialMode: ColorInputMode?,
 } & CommonProps
 
@@ -73,6 +83,7 @@ local function ColorPicker(colorPickerProps: ColorPickerProps)
 
 	local isUpdatingFromHSV = React.useRef(false)
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	React.useEffect(function()
 		local initialMode = props.initialMode
 
@@ -191,30 +202,53 @@ local function ColorPicker(colorPickerProps: ColorPickerProps)
 				else nil,
 
 			HueSlider = if currentMode ~= ColorInputMode.Brick
-				then React.createElement(ColorSlider, {
-					sliderType = ColorSliderType.Hue,
-					value = currentHue,
-					onValueChanged = function(newH)
-						updateColor(newH, currentSaturation:getValue(), currentValue:getValue())
-					end,
-					onDragStarted = props.onDragStarted,
-					onDragEnded = props.onDragEnded,
-					LayoutOrder = 3,
-					testId = `{props.testId}--hue-slider`,
-				})
+				then if Flags.FoundationColorPickerSliderRebuild
+					then React.createElement(StandaloneColorSlider, {
+						type = ColorSliderType.Hue,
+						value = currentHue,
+						onValueChanged = function(newH)
+							updateColor(newH, currentSaturation:getValue(), currentValue:getValue())
+						end,
+						onDragStarted = props.onDragStarted,
+						onDragEnded = props.onDragEnded,
+						LayoutOrder = 3,
+						testId = `{props.testId}--hue-slider`,
+					})
+					else React.createElement(ColorSlider, {
+						sliderType = ColorSliderType.Hue,
+						value = currentHue,
+						onValueChanged = function(newH)
+							updateColor(newH, currentSaturation:getValue(), currentValue:getValue())
+						end,
+						onDragStarted = props.onDragStarted,
+						onDragEnded = props.onDragEnded,
+						LayoutOrder = 3,
+						testId = `{props.testId}--hue-slider`,
+					})
 				else nil,
 
 			AlphaSlider = if showAlpha
-				then React.createElement(ColorSlider, {
-					sliderType = ColorSliderType.Alpha,
-					value = alpha,
-					baseColor = displayColor :: React.Binding<Color3>,
-					onValueChanged = onAlphaChanged,
-					onDragStarted = props.onDragStarted,
-					onDragEnded = props.onDragEnded,
-					LayoutOrder = 4,
-					testId = `{props.testId}--alpha-slider`,
-				})
+				then if Flags.FoundationColorPickerSliderRebuild
+					then React.createElement(StandaloneColorSlider, {
+						type = ColorSliderType.Alpha,
+						value = alpha,
+						baseColor = displayColor :: React.Binding<Color3>,
+						onValueChanged = onAlphaChanged,
+						onDragStarted = props.onDragStarted,
+						onDragEnded = props.onDragEnded,
+						LayoutOrder = 4,
+						testId = `{props.testId}--alpha-slider`,
+					})
+					else React.createElement(ColorSlider, {
+						sliderType = ColorSliderType.Alpha,
+						value = alpha,
+						baseColor = displayColor :: React.Binding<Color3>,
+						onValueChanged = onAlphaChanged,
+						onDragStarted = props.onDragStarted,
+						onDragEnded = props.onDragEnded,
+						LayoutOrder = 4,
+						testId = `{props.testId}--alpha-slider`,
+					})
 				else nil,
 		}
 	)

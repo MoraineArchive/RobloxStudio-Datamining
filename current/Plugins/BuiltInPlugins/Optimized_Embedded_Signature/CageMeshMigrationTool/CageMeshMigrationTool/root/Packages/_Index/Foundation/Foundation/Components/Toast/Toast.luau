@@ -25,9 +25,13 @@ type ButtonVariant = ButtonVariant.ButtonVariant
 type FillBehavior = FillBehavior.FillBehavior
 
 export type ToastProps = {
+	-- Primary heading of the toast.
 	title: string?,
+	-- Supporting body copy under the title.
 	text: string?,
+	-- Leading image asset (FoundationImages key or asset URI). Not a BuilderIcons name.
 	icon: string?,
+	-- Up to two action buttons rendered under the body.
 	actions: { Types.ActionProps }?,
 
 	-- Width of the toast. If not defined, toast will be `400px` wide on desktop.
@@ -75,6 +79,7 @@ local function Toast(toastProps: ToastProps, ref: React.Ref<GuiObject>?)
 	local hasIcon = props.icon and props.icon ~= ""
 	local hasTitle = props.title and props.title ~= ""
 	local hasBody = props.text and props.text ~= ""
+	-- lute-lint-ignore(rulesOfHooks) UIBLOX-5675
 	local width = props.width or UDim.new(0, useScaledValue(DEFAULT_TOAST_WIDTH))
 
 	return React.createElement(

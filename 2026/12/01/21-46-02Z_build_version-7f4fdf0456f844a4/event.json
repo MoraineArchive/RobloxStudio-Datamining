@@ -1,0 +1,31 @@
+{
+  "archivePath": "2026/12/01/21-46-02Z_build_version-7f4fdf0456f844a4",
+  "commit": {
+    "body": "Build files        +0 ~3 -0\nAPI files          +0 ~3 -0\nPlugins files      +467 ~483 -497\nLuaPackages files  +244 ~217 -165\nNative files       +0 ~10 -0\nResources files    +16 ~56 -1\nFastVariables files +0 ~3 -0\nLiveSettings files +0 ~1 -0\nWeb files          +0 ~24 -0\nPackages           +0 ~16 -0\nFiles              +262 ~385 -174\nAPI Classes        +8 ~0 -0\nAPI Members        +70 ~67 -1\nAPI Enums          +3 ~0 -0\nEnumItems          +28 ~0 -9\nPlugins sources    +447 ~335 -458\nLuaPackages sources +237 ~206 -160\nResources          +16 ~41 -1\nFastVariables      +35 ~1574 -19\nLiveSettings       +118 ~13 -2",
+    "subject": "1 December 2026 - Build 0.749.0.7491426 (version-7f4fdf0456f844a4)"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 3
+  },
+  "guid": "version-7f4fdf0456f844a4",
+  "id": "19075b4c32eb8fa892e1877ade283c8b1e10279a2916e77fdd22bc88206c4d85",
+  "observedAt": "2026-12-01T21:46:02.867Z",
+  "product": "Studio",
+  "schemaVersion": 1,
+  "surfaces": [
+    "Build",
+    "API",
+    "Plugins",
+    "LuaPackages",
+    "Native",
+    "Resources",
+    "FastVariables",
+    "LiveSettings",
+    "Web"
+  ],
+  "target": "WindowsStudio64",
+  "type": "build.changed",
+  "upstreamChange": true,
+  "version": "0.749.0.7491426"
+}

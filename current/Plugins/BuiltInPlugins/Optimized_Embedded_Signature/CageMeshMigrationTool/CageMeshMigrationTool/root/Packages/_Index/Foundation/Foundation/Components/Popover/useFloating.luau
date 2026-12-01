@@ -1,9 +1,11 @@
 local Foundation = script:FindFirstAncestor("Foundation")
 local Packages = Foundation.Parent
 
+local Flags = require(Foundation.Utility.Flags)
 local PopoverAlign = require(Foundation.Enums.PopoverAlign)
 local PopoverSide = require(Foundation.Enums.PopoverSide)
 local React = require(Packages.React)
+local getHardwareSafeAreaInsets = require(Foundation.Components.Sheet.getHardwareSafeAreaInsets)
 local positioning = require(script.Parent.positioning)
 
 local Types = require(Foundation.Components.Types)
@@ -30,6 +32,7 @@ local function useConnectSignals(
 )
 	local connections = React.useRef({})
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	React.useLayoutEffect(function()
 		if instance ~= nil then
 			for _, signalName in signalNames do
@@ -53,6 +56,41 @@ local function useConnectSignals(
 			end
 		end
 	end, { instance, callbackRef } :: { unknown })
+end
+
+-- Absolute positions can differ by sub-pixel rounding, so edges within this distance count as the same edge.
+local SAFE_AREA_EDGE_TOLERANCE = 1
+
+-- The overlay is inset by the device safe area, but surfaces may bleed into it to reach the physical
+-- screen edge (e.g. console side sheets), so their anchors are visible while outside the overlay.
+local function getAnchorVisibilityBounds(overlay: GuiBase2d, overlayRect: Rect): Rect
+	-- OverlayProvider passes a frame inside its ScreenGui, so check the ScreenGui that owns the overlay.
+	local overlayScreenGui = if overlay:IsA("ScreenGui")
+		then overlay
+		else overlay:FindFirstAncestorWhichIsA("ScreenGui")
+	if not overlayScreenGui or overlayScreenGui.ScreenInsets ~= Enum.ScreenInsets.DeviceSafeInsets then
+		return overlayRect
+	end
+
+	-- Only overlay edges on the safe-area edge border the margin; others (e.g. above the on-screen keyboard) do not.
+	local safeAreaMin = overlayScreenGui.AbsolutePosition
+	local safeAreaMax = safeAreaMin + overlayScreenGui.AbsoluteSize
+	local function getEdgeMargin(overlayEdge: number, safeAreaEdge: number, inset: number): number
+		return if math.abs(overlayEdge - safeAreaEdge) < SAFE_AREA_EDGE_TOLERANCE then inset else 0
+	end
+	local insets = getHardwareSafeAreaInsets()
+	return Rect.new(
+		overlayRect.Min
+			- Vector2.new(
+				getEdgeMargin(overlayRect.Min.X, safeAreaMin.X, insets.left),
+				getEdgeMargin(overlayRect.Min.Y, safeAreaMin.Y, insets.top)
+			),
+		overlayRect.Max
+			+ Vector2.new(
+				getEdgeMargin(overlayRect.Max.X, safeAreaMax.X, insets.right),
+				getEdgeMargin(overlayRect.Max.Y, safeAreaMax.Y, insets.bottom)
+			)
+	)
 end
 
 local function useFloating(
@@ -90,10 +128,17 @@ local function useFloating(
 		local anchorRect = Rect.new(anchorPosition, anchorPosition + anchorSize)
 		local screenRect = Rect.new(screenPosition, screenPosition + screenSize)
 
-		-- If the anchor is not visible on the screen, hide the popover
-		if not positioning.isOnScreen(anchorRect, screenRect) then
-			setIsVisible(false)
-			return
+		if Flags.FoundationPopoverClampOffscreenAnchor then
+			if not positioning.isOnScreen(anchorRect, getAnchorVisibilityBounds(overlay, screenRect)) then
+				setIsVisible(false)
+				return
+			end
+		else
+			-- If the anchor is not visible on the screen, hide the popover
+			if not positioning.isOnScreen(anchorRect, screenRect) then
+				setIsVisible(false)
+				return
+			end
 		end
 		local clippingAncestors = (clippingAncestorsRef :: { current: { GuiObject } }).current
 		local clipRect: Rect? = nil
@@ -114,6 +159,12 @@ local function useFloating(
 		if clipRect and not positioning.isOnScreen(anchorRect, clipRect) then
 			setIsVisible(false)
 			return
+		end
+		if Flags.FoundationPopoverClampOffscreenAnchor then
+			if not positioning.isOnScreen(anchorRect, screenRect) then
+				-- Visible in the safe-area margin: keep the popover inside the overlay, against its nearest edge.
+				anchorRect = positioning.clampRectToScreen(anchorRect, screenRect)
+			end
 		end
 
 		local side: PopoverSide = if type(sideConfig) == "table" then sideConfig.position else sideConfig

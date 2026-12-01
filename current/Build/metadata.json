@@ -3,32 +3,32 @@
   "provenance": [
     {
       "bytes": 103,
-      "sha256": "65f85f3667888238fd7d7e575550f05a3b08c4fe0a0f2fada59d71855ce605cf",
+      "sha256": "73421cca8f3cde138eabdac9b5bca9a8222bf9576a216c0fd3805ee95b350ff0",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/WindowsStudio64"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 2529,
-      "sha256": "51a8a0004372758ace335304452ba877c547963f3f7a7c8f0b94da78e0aaf39a",
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 2527,
+      "sha256": "4c8c001e29dfc1ce2087db43079d8df5cd0b89020372405c1cea608e50ce5532",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-rbxPkgManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-rbxPkgManifest.txt"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 2238393,
-      "sha256": "2241c50e392d3ecb3271d27d0d907c689ced6a1b7caadac1d295dea62c49dd51",
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 2249906,
+      "sha256": "f6fb2155eedebc505b0f0e8ec5ae4161a3d29615bd5edf0fa892797b0a26b007",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-rbxManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-rbxManifest.txt"
     }
   ],
   "status": "available",
   "summary": {
     "engineRevision": 1,
-    "guid": "version-8d7a1009c17e4ff8",
-    "manifestFiles": 19343,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
     "packages": 34,
-    "version": "0.748.0.7481526"
+    "version": "0.749.0.7491426"
   },
   "target": "WindowsStudio64"
 }

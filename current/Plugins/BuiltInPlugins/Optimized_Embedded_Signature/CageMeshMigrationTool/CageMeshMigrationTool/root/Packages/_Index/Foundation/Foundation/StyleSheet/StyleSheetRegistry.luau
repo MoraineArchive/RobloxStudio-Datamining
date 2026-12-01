@@ -10,8 +10,6 @@ able to move the registry to a more global scope by using the DataModel as the s
 For now this was avoided to keep the change less disruptive, simpler, and likely much faster.
 Reading the DataModel to get state for every operation can be very slow, especially on Android.
 ]]
--- Clip when Flags.FoundationDontParentToFoundationModule is enabled
-local Foundation = script:FindFirstAncestor("Foundation")
 local FoundationRoot = script.Parent.Parent
 local ColorMode = require(FoundationRoot.Enums.ColorMode)
 local Device = require(FoundationRoot.Enums.Device)
@@ -34,19 +32,11 @@ type OverrideAttributes = getOverrideAttributes.OverrideAttributes
 
 local http = game:GetService("HttpService")
 local registryFolder = Instance.new("Folder")
-if Flags.FoundationDontParentToFoundationModule then
-	registryFolder.Name = "FoundationStyleSheets" .. http:GenerateGUID(false)
-else
-	registryFolder.Name = "FoundationStyleSheets"
-end
+registryFolder.Name = "FoundationStyleSheets" .. http:GenerateGUID(false)
 
-if Flags.FoundationDontParentToFoundationModule then
-	local mainGui = getMainGui()
-	devAssert(mainGui ~= nil, "MainGui not found")
-	registryFolder.Parent = mainGui
-else
-	registryFolder.Parent = Foundation
-end
+local mainGui = getMainGui()
+devAssert(mainGui ~= nil, "MainGui not found")
+registryFolder.Parent = mainGui
 
 type FoundationStyleSheet = {
 	themeName: ThemeName,
@@ -104,18 +94,13 @@ local function createStyleRule(rule: StyleRuleNoTag, tag: string): StyleRule
 	local modifier = if rule.modifier ~= nil then ":" .. rule.modifier else ""
 	local pseudo = if rule.pseudo ~= nil then " ::" .. rule.pseudo else ""
 	local selector = tagSelector .. modifier .. pseudo
-
-	if Flags.FoundationStyleRulePseudoName then
-		if rule.pseudoName ~= nil then
-			selector = selector .. " #" .. rule.pseudoName
-		end
-		-- A named pseudo-instance (e.g. `::UIShadow #layer1`) targets a distinct
-		-- phantom instance, so stacked layers must not fall back to the `>` child
-		-- combinator, which would merge every layer onto the same real child.
-		if rule.pseudo ~= nil and rule.pseudoName == nil then
-			selector = selector .. ", " .. tagSelector .. modifier .. " > " .. rule.pseudo
-		end
-	elseif rule.pseudo ~= nil then
+	if rule.pseudoName ~= nil then
+		selector = selector .. " #" .. rule.pseudoName
+	end
+	-- A named pseudo-instance (e.g. `::UIShadow #layer1`) targets a distinct
+	-- phantom instance, so stacked layers must not fall back to the `>` child
+	-- combinator, which would merge every layer onto the same real child.
+	if rule.pseudo ~= nil and rule.pseudoName == nil then
 		selector = selector .. ", " .. tagSelector .. modifier .. " > " .. rule.pseudo
 	end
 
@@ -153,12 +138,6 @@ local function addRegisteredStyleSheetTags(sheet: FoundationStyleSheet, tags: { 
 		local rule = sheet.rules[tag]
 		if not rule then
 			continue
-		end
-		if not Flags.FoundationStyleRulePseudoName then
-			-- Generated tables bake named-pseudo rules unconditionally; skip them until the flag is on.
-			if rule.pseudoName ~= nil then
-				continue
-			end
 		end
 
 		(createStyleRule(rule, tag)).Parent = sheet.instance

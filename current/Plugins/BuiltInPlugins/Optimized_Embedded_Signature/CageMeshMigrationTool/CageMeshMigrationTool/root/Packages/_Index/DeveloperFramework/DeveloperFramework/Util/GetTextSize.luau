@@ -1,10 +1,5 @@
 local TextService = game:GetService("TextService")
 
-local Framework = script.Parent.Parent
-local Foundation = require(Framework.Parent.Foundation)
-
-local FFlagFoundationStudioFontFaceMigration = Foundation.Utility.Flags.FoundationStudioFontFaceMigration
-
 local FONT_SIZE_MEDIUM = 16
 local FONT = Enum.Font.SourceSans
 local DEFAULT_FRAME_SIZE = Vector2.new(math.huge, math.huge)
@@ -56,18 +51,12 @@ local function getLegacyFont(font: Font | Enum.Font): Enum.Font
 end
 
 local function GetTextSize(text: string, fontSize: number?, font: (Font | Enum.Font)?, frameSize: Vector2?)
-	if FFlagFoundationStudioFontFaceMigration then
-		return TextService:GetTextSize(
-			text,
-			fontSize or FONT_SIZE_MEDIUM,
-			if font then getLegacyFont(font) else FONT,
-			frameSize or DEFAULT_FRAME_SIZE
-		)
-	end
-	fontSize = fontSize or FONT_SIZE_MEDIUM
-	font = font or FONT
-	frameSize = frameSize or DEFAULT_FRAME_SIZE
-	return TextService:GetTextSize(text, fontSize, font :: Enum.Font, frameSize)
+	return TextService:GetTextSize(
+		text,
+		fontSize or FONT_SIZE_MEDIUM,
+		if font then getLegacyFont(font) else FONT,
+		frameSize or DEFAULT_FRAME_SIZE
+	)
 end
 
 return GetTextSize

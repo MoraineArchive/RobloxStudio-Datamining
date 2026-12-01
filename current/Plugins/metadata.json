@@ -2,41 +2,41 @@
   "observationMode": "live",
   "provenance": [
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 106319587,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 98965600,
       "derivedFrom": "BuiltInPlugins.zip",
-      "sha256": "bffbfc33f7e89e775759dfd048bffae3eceaa95322056ef01b6b0f22124c8212",
+      "sha256": "52ef596f967aabc5d9536ae3b107e4fddd2d82177c2a5a6a19005b911c5b8248",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-BuiltInPlugins.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-BuiltInPlugins.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
-      "bytes": 115218504,
+      "buildGuid": "version-7f4fdf0456f844a4",
+      "bytes": 110462824,
       "derivedFrom": "BuiltInStandalonePlugins.zip",
-      "sha256": "30d9623c2d521156738b8362655b52a69345fc592fb325b5cfb99e0c0cc0f515",
+      "sha256": "a44da7d056a96ceafe0e5d704e6a50f3d61d162faeb2df074867adb6f2c6c232",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-BuiltInStandalonePlugins.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-BuiltInStandalonePlugins.zip"
     },
     {
-      "buildGuid": "version-8d7a1009c17e4ff8",
+      "buildGuid": "version-7f4fdf0456f844a4",
       "bytes": 927300,
       "derivedFrom": "Plugins.zip",
       "sha256": "336c248303ef778dd1ceeddee133a43b44ad17034d4f3db48df3fe389d7688a5",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-8d7a1009c17e4ff8-Plugins.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-7f4fdf0456f844a4-Plugins.zip"
     }
   ],
   "reason": "Some distributed models contain bytecode rather than original script source.",
   "status": "partial",
   "summary": {
     "engineRevision": 1,
-    "guid": "version-8d7a1009c17e4ff8",
+    "guid": "version-7f4fdf0456f844a4",
     "localizationFiles": 464,
     "models": 114,
     "packages": 3,
-    "sources": 5812,
-    "textFiles": 9470,
-    "unreadableScripts": 321945
+    "sources": 5801,
+    "textFiles": 9440,
+    "unreadableScripts": 320719
   },
   "target": "WindowsStudio64"
 }

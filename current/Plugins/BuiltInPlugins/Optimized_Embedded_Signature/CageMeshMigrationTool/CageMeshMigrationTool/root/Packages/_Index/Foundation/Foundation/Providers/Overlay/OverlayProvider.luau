@@ -2,7 +2,6 @@ local Foundation = script:FindFirstAncestor("Foundation")
 local Packages = Foundation.Parent
 
 local Constants = require(Foundation.Constants)
-
 local Flags = require(Foundation.Utility.Flags)
 
 local getMainGui = require(Foundation.Utility.getMainGui)
@@ -12,7 +11,9 @@ local Types = require(Foundation.Components.Types)
 type OverlayConfig = Types.OverlayConfig
 
 local OverlayContext = require(script.Parent.OverlayContext)
+local ViewportBreakpointContext = require(script.Parent.ViewportBreakpointContext)
 local useKeyboardAwareSize = require(script.Parent.useKeyboardAwareSize)
+local useSharedViewportBreakpoint = require(script.Parent.useSharedViewportBreakpoint)
 
 local React = require(Packages.React)
 local ReactRoblox = require(Packages.ReactRoblox)
@@ -24,8 +25,6 @@ type Props = ({ gui: GuiBase2d?, DisplayOrder: nil } | OverlayConfig) & {
 local defaultProps = {
 	DisplayOrder = Constants.MAX_LAYOUT_ORDER - 1,
 }
-
-local moduleMainGui = if Flags.FoundationOverlayResilientMainGui then nil else getMainGui()
 
 local function OverlayProvider(overlayProps: Props)
 	local props = withDefaults(overlayProps, defaultProps)
@@ -41,13 +40,14 @@ local function OverlayProvider(overlayProps: Props)
 		end
 	end, { props.gui })
 
-	local mainGui: Instance? = if Flags.FoundationOverlayResilientMainGui
-		then if props.gui == nil and shouldMountOverlay then getMainGui() else nil
-		else moduleMainGui
+	local mainGui: Instance? = if props.gui == nil and shouldMountOverlay then getMainGui() else nil
 
 	local shouldRender = props.gui == nil and mainGui ~= nil and shouldMountOverlay
 	local overlayInstance = if props.gui ~= nil then props.gui else overlay
 	local screenInstance = if props.gui ~= nil then props.gui else screen
+	local viewportBreakpointValue = if Flags.FoundationSharedViewportBreakpoint
+		then useSharedViewportBreakpoint(screenInstance)
+		else nil
 
 	local contextValue = React.useMemo(function()
 		return {
@@ -71,6 +71,7 @@ local function OverlayProvider(overlayProps: Props)
 					SafeAreaCompatibility = Enum.SafeAreaCompatibility.None,
 					ClipToDeviceSafeArea = false,
 				}, {
+					-- lute-lint-ignore(noEnginePrimitives) UIBLOX-5675
 					SafeAreaFrame = React.createElement("Frame", {
 						Size = safeAreaSize,
 						BackgroundTransparency = 1,
@@ -84,7 +85,11 @@ local function OverlayProvider(overlayProps: Props)
 				mainGui :: Instance
 			)
 			else nil,
-		Children = React.createElement(React.Fragment, nil, props.children),
+		Children = if Flags.FoundationSharedViewportBreakpoint
+			then React.createElement(ViewportBreakpointContext.Provider, {
+				value = viewportBreakpointValue,
+			}, props.children)
+			else React.createElement(React.Fragment, nil, props.children),
 	})
 end
 

@@ -13,6 +13,7 @@ local useButtonGroupFairWidth = require(Main.Components.Dialog.useButtonGroupFai
 
 local FFlagStudioFoundationDialogDeviceSimFixes =
 	require(Main.SharedFlags.getFFlagStudioFoundationDialogDeviceSimFixes)()
+local FFlagStudioFoundationDialogFooterContent = require(Main.SharedFlags.getFFlagStudioFoundationDialogFooterContent)()
 local FFlagStudioDialogManagerTertiaryButtonVariant =
 	require(Main.SharedFlags.getFFlagStudioDialogManagerTertiaryButtonVariant)()
 
@@ -140,6 +141,8 @@ export type Props = {
 
 	LayoutOrder: Bindable<number>?,
 	tertiaryActionVariant: Types.DialogTertiaryActionVariant?,
+
+	footerContent: React.Node?,
 }
 
 local function DialogButtonGroup(props: Props)
@@ -162,19 +165,18 @@ local function DialogButtonGroup(props: Props)
 	end, { registerButton })
 
 	local tertiaryActionTreatment
-	local primaryAndSecondaryOrder, tertiaryOrder
+	local primaryAndSecondaryOrder, footerOrder, tertiaryOrder
 	if FFlagStudioDialogManagerTertiaryButtonVariant then
 		tertiaryActionTreatment = getTertiaryActionTreatment(props.tertiaryAction, props.tertiaryActionVariant)
 
 		-- Tertiary comes before primary/secondary if it's isolated
 		if tertiaryActionTreatment.isIsolated then
-			tertiaryOrder, primaryAndSecondaryOrder = count(), count()
+			tertiaryOrder, footerOrder, primaryAndSecondaryOrder = count(), count(), count()
 		else
-			primaryAndSecondaryOrder, tertiaryOrder = count(), count()
+			footerOrder, primaryAndSecondaryOrder, tertiaryOrder = count(), count(), count()
 		end
 	else
-		-- Atomically allocate two LayoutOrder values: PrimaryAndSecondary first, tertiary second (right, grouped)
-		primaryAndSecondaryOrder, tertiaryOrder = count(), count()
+		footerOrder, primaryAndSecondaryOrder, tertiaryOrder = count(), count(), count()
 	end
 
 	return e(Foundation.View, {
@@ -189,6 +191,11 @@ local function DialogButtonGroup(props: Props)
 		LayoutOrder = layoutOrder,
 		testId = "--dialog-button-group",
 	}, {
+		FooterContent = FFlagStudioFoundationDialogFooterContent and props.footerContent and e(Foundation.View, {
+			LayoutOrder = footerOrder,
+			tag = "fill size-0-600",
+		}, props.footerContent),
+
 		Tertiary = if props.tertiaryAction
 			then e(Button, {
 				action = props.tertiaryAction,

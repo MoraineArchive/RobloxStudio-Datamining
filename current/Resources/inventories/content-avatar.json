@@ -372,6 +372,24 @@
     "sha256": "a68019d9b9b34e74fba246aec5510249cb69599029df3eb3cb5eee96dcbfc98e"
   },
   {
+    "bytes": 56211,
+    "extension": "lua",
+    "path": "scripts/humanoidAnimateCcl/Animate.lua",
+    "sha256": "8a23d76b16320854086b52aafb26a64a6294c9f00fb86cb7a2fe21319a3dbd79"
+  },
+  {
+    "bytes": 2091,
+    "extension": "lua",
+    "path": "scripts/humanoidAnimateCcl/RunClient.lua",
+    "sha256": "dc41e67ea31dc8f52d4ee96792144fc34c859ab1e18df36a86c7621383488466"
+  },
+  {
+    "bytes": 850,
+    "extension": "lua",
+    "path": "scripts/humanoidAnimateCcl/RunServer.lua",
+    "sha256": "1a801432f6b377d8e2446a8fc28b897e5ca53b22d144062d91f1d4fb63e91d89"
+  },
+  {
     "bytes": 8772,
     "extension": "rbxm",
     "path": "scripts/humanoidAnimatePlayEmote.rbxm",

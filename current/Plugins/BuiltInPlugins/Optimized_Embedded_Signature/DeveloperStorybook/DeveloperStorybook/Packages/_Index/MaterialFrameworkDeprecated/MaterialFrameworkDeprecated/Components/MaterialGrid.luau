@@ -61,7 +61,6 @@ local getSerializedMaterialIdentifier = require(main.Util.getSerializedMaterialI
 
 local RunService = game:GetService("RunService")
 
-local getFFlagMaterialGridExtraProps = require(main.Flags.getFFlagMaterialGridExtraProps)
 local getFFlagMaterialGridShowTooltipWithLabel = require(main.Flags.getFFlagMaterialGridShowTooltipWithLabel)
 
 export type Item = {
@@ -460,7 +459,7 @@ local function MaterialGrid(props: Props)
 
 	local function renderGrid()
 		return React.createElement(Grid, {
-			AutomaticSize = if getFFlagMaterialGridExtraProps() then props.AutomaticSize else nil,
+			AutomaticSize = props.AutomaticSize,
 			InitialCanvasPosition = gridCanvasPosition.current,
 			CellComponent = MaterialGridItem,
 			CellGroups = props.CellGroups,
@@ -470,25 +469,25 @@ local function MaterialGrid(props: Props)
 			Cells = items,
 			GetCellProps = getItemProps,
 			OnScrollUpdate = createOnScrollUpdate(ViewType.Grid),
-			ScrollingDirection = if getFFlagMaterialGridExtraProps() then props.ScrollingDirection else nil,
+			ScrollingDirection = props.ScrollingDirection,
 		})
 	end
 
 	local function renderList()
 		return React.createElement(List, {
-			AutomaticSize = if getFFlagMaterialGridExtraProps() then props.AutomaticSize else nil,
+			AutomaticSize = props.AutomaticSize,
 			InitialCanvasPosition = listCanvasPosition.current,
 			GetRowProps = getItemProps,
 			OnScrollUpdate = createOnScrollUpdate(ViewType.List),
 			RowComponent = MaterialListItem,
 			RowHeight = listItemHeight,
 			Rows = items,
-			ScrollingDirection = if getFFlagMaterialGridExtraProps() then props.ScrollingDirection else nil,
+			ScrollingDirection = props.ScrollingDirection,
 		})
 	end
 
 	return React.createElement(Pane, {
-		AutomaticSize = if getFFlagMaterialGridExtraProps() then props.AutomaticSize else nil,
+		AutomaticSize = props.AutomaticSize,
 		BackgroundColor = style.BackgroundColor,
 		LayoutOrder = props.LayoutOrder,
 		OnRightClick = function()

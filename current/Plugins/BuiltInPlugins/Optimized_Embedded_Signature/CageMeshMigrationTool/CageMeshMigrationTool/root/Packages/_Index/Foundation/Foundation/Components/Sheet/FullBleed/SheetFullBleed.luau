@@ -8,6 +8,8 @@ local Image = require(Foundation.Components.Image)
 local Types = require(Foundation.Components.Types)
 local View = require(Foundation.Components.View)
 
+local Flags = require(Foundation.Utility.Flags)
+local devAssert = require(Foundation.Utility.devAssert)
 local withDefaults = require(Foundation.Utility.withDefaults)
 
 local Sheet = script:FindFirstAncestor("Sheet")
@@ -18,12 +20,19 @@ type AspectRatio = Types.AspectRatio
 type ColorStyle = Types.ColorStyle
 
 export type SheetFullBleedProps = {
+	-- Image asset URI for the full-bleed media.
 	media: Bindable<string>,
+	-- Tint applied to the media image.
 	mediaStyle: ColorStyle?,
+	-- Fill behind the media.
 	backgroundStyle: ColorStyle?,
+	-- Height of the full-bleed region. Defaults to `UDim.new(1, 0)`.
 	height: UDim?,
+	-- Aspect ratio of the media frame.
 	aspectRatio: AspectRatio?,
+	-- When true, the media stays pinned while content scrolls. Defaults to `false`.
 	sticky: boolean?,
+	-- Optional overlay content on the full-bleed media.
 	children: React.ReactNode?,
 }
 
@@ -45,16 +54,25 @@ local function SheetFullBleed(fullBleedProps: SheetFullBleedProps, ref: React.Re
 	assert(setFullBleedHeight and hasHeader and testId, "SheetFullBleed must be used within a Sheet")
 
 	React.useEffect(function()
-		assert(
-			not (props.sticky and hasHeader:getValue()),
-			"Sheet.FullBleed with sticky=true is unsupported when used with Sheet.Header"
-		)
+		if Flags.FoundationDevOnlyPropAsserts then
+			devAssert(
+				not (props.sticky and hasHeader:getValue()),
+				"Sheet.FullBleed with sticky=true is unsupported when used with Sheet.Header"
+			)
+		else
+			assert(
+				not (props.sticky and hasHeader:getValue()),
+				"Sheet.FullBleed with sticky=true is unsupported when used with Sheet.Header"
+			)
+		end
 	end, { props.sticky, hasHeader } :: { unknown })
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	local onAbsoluteSizeChanged = React.useCallback(function(rbx: GuiObject)
 		setFullBleedHeight(rbx.AbsoluteSize.Y)
 	end, {})
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	React.useEffect(function()
 		return function()
 			setFullBleedHeight(0)

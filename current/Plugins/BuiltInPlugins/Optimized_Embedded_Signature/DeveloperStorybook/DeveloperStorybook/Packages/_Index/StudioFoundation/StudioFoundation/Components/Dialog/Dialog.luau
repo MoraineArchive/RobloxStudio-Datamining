@@ -13,6 +13,7 @@ local FFlagStudioFoundationDialogWidthRenderFix =
 	require(Main.SharedFlags.getFFlagStudioFoundationDialogWidthRenderFix)()
 local FFlagStudioFoundationDialogDeviceSimFixes =
 	require(Main.SharedFlags.getFFlagStudioFoundationDialogDeviceSimFixes)()
+local FFlagStudioFoundationDialogFooterContent = require(Main.SharedFlags.getFFlagStudioFoundationDialogFooterContent)()
 local FFlagStudioDialogManagerTertiaryButtonVariant =
 	require(Main.SharedFlags.getFFlagStudioDialogManagerTertiaryButtonVariant)()
 
@@ -43,6 +44,8 @@ export type Props = {
 	width: number?,
 
 	children: React.Node?,
+
+	footerContent: React.Node?,
 
 	-- Optional custom-dialog presentation overrides
 	isContentFullBleed: boolean?,
@@ -104,6 +107,7 @@ local function Dialog(props: Props)
 					or FFlagStudioFoundationDialogDeviceSimFixes
 				then props.tertiaryActionVariant
 				else nil,
+			footerContent = if FFlagStudioFoundationDialogFooterContent then props.footerContent else nil,
 			onAbsoluteSizeChanged = onAbsoluteSizeChanged,
 		}, props.children),
 	})

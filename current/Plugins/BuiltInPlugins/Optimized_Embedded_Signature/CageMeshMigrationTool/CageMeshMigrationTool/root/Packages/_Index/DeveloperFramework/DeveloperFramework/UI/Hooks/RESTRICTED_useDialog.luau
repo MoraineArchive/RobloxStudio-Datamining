@@ -114,8 +114,6 @@ local isTestEnvironment = require(Framework.TestHelpers.isTestEnvironment)
 
 local useDialogWidget = require(Framework.UI.Hooks.useDialogWidget)
 
-local FFlagDevFrameworkUsesFoundationDialog = require(Framework.SharedFlags.getFFlagDevFrameworkUsesFoundationDialog)()
-
 local MINIMUM_SIZE: Vector2 = styles:GetAttribute("MinimumDialogSize") :: Vector2
 
 export type Intent = "Confirmation" | "Destructive" | "Error" | "Information" | "Question" | "Warning"
@@ -249,10 +247,6 @@ local function useStudioFoundationDialogAction(
 	hide: () -> (),
 	dialogUri: Types.StudioUri
 ): StudioFoundationDialogAction?
-	assert(
-		FFlagDevFrameworkUsesFoundationDialog,
-		"FFlagDevFrameworkUsesFoundationDialog is required for useStudioFoundationDialogAction"
-	)
 	local localization = Localization.use()
 
 	local actionProps = React.useMemo(function(): StudioFoundationDialogAction?
@@ -291,10 +285,6 @@ end
 	is tied to mount/dismount) be backwards compatible with the original useDialog hook.
 ]]
 local function useDetachedDialogRoot(dialogElement: ReactNode)
-	assert(
-		FFlagDevFrameworkUsesFoundationDialog,
-		"FFlagDevFrameworkUsesFoundationDialog is required for useDetachedDialogRoot"
-	)
 	local designContext = Design.use()
 	local localizationContext = Localization.use()
 	local mouseContext = Mouse.use()
@@ -352,7 +342,7 @@ end
 local function RESTRICTED_useDialog(props: Props)
 	assert(ReactRoblox, "ReactRoblox is required for useDialog.")
 
-	if FFlagDevFrameworkUsesFoundationDialog and props.MigrateToStudioFoundation ~= nil then
+	if props.MigrateToStudioFoundation ~= nil then
 		local migration = props.MigrateToStudioFoundation
 		local visible: boolean, setVisible = React.useState(false)
 		local show: () -> () = React.useCallback(function()

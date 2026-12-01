@@ -12,7 +12,6 @@ local FoundationProviderAdapter = require(Main.Components.FoundationProviderAdap
 local StudioUri = require(Main.Util.StudioUri)
 local uriToTestId = require(Main.Util.uriToTestId)
 
-local FFlagDevFrameworkUsesFoundationDialog = require(Main.SharedFlags.getFFlagDevFrameworkUsesFoundationDialog)()
 local FFlagStudioFoundationDialogContext = require(Main.SharedFlags.getFFlagStudioFoundationDialogContext)()
 
 local Plugin = Framework.ContextServices.Plugin
@@ -68,30 +67,17 @@ local function DialogPanel(props: Props)
 			local newPanel
 
 			local thread = task.spawn(function()
-				if FFlagDevFrameworkUsesFoundationDialog then
-					newPanel = plugin:CreateQWidgetPluginGui(dialogId, {
-						Id = dialogId,
-						InitialEnabled = true,
-						ToolDialog = props.toolDialog,
-						Modal = props.modal ~= false,
-						-- Vector2.max is not in the selene standard library yet
-						-- selene: allow(incorrect_standard_library_use)
-						Size = Vector2.max(props.getSize(false), Vector2.new(1, 1)),
-						DisableTitleBar = props.onClose == nil,
-						TitleBarColor = titleBarColor,
-					})
-				else
-					newPanel = plugin:CreateQWidgetPluginGui(dialogId, {
-						Id = dialogId,
-						InitialEnabled = true,
-						Modal = true,
-						-- Vector2.max is not in the selene standard library yet
-						-- selene: allow(incorrect_standard_library_use)
-						Size = Vector2.max(props.getSize(false), Vector2.new(1, 1)),
-						DisableTitleBar = props.onClose == nil,
-						TitleBarColor = titleBarColor,
-					})
-				end
+				newPanel = plugin:CreateQWidgetPluginGui(dialogId, {
+					Id = dialogId,
+					InitialEnabled = true,
+					ToolDialog = props.toolDialog,
+					Modal = props.modal ~= false,
+					-- Vector2.max is not in the selene standard library yet
+					-- selene: allow(incorrect_standard_library_use)
+					Size = Vector2.max(props.getSize(false), Vector2.new(1, 1)),
+					DisableTitleBar = props.onClose == nil,
+					TitleBarColor = titleBarColor,
+				})
 				if newPanel:IsA("PluginGui") and props.onClose then
 					newPanel:BindToClose(props.onClose)
 				end

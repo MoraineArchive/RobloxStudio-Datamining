@@ -489,6 +489,30 @@
   },
   {
     "class": "ModuleScript",
+    "name": "createDefaultVoiceDeviceRequester.test",
+    "path": "Modules/Server/createDefaultVoiceDeviceRequester.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "createDefaultVoiceDeviceRequester",
+    "path": "Modules/Server/createDefaultVoiceDeviceRequester",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
     "name": "CurveUtil",
     "path": "Modules/Server/ClientChat/CurveUtil",
     "properties": {
@@ -755,6 +779,30 @@
     "class": "ModuleScript",
     "name": "GetIXPServiceWrapperWaitRefactor",
     "path": "Modules/Common/Flags/GetIXPServiceWrapperWaitRefactor",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getServerArchitectureSuffix.test",
+    "path": "Modules/Server/getServerArchitectureSuffix.test",
+    "properties": {
+      "AttributesSerialize": "",
+      "LinkedSource": "",
+      "ScriptGuid": "",
+      "Tags": ""
+    },
+    "unreadable": []
+  },
+  {
+    "class": "ModuleScript",
+    "name": "getServerArchitectureSuffix",
+    "path": "Modules/Server/getServerArchitectureSuffix",
     "properties": {
       "AttributesSerialize": "",
       "LinkedSource": "",

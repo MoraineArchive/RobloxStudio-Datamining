@@ -55,6 +55,7 @@ local MaterialPreviewGeometryType = require(main.Enums.MaterialPreviewGeometryTy
 
 local Util = main.Util
 local getMaterialColor = require(Util.getMaterialColor)
+local getFFlagMaterialPreviewAnchorBackdropSpheres = require(main.Flags.getFFlagMaterialPreviewAnchorBackdropSpheres)
 
 local Constants = main.Constants
 local BASE_MATERIALS_WITH_METALNESS = require(Constants.BASE_MATERIALS_WITH_METALNESS)
@@ -157,6 +158,9 @@ local function getLocalMeshPartTemplate(
 					+ Vector3.new(meshPartBorderThickness, meshPartBorderThickness, meshPartBorderThickness)
 				borderSphere.Color = Color3.fromRGB(38, 38, 38)
 				borderSphere.Material = Enum.Material.Neon
+				if getFFlagMaterialPreviewAnchorBackdropSpheres() then
+					borderSphere.Anchored = true
+				end
 				borderSphere.CFrame = CFrame.fromMatrix(Vector3.zero, Vector3.xAxis, Vector3.yAxis, -Vector3.zAxis)
 				borderSphere.Parent = result
 			end
@@ -168,6 +172,9 @@ local function getLocalMeshPartTemplate(
 				backgroundSphere.Size = result.size
 				backgroundSphere.Color = backgroundSphereColor
 				backgroundSphere.Material = Enum.Material.Neon
+				if getFFlagMaterialPreviewAnchorBackdropSpheres() then
+					backgroundSphere.Anchored = true
+				end
 				backgroundSphere.CFrame = CFrame.fromMatrix(Vector3.zero, Vector3.xAxis, Vector3.yAxis, -Vector3.zAxis)
 				backgroundSphere.Parent = result
 			end

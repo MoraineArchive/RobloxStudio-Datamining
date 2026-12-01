@@ -1,16 +1,10 @@
-! :Тv
-!):Тv
-!,:Тv
-!2:Тv
-!=:Тv
-!B:Тv
-!L:Тv
+ %s in the %s paed: '%s' at indeltiBlend expectsAnimationPose.Murameter. Receievµ
 $tIǁ
 &;ʼ~
 ' — skipping duplicate
 +>Nȁ\
 - Y/ן
-.ϰKJ
+.KŔt
 .؃8N
 2ۀ|$p
 333333ÿ
@@ -29,38 +23,25 @@ $tIǁ
 <?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.5-c014 79.151481, 2013/03/13-12:09:15        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmp:CreatorTool="Adobe Photoshop CC (Windows)" xmpMM:InstanceID="xmp.iid:F8DE8FD7272E11E489A6CDE46C99CA59" xmpMM:DocumentID="xmp.did:F8DE8FD8272E11E489A6CDE46C99CA59"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:F8DE8FD5272E11E489A6CDE46C99CA59" stRef:documentID="xmp.did:F8DE8FD6272E11E489A6CDE46C99CA59"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?><n9c
 <?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.5-c021 79.154911, 2013/10/29-11:47:16        "> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:2608BAA3C620681180838E23F0DC6224" xmpMM:DocumentID="xmp.did:18386D72AAF111E38B9D871882A8E559" xmpMM:InstanceID="xmp.iid:18386D71AAF111E38B9D871882A8E559" xmp:CreatorTool="Adobe Photoshop CC (Macintosh)"> <xmpMM:DerivedFrom stRef:instanceID="xmp.iid:701d8ce0-b046-4164-8450-f955e0cf5f04" stRef:documentID="xmp.did:2608BAA3C620681180838E23F0DC6224"/> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end="r"?>L7nj
 ?س]?س]?س]?س]?
-@0<Тv
-@20Ȁ
-@2Pԁ
-@2`٭
-@2Мv
-@2Тv
-@4Тv
-@8:Тv
-@:0ҁ
-@:Тv
-@ZТv
-@dТv
-A!:Тv
-A"‌v
-A%:Тv
-A&‌v
-A*:Тv
+@2 ָ
+@20Ñ
+@2@ֻ
+@2@۸
+@2pһ
+@2pߙ
+@:0Ñ
+@:0ő
+@:PƇ
 A+ŀ<$
 A+ɺ??
-A3:Тv
-A;:Тv
 A;ϸ?
-A@:Тv
-AE:Тv
 AHǃTl
-AJ:Тv
-AO䀓v
 A\_^[]ù 
 A^_[ø
 A_A\^]ø(
 A_A^A\_^[]À|$1
 A_A^A\_^[]À|$@
+A_A^A\_^[]Ðn͎
 A_A^A]A\^]ø(
 A_A^A]A\_^[]À|$9
 A_A^A]A\_^[]À|$X
@@ -68,12 +49,11 @@ A_A^A]A\_^[]À|$a
 A_A^A]A\_^[]À~ 
 A_A^A]A\_^[]ùP
 A_A^A]A\_^[]ú@
-A_A^A]A\_^[À=
 A_A^A]A\_^[ùP
 A_A^A]A\_^][ùx
-A_A^A]A\_^]À=Ti
-A_A^A]A\_^]À=z=
 A_A^A]A\_^]Àz,
+A_A^A]A\_^]Ð %
+A_A^A]A\_^]Ð퍩
 A_A^A]A\_^]ù 
 A_A^A]A\_^]ù0
 A_A^A]A\_^]ùh
@@ -101,26 +81,36 @@ Aiɫ"
 Ai͑,
 AiӅ{
 AiӚy
-AƆ0+
+AƆ T
+AƆ,,
 AƆ8I
+AƆHK
+AƆHN
 AƆI=
-AƆPL
-AƆXZ
-AƆp+
-AƇ,)
-AƇ@3
-AƇX;
-AƇY;
-AƇx,
+AƆX@
+AƆbK
+AƆhX
+AƆpN
+AƆw+
+AƇ -
+AƇ,(
+AƇ4(
+AƇ8/
+AƇ<'
+AƇH*
+AƇP-
+AƇ`.
 AǃPl
 AǅPd
 Aǅ`#
-Aǆ(?
-Aǆ03
-Aǆ@=
-Aǆx=
-AǇ0*
+Aǆ(@
+Aǆ8>
+AǆE@
+Aǆt>
+Aǆx?
+AǇ8'
 AǇPd
+Aе&0O~
 C̙N还(
 D+F$贠
 D+򉈀
@@ -139,6 +129,10 @@ Eޫ@=
 Ffܴj
 Français
 H+źN
+H2`ʮ
+H;=ϔ
+H;=ܓ
+H;T$Xt\ƅ4(
 H;ž 
 H;Ƌ}
 Hcúd
@@ -149,15 +143,16 @@ Hcٹ(
 HsP"*Ҭ$
 Hǀ v
 HǁX=
+Hǁp_
 Hǁx 
 HǂH8
 Hǃ u
 Hǃ(u
 Hǃ@!
-Hǃ@3
+Hǃ@.
+HǃPH
 Hǃh%
-Hǃh>
-Hǃp\
+HǃxY
 HǄ$8$
 HǄ$H 
 HǄ$X#
@@ -167,53 +162,53 @@ Hǅ -
 Hǅ(-
 Hǅ(.
 Hǅ(/
-Hǅ(<
-Hǅ(=
-Hǅ(>
-Hǅ(?
-Hǅ4/
 Hǅ8#
+Hǅ8=
+Hǅ8>
+Hǅ8?
 Hǅ@-
 HǅH-
 HǅH.
 HǅH/
-HǅH<
-HǅH=
-HǅH>
-HǅH?
+HǅP+
+HǅX+
+HǅX=
+HǅX>
+HǅX?
 HǅXI
+Hǅd)
 Hǅh-
 Hǅh.
 Hǅh/
-Hǅh<
-Hǅh=
-Hǅh>
-Hǅh?
+Hǅp<
 Hǅp?
-Hǅt*
+Hǅx<
+Hǅx=
+Hǅx>
 Hǅx?
-HǆD_
-Hǆp\
+Hǆ 4
+Hǆ ]
+Hǆ g
+Hǆ@4
+Hǆ@g
+HǆX4
+HǆXg
+HǇ ]
 HǇ0<
-HǇx)
+HǇPH
 I+Ā<0
 IDATΈ[
-Iǆ L
-Iǆ0=
+Iǆ(=
+Iǆ(>
+Iǆ0M
 Iǆ4?
 IǆL?
-Iǆh=
+Iǆh?
 L#Ѐ|$ 
 N֭0屃g
 P+2Ǐf
-P2`٭
-P2Тv
-P4Мv
-P4Тv
-P:Тv
-PjТv
+Pb0Ñ
 Português (Brasil)
-Pܰ?{
 R&\Ǿ
 StudioDeviceSimulatorService: no device is active — call SetDeviceAsync() first
 That video is too long – try a video shorter than 15 seconds.
@@ -253,38 +248,27 @@ Yـ4B:\Client\dependencies\xiph-opus\celt\entenc.c
 [fZHRӶ&
 ^Dڮn
 ^[ø&
-`20Ȁ
-`20Ҁ
-`2Pԁ
-`2Pں
-`2`٭
-`2pĖ
-`2Ќv
-`2Ѝv
-`2Мv
-`2Тv
-`4pĖ
-`4Мv
-`4Тv
-`:0Ȁ
-`:pԌ
-`:Ѝv
-`:Тv
-`bТv
+_[À=-
+`20ő
+`2@Ը
+`2`ո
+`2pߙ
+`4@Ը
+`4@ֻ
+`4pߙ
+`:@Ը
+`:PƇ
+`:Pֻ
+`<0¹
+`d@ֻ
+`j@Ը
 `}mٙ
-`ʰG~
-`ʰjz
-a":Тv
-a):Тv
-a+:Тv
-a4:Тv
-a=‌v
-a>:Тv
-aC:Тv
-aH:Тv
-aM:Тv
-ajzТv
+fAǆ`K
+fAǆpK
+fAǇt-
 fD#ȸ
+fǅ( 
+fǅ(!
 fǅ("
 fǅ(#
 fǅ($
@@ -292,7 +276,7 @@ fǅ(%
 fǅ(&
 fǅ('
 fǅ((
-fǅ()
+fǅ8 
 fǅ8!
 fǅ8"
 fǅ8#
@@ -301,7 +285,7 @@ fǅ8%
 fǅ8&
 fǅ8'
 fǅ8(
-fǅ8)
+fǅH 
 fǅH!
 fǅH"
 fǅH#
@@ -310,7 +294,7 @@ fǅH%
 fǅH&
 fǅH'
 fǅH(
-fǅH)
+fǅX 
 fǅX!
 fǅX"
 fǅX#
@@ -318,8 +302,7 @@ fǅX$
 fǅX%
 fǅX&
 fǅX'
-fǅX(
-fǅX)
+fǅh 
 fǅh!
 fǅh"
 fǅh#
@@ -327,8 +310,7 @@ fǅh$
 fǅh%
 fǅh&
 fǅh'
-fǅh(
-fǅh)
+fǅx 
 fǅx!
 fǅx"
 fǅx#
@@ -336,62 +318,50 @@ fǅx$
 fǅx%
 fǅx&
 fǅx'
-fǅx(
-fǅx)
-fǆ0[
-fǆ8\
-fǆT\
 fǆd#
 hW@ˆ
 iȁ@ 
 khіD.ʧ
 lȘ~#
-p20Ȁ
-p2`٭
-p2pĖ
-p2Ќv
-p2Ѝv
-p2Мv
-p2Тv
-p4Ќv
-p4Ѝv
-p4Тv
-p8:Тv
-p:Тv
-p<0Ȁ
-pbТv
-pjТv
-pp:Ѝv
+p2`ʮ
+p2pߙ
+p4@ֻ
+p: ػ
+p:P۸
+p<@ֻ
 qD:?ǅ
 r݀~U
 r߃|$H
 ss!wڬ{
 să{|
+t ƁE@
 t"AƆ
+t"Hǅ
 t2AƇ
 taǁ(u
 time(ms) - The time spent between “login success” and “user sees first frame of start page”.
 tionƅ
-tzǃ@8
 tǀ{8
 tـyA
 u"2Ҁ|$\
 u"HcD$0HiȘ
-u(Ƈ!-
-u,Ƈq)
-u0ƃ0[
-u4蟐,
-uD趞"
-uM놀=Ii
-uW诶Z
+u6萾<
+uV蒠x
+uV趕L
+uV躉_
+uY艥3
+uY賨J
 uZ;ȸH
-ui詚}
+uc腽{
+ud菞"
+ud诖Y
+ui評Y
+ui詚"
 uӀ~(
 uՀ|$(
 wyB)pԣʁʀ
 yz暍p
 yֈ>ǅ
-}%蠢M
 ï2➱2M
 Ƅ$ $
 Ƅ$@#
@@ -399,6 +369,7 @@ yֈ>ǅ
 Ƅ$`#
 ȟDg&J
 ʚ;ArenaAllocator::Realloc failed
+ʚ;DebugCapturePackets
 ʚ;No error.
 ̀|$ 
 ̀|$P
@@ -411,11 +382,16 @@ yֈ>ǅ
 β γ η μ ρ φ χ ψ
 β θ δ ζ λ ξ
 ι[H.
+Ђ0O~
 Іdentity generated failed, not_before is after not_after.
+Њ0O~
 Б В Е П З О С Э
 Б В Е Ш З О С Э
-Т06z
-ТP.w
+В0O~
+К0O~
+Т0O~
+Ф0O~
+к0O~
 р у ф
 х п н ш е з о с
 Ա Մ Ւ Ս Բ Գ Դ Օ

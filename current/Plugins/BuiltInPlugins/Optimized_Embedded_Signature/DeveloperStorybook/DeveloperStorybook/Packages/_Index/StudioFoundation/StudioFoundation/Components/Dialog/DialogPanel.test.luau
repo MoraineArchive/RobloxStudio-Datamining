@@ -25,7 +25,6 @@ local render = ReactTestingLibrary.render
 local uriToTestId = require(Main.Util.uriToTestId)
 local waitForEvents = ReactTestingUtils.waitForEvents
 
-local FFlagDevFrameworkUsesFoundationDialog = require(Main.SharedFlags.getFFlagDevFrameworkUsesFoundationDialog)()
 local FFlagStudioFoundationThemeContext = require(Main.SharedFlags.getFFlagStudioFoundationThemeContext)()
 -- DialogPanel renders a FoundationProviderAdapter that resolves the theme from Studio settings on
 -- the legacy (flag-off) path, which is unavailable in headless tests, so skip when the flag is off.
@@ -293,12 +292,7 @@ describe("DialogPanel window options", function()
 		}, nil, mockPlugin))
 
 		local options = getWindowOptions(spy)
-		if FFlagDevFrameworkUsesFoundationDialog then
-			expect(options.Modal).toBe(false)
-			expect(options.ToolDialog).toBe(true)
-		else
-			expect(options.Modal).toBe(true)
-			expect(options.ToolDialog).toBeNil()
-		end
+		expect(options.Modal).toBe(false)
+		expect(options.ToolDialog).toBe(true)
 	end)
 end)

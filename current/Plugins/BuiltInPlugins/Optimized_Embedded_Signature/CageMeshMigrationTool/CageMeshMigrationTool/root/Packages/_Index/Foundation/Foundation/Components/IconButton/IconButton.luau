@@ -17,12 +17,16 @@ type IconSize = IconSize.IconSize
 local ButtonVariant = require(Foundation.Enums.ButtonVariant)
 type ButtonVariant = ButtonVariant.ButtonVariant
 
+local ControlState = require(Foundation.Enums.ControlState)
+type ControlState = ControlState.ControlState
+
 -- IconButton and Button variants are not currently aligned, but eventually it should be.
 -- For now we don't want to create a new variant enum for IconButton, so we'll use the Button variant enum
 -- and extract only the supported variants.
 type SupportedIconButtonVariant =
 	typeof(ButtonVariant.Standard)
 	| typeof(ButtonVariant.Emphasis)
+	| typeof(ButtonVariant.SoftEmphasis)
 	| typeof(ButtonVariant.Utility)
 	| typeof(ButtonVariant.OverMedia)
 	| typeof(ButtonVariant.Alert)
@@ -42,29 +46,42 @@ local withDefaults = require(Foundation.Utility.withDefaults)
 local isMigrated = iconMigrationUtils.isMigrated
 local isBuilderOrMigratedIcon = iconMigrationUtils.isBuilderOrMigratedIcon
 
+local devAssert = require(Foundation.Utility.devAssert)
+
 local Constants = require(Foundation.Constants)
 
+local IconButtonIndicator = require(script.Parent.IconButtonIndicator)
 local Image = require(Foundation.Components.Image)
 local Text = require(Foundation.Components.Text)
 local Types = require(Foundation.Components.Types)
 local View = require(Foundation.Components.View)
 
+export type IconButtonIndicator = IconButtonIndicator.IconButtonIndicator
+
 export type IconButtonProps = {
+	-- Called when the icon button is activated.
 	onActivated: () -> (),
+	-- When true, the button does not accept input. Defaults to `false`.
 	isDisabled: boolean?,
+	-- When true, the hit target is circular. Defaults to `false`.
 	isCircular: boolean?,
-	-- Size of IconButton. `IconSize` is deprecated - use `InputSize`.
-	-- `Large` and `XLarge` `IconSize`s map to `InputSize.Large` and are not supported.
+	-- Size of IconButton. Prefer `InputSize`; `IconSize` is deprecated (`Large`/`XLarge` map to `InputSize.Large`). Defaults to `InputSize.Medium`.
 	size: (InputSize | IconSize)?,
-	-- **DEPRECATED** Sets a custom width. Prefer wrapping in a fixed-width container and using `fillBehavior = Fill` instead.
+	-- **DEPRECATED**: Sets a custom width. Prefer wrapping in a fixed-width container and using `fillBehavior = Fill` instead. Still accepted.
 	width: UDim?,
-	-- **DEPRECATED** Controls how the IconButton fills space in a layout.
+	-- **DEPRECATED**: Controls how the IconButton fills space in a layout. Prefer wrapping in a fixed-width container instead. Still accepted.
 	fillBehavior: FillBehavior?,
+	-- Visual style of the button. Defaults to `ButtonVariant.Utility`.
 	variant: SupportedIconButtonVariant?,
+	-- BuilderIcons name or icon config rendered in the button.
 	icon: string | {
+		-- BuilderIcons name.
 		name: string,
+		-- BuilderIcons weight.
 		variant: BuilderIcons.IconVariant?,
 	},
+	-- Dot or count overlaid on the icon, positioned and sized from the button's size and shape. Hidden while `isDisabled` is true. Square buttons only: not supported with `width` or `fillBehavior = Fill`. Omit for no indicator.
+	indicator: IconButtonIndicator?,
 } & Types.SelectionProps & Types.CommonProps
 
 local defaultProps = {
@@ -123,10 +140,18 @@ local function IconButton(iconButtonProps: IconButtonProps, ref: React.Ref<GuiOb
 	local hasExplicitWidth = props.width.Scale ~= 0 or props.width.Offset ~= 0
 	local sizeX = if fillOverridesWidth then UDim.new(1, 0) elseif hasExplicitWidth then props.width else containerSize.X
 
+	devAssert(
+		props.indicator == nil or not (fillOverridesWidth or hasExplicitWidth),
+		"IconButton: indicator is only supported on square buttons; remove width and fillBehavior = Fill."
+	)
+
+	local controlState, setControlState = React.useBinding<<ControlState>>(ControlState.Initialize)
+
 	return React.createElement(
 		View,
 		withCommonProps(props, {
 			onActivated = props.onActivated,
+			onStateChanged = if props.indicator then setControlState else nil,
 			Size = UDim2.new(sizeX, UDim.new(0, containerSize.Y.Offset)),
 			flexItem = if props.fillBehavior
 				then {
@@ -177,6 +202,20 @@ local function IconButton(iconButtonProps: IconButtonProps, ref: React.Ref<GuiOb
 					scale = scale,
 					testId = `{props.testId}--image`,
 				}),
+			-- A disabled button carries no signal; the disabled CanvasGroup would also clip the indicator's overhang.
+			Indicator = if props.indicator and not props.isDisabled
+				then React.createElement(IconButtonIndicator, {
+					indicator = props.indicator,
+					buttonSize = props.size :: InputSize,
+					buttonVariant = props.variant,
+					isCircular = props.isCircular,
+					buttonHalfSize = containerSize.Y.Offset / 2,
+					buttonRadius = componentRadius.Offset,
+					controlState = controlState,
+					stateLayerMode = variantProps.container.stateLayer.mode,
+					testId = props.testId,
+				})
+				else nil,
 		}
 	)
 end

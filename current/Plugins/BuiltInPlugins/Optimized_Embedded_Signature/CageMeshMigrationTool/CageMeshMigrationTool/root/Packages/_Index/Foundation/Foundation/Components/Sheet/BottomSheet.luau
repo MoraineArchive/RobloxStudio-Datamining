@@ -28,6 +28,7 @@ local childrenHasFullBleed = require(script.Parent.childrenHasFullBleed)
 local useHardwareInsets = require(script.Parent.useHardwareInsets)
 local useScreenHeight = require(script.Parent.useScreenHeight)
 
+local Backdrop = require(Foundation.Components.Backdrop)
 local Image = require(Foundation.Components.Image)
 local View = require(Foundation.Components.View)
 
@@ -109,17 +110,13 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 		if pixels > maxSheetHeight then
 			maxSheetHeight = pixels
 		end
-		if Flags.FoundationSheetReversedContent then
-			minSnapHeight = math.min(minSnapHeight, pixels)
-		end
+		minSnapHeight = math.min(minSnapHeight, pixels)
 	end
 	maxSheetHeight = math.min(maxSheetHeight, screenHeight)
 	if overlayAvailableHeight > 0 then
 		maxSheetHeight = math.min(maxSheetHeight, overlayAvailableHeight)
 	end
-	if Flags.FoundationSheetReversedContent then
-		minSnapHeight = math.min(minSnapHeight, maxSheetHeight)
-	end
+	minSnapHeight = math.min(minSnapHeight, maxSheetHeight)
 
 	local safeAreaPadding = useHardwareInsets(overlay).bottom
 
@@ -142,10 +139,8 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 	local actionsHeight, setActionsHeight = React.useBinding(0)
 	local hasActionsDivider, setHasActionsDivider = React.useBinding(false)
 	local hasHeader, setHasHeader = React.useBinding(false)
-	local hasFullBleed
-	local fullBleedHeight, setFullBleedHeight
-	hasFullBleed = childrenHasFullBleed(props.children)
-	fullBleedHeight, setFullBleedHeight = React.useBinding(0)
+	local hasFullBleed = childrenHasFullBleed(props.children)
+	local fullBleedHeight, setFullBleedHeight = React.useBinding(0)
 
 	local outerScrollY = React.useRef(0)
 	local outerScrollingRef = React.useRef(nil :: ScrollingFrame?)
@@ -153,31 +148,27 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 	local innerScrollingRef = React.useRef(nil :: ScrollingFrame?)
 	local innerScrollingEnabled, setInnerScrollingEnabled = React.useBinding(false)
 
-	local isContentReversed = if Flags.FoundationSheetReversedContent then React.useRef(false) else nil :: never
-	local setIsContentReversed = if Flags.FoundationSheetReversedContent
-		then React.useCallback(function(value: boolean)
-			isContentReversed.current = value
-		end, {})
-		else nil
+	local isContentReversed = React.useRef(false)
+	local setIsContentReversed = React.useCallback(function(value: boolean)
+		isContentReversed.current = value
+	end, {})
 
 	-- Distance the content has to move up so its bottom edge stays where it sits at the tallest snap point.
 	-- Clamped at the smallest snap point so opening and dismissing still slide the sheet as one piece.
 	-- Depends on whether snapPoints exists rather than its identity, so an inline snapPoints table doesn't
 	-- rebuild the binding (and the context value) every render; the values arrive through the snap heights.
-	local contentRevealOffset = if Flags.FoundationSheetReversedContent
-		then React.useMemo(
-			function(): React.Binding<number>?
-				if props.snapPoints == nil then
-					return nil
-				end
-				return sheetHeightAvailable:map(function(heightAvailable: number)
-					local revealedHeight = heightAvailable + tokens.Margin.Small
-					return maxSheetHeight - math.clamp(revealedHeight, minSnapHeight, maxSheetHeight)
-				end)
-			end,
-			{ props.snapPoints == nil, sheetHeightAvailable, minSnapHeight, maxSheetHeight, tokens.Margin.Small } :: { unknown }
-		)
-		else nil
+	local contentRevealOffset = React.useMemo(
+		function(): React.Binding<number>?
+			if props.snapPoints == nil then
+				return nil
+			end
+			return sheetHeightAvailable:map(function(heightAvailable: number)
+				local revealedHeight = heightAvailable + tokens.Margin.Small
+				return maxSheetHeight - math.clamp(revealedHeight, minSnapHeight, maxSheetHeight)
+			end)
+		end,
+		{ props.snapPoints == nil, sheetHeightAvailable, minSnapHeight, maxSheetHeight, tokens.Margin.Small } :: { unknown }
+	)
 
 	local inputActive = React.useRef(false)
 	local scrollVelocity = React.useRef(0)
@@ -224,13 +215,12 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 			end
 
 			local currentPos = outerScrollingRef.current.CanvasPosition.Y
-			local displacement
 			local newCanvasY, newVelocity =
 				advanceCriticalDampedSpring(currentPos, springVelocity.current, springTarget, delta)
 
 			springVelocity.current = newVelocity
 			outerScrollingRef.current.CanvasPosition = Vector2.new(0, newCanvasY)
-			displacement = springTarget - outerScrollingRef.current.CanvasPosition.Y
+			local displacement = springTarget - outerScrollingRef.current.CanvasPosition.Y
 
 			local hasSettled = math.abs(displacement) < POSITION_THRESHOLD
 				and math.abs(springVelocity.current) < VELOCITY_THRESHOLD
@@ -253,6 +243,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 		} :: { unknown }
 	)
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	local springToSnapIndex = React.useCallback(function(index: number)
 		currentSnapIndex.current = index
 		startSpringSimulation(snapValueToPosition(snapPoints[index]))
@@ -272,6 +263,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 		end
 	end, { stopSpringSimulation, snapValueToPosition, snapPoints } :: { unknown })
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	local closeSheet = React.useCallback(function(forceAnimate: boolean?)
 		if isClosing.current then
 			return
@@ -303,7 +295,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 		local isAtMaxOfOuterScroll = isOuterScrollAtMax()
 		-- Reversed content scrolls at every snap point. A drag hands off to the sheet only at the content's edges:
 		-- dragging up at the end expands the sheet, and dragging down at the top collapses or closes it.
-		if Flags.FoundationSheetReversedContent and isContentReversed.current then
+		if isContentReversed.current then
 			if inputActive.current and not innerScrollingEnabled:getValue() and not isAtMaxOfOuterScroll then
 				-- This drag already moves the sheet; keep it until the drag ends.
 				return
@@ -363,31 +355,56 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 		end
 	end, { snapPoints, springToSnapIndex, snapValueToPosition, closeSheet } :: { unknown })
 
+	-- A drag that ends at the top skips snapping, so nothing else records which snap point the sheet is at. A lower
+	-- snap point that a short overlay already holds at the top keeps its index, so the sheet returns to it when the
+	-- overlay grows again.
+	local recordTopSnapPoint = if Flags.FoundationBottomSheetKeepsSnapPoint
+		then React.useCallback(function()
+			local currentSnapPoint = snapPoints[currentSnapIndex.current]
+			if currentSnapPoint == nil or snapValueToPixels(currentSnapPoint) >= maxSheetHeight then
+				return
+			end
+			local topSnapIndex = 1
+			for index, snap in snapPoints do
+				if snapValueToPixels(snap) > snapValueToPixels(snapPoints[topSnapIndex]) then
+					topSnapIndex = index
+				end
+			end
+			currentSnapIndex.current = topSnapIndex
+			if onSnapPointChangedRef.current then
+				onSnapPointChangedRef.current(snapPoints[topSnapIndex], topSnapIndex)
+			end
+		end, { snapPoints, snapValueToPixels, maxSheetHeight } :: { unknown })
+		else nil :: never
+
 	React.useEffect(
 		function()
 			if overlay then
+				-- This also runs when the screen or overlay resizes, such as when the on-screen keyboard shows or
+				-- hides, and that should not move an open sheet off the snap point it is at.
+				local snapIndex = if Flags.FoundationBottomSheetKeepsSnapPoint
+						and snapPoints[currentSnapIndex.current] ~= nil
+					then currentSnapIndex.current
+					else props.defaultSnapPointIndex
 				if reducedMotion then
-					jumpToSnapIndex(props.defaultSnapPointIndex)
+					jumpToSnapIndex(snapIndex)
 					setBackdropTransparencyGoal(Otter.instant(0))
 				else
-					springToSnapIndex(props.defaultSnapPointIndex)
+					springToSnapIndex(snapIndex)
 					setBackdropTransparencyGoal(Otter.ease(0, {
 						duration = tokens.Time.Time_100,
 					}))
 				end
 
 				-- Enable inner scrolling if starting at max snap point
-				local isAtMaxSnapPoint = snapValueToPixels(snapPoints[props.defaultSnapPointIndex]) >= maxSheetHeight
-				setInnerScrollingEnabled(
-					if Flags.FoundationSheetReversedContent
-						then isAtMaxSnapPoint or isContentReversed.current
-						else isAtMaxSnapPoint
-				)
+				local isAtMaxSnapPoint = snapValueToPixels(snapPoints[snapIndex]) >= maxSheetHeight
+				setInnerScrollingEnabled(isAtMaxSnapPoint or isContentReversed.current)
 			end
 			return function()
 				stopSpringSimulation()
 			end
 		end,
+		-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 		{
 			overlay,
 			snapPoints,
@@ -447,7 +464,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 
 				scrollVelocity.current = outerScrollVelocityY
 
-				if Flags.FoundationSheetReversedContent and isContentReversed.current then
+				if isContentReversed.current then
 					setInnerScrollingEnabled(true)
 				end
 
@@ -456,6 +473,9 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 
 				if shouldSkipSnapping then
 					setInnerScrollingEnabled(true)
+					if Flags.FoundationBottomSheetKeepsSnapPoint and not isClosing.current then
+						recordTopSnapPoint()
+					end
 					return
 				end
 
@@ -476,6 +496,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 			stopSpringSimulation,
 			isOuterScrollAtMax,
 			setIsVerticalSheetGestureValue,
+			recordTopSnapPoint,
 		} :: { unknown }
 	)
 
@@ -485,6 +506,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 	local innerSurface, setInnerSurface = React.useState(nil :: Frame?)
 	local composedRef = ReactUtils.useComposedRef(ref, setInnerSurface)
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	React.useImperativeHandle(props.sheetRef, function()
 		return {
 			close = closeSheet,
@@ -558,7 +580,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 			onActivated = function()
 				-- Cancel input ended if the gripper is pressed
 				inputActive.current = false
-				if Flags.FoundationSheetReversedContent and isContentReversed.current and innerScrollingRef.current then
+				if isContentReversed.current and innerScrollingRef.current then
 					local innerScrollingFrame = innerScrollingRef.current
 					local innerScrollEnd =
 						math.max(0, innerScrollingFrame.AbsoluteCanvasSize.Y - innerScrollingFrame.AbsoluteWindowSize.Y)
@@ -578,11 +600,7 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 						springToSnapIndex(nextIndex)
 					end
 					local isAtMaxSnapPoint = snapValueToPixels(snapPoints[nextIndex]) >= maxSheetHeight
-					setInnerScrollingEnabled(
-						if Flags.FoundationSheetReversedContent
-							then isAtMaxSnapPoint or isContentReversed.current
-							else isAtMaxSnapPoint
-					)
+					setInnerScrollingEnabled(isAtMaxSnapPoint or isContentReversed.current)
 				else
 					closeSheet()
 				end
@@ -612,14 +630,11 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 					ref = outerScrollingRef,
 					[React.Change.CanvasPosition] = function(instance: ScrollingFrame)
 						outerScrollY.current = instance.CanvasPosition.Y
-						local previousRevealOffset = if Flags.FoundationSheetReversedContent
-								and contentRevealOffset
-							then contentRevealOffset:getValue()
-							else nil
+						local previousRevealOffset = if contentRevealOffset then contentRevealOffset:getValue() else nil
 						setSheetHeightAvailable(outerScrollY.current - safeAreaPadding - tokens.Margin.Small)
 						-- Reversed content pads the top of its canvas by the reveal offset; move the inner scroll by
 						-- the same amount in this step so the content stays put while the sheet moves.
-						if Flags.FoundationSheetReversedContent and contentRevealOffset and previousRevealOffset then
+						if contentRevealOffset and previousRevealOffset then
 							local innerScrollingFrame = innerScrollingRef.current
 							local revealOffsetDelta = contentRevealOffset:getValue() - previousRevealOffset
 							if isContentReversed.current and innerScrollingFrame and revealOffsetDelta ~= 0 then
@@ -667,35 +682,54 @@ local function BottomSheet(sheetProps: SheetProps, ref: React.Ref<Instance>)
 							}, React.createElement(OwnerScope, { owner = elevation }, props.children)),
 						}),
 					}),
-					Shadow = React.createElement(Image, {
-						Image = SHADOW_IMAGE,
-						Size = UDim2.new(1, SHADOW_SIZE * 2, 0, maxSheetHeight + BOTTOM_PADDING + SHADOW_SIZE * 2),
-						Position = UDim2.new(-SHADOW_SIZE, 0, 1, -maxSheetHeight - SHADOW_SIZE),
-						ZIndex = 2,
-						slice = {
-							center = Rect.new(SHADOW_SIZE, SHADOW_SIZE, SHADOW_SIZE + 1, SHADOW_SIZE + 1),
-							scale = 2,
-						},
-						imageStyle = tokens.Color.Extended.Black.Black_10,
-					}),
-					Backdrop = React.createElement(View, {
-						Size = UDim2.fromScale(1, 2),
-						Position = UDim2.fromScale(0, -0.5),
-						ZIndex = 1,
-						stateLayer = {
-							affordance = StateLayerAffordance.None,
-						},
-						backgroundStyle = backdropTransparency:map(function(value: number)
-							return {
-								Color3 = tokens.Color.Common.Backdrop.Color3,
-								Transparency = math.lerp(tokens.Color.Common.Backdrop.Transparency, 1, value),
-							}
-						end),
-						onActivated = function()
-							closeSheet()
-						end,
-						testId = `{props.testId}--backdrop`,
-					}),
+					Shadow = if Flags.FoundationBottomSheetOverlayShadow
+						then React.createElement(View, {
+							-- lute-lint-ignore(mixedTagStrings) UIBLOX-5675
+							tag = "shadow-overlay-300 radius-large",
+							Size = UDim2.new(1, 0, 0, maxSheetHeight + BOTTOM_PADDING),
+							Position = UDim2.new(0, 0, 1, -maxSheetHeight),
+							ZIndex = 2,
+							testId = `{props.testId}--shadow`,
+						})
+						else React.createElement(Image, {
+							Image = SHADOW_IMAGE,
+							Size = UDim2.new(1, SHADOW_SIZE * 2, 0, maxSheetHeight + BOTTOM_PADDING + SHADOW_SIZE * 2),
+							Position = UDim2.new(-SHADOW_SIZE, 0, 1, -maxSheetHeight - SHADOW_SIZE),
+							ZIndex = 2,
+							slice = {
+								center = Rect.new(SHADOW_SIZE, SHADOW_SIZE, SHADOW_SIZE + 1, SHADOW_SIZE + 1),
+								scale = 2,
+							},
+							imageStyle = tokens.Color.Extended.Black.Black_10,
+						}),
+					Backdrop = if Flags.FoundationBottomSheetInternalBackdrop
+						then React.createElement(Backdrop, {
+							transparency = backdropTransparency,
+							onActivated = function()
+								closeSheet()
+							end,
+							Size = UDim2.fromScale(1, 2),
+							ZIndex = 1,
+							testId = `{props.testId}--backdrop`,
+						})
+						else React.createElement(View, {
+							Size = UDim2.fromScale(1, 2),
+							Position = UDim2.fromScale(0, -0.5),
+							ZIndex = 1,
+							stateLayer = {
+								affordance = StateLayerAffordance.None,
+							},
+							backgroundStyle = backdropTransparency:map(function(value: number)
+								return {
+									Color3 = tokens.Color.Common.Backdrop.Color3,
+									Transparency = math.lerp(tokens.Color.Common.Backdrop.Transparency, 1, value),
+								}
+							end),
+							onActivated = function()
+								closeSheet()
+							end,
+							testId = `{props.testId}--backdrop`,
+						}),
 				})
 			),
 			overlay

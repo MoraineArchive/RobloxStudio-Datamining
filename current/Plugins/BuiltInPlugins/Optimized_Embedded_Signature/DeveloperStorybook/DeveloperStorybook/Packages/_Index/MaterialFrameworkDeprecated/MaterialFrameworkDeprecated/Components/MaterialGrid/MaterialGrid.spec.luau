@@ -729,59 +729,19 @@ describe("MaterialGrid", function()
 		expectRenderedContent(result.container)
 	end)
 
-	describe("when MaterialGridExtraProps2 is disabled", function()
-		local previousExtraPropsFlag: boolean
-
-		beforeEach(function()
-			-- --flags-on enables ExtraProps2; this suite is the "disabled" ScrollingFrame passthrough branch.
-			previousExtraPropsFlag = game:SetFastFlagForTesting("MaterialGridExtraProps2", false)
-		end)
-
-		afterEach(function()
-			game:SetFastFlagForTesting("MaterialGridExtraProps2", previousExtraPropsFlag)
-		end)
-
-		it("should render grid without MaterialGridExtraProps2 passthrough on ScrollingFrame", function()
-			local result = render(createTestElement({
-				AutomaticSize = Enum.AutomaticSize.Y,
-				Items = { Enum.Material.Cobblestone },
-				ScrollingDirection = Enum.ScrollingDirection.Y,
-				Size = UDim2.new(0, 200, 0, 220),
-			}))
-			waitForGuiLayout(result.container)
-			expectRenderedContent(result.container)
-			local scroller = findFirstScrollingFrame(result.container)
-			expect(scroller).never.toBeNil()
-			expect(countMatchingInTree(scroller :: Instance, isGridSwatchTextButton)).toBe(1)
-		end)
-	end)
-
-	describe("when MaterialGridExtraProps2 is enabled", function()
-		local previousExtraPropsFlag: boolean
-
-		beforeEach(function()
-			-- --flags-off leaves ExtraProps2 false; assert passthrough when on.
-			previousExtraPropsFlag = game:SetFastFlagForTesting("MaterialGridExtraProps2", true)
-		end)
-
-		afterEach(function()
-			game:SetFastFlagForTesting("MaterialGridExtraProps2", previousExtraPropsFlag)
-		end)
-
-		it("should render with AutomaticSize and ScrollingDirection passthrough", function()
-			local result = render(createTestElement({
-				AutomaticSize = Enum.AutomaticSize.Y,
-				Items = { Enum.Material.Foil },
-				ScrollingDirection = Enum.ScrollingDirection.Y,
-				Size = UDim2.new(0, 200, 0, 240),
-			}))
-			waitForGuiLayout(result.container)
-			expectRenderedContent(result.container)
-			local scroller = findFirstScrollingFrame(result.container)
-			expect(scroller).never.toBeNil()
-			expect(scroller.AutomaticSize).toBe(Enum.AutomaticSize.Y)
-			expect(scroller.ScrollingDirection).toBe(Enum.ScrollingDirection.Y)
-		end)
+	it("should render with AutomaticSize and ScrollingDirection passthrough", function()
+		local result = render(createTestElement({
+			AutomaticSize = Enum.AutomaticSize.Y,
+			Items = { Enum.Material.Foil },
+			ScrollingDirection = Enum.ScrollingDirection.Y,
+			Size = UDim2.new(0, 200, 0, 240),
+		}))
+		waitForGuiLayout(result.container)
+		expectRenderedContent(result.container)
+		local scroller = findFirstScrollingFrame(result.container)
+		expect(scroller).never.toBeNil()
+		expect(scroller.AutomaticSize).toBe(Enum.AutomaticSize.Y)
+		expect(scroller.ScrollingDirection).toBe(Enum.ScrollingDirection.Y)
 	end)
 
 	describe("when ShouldSyncScroll and OnScrollUpdate are set", function()

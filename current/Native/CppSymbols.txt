@@ -2035,7 +2035,6 @@
 ?hasHeightForWidth@QFormLayout@@UEBA_NXZ	public: virtual bool __cdecl QFormLayout::hasHeightForWidth(void)const __ptr64
 ?hasHeightForWidth@QGridLayout@@UEBA_NXZ	public: virtual bool __cdecl QGridLayout::hasHeightForWidth(void)const __ptr64
 ?hasHeightForWidth@QLayoutItem@@UEBA_NXZ	public: virtual bool __cdecl QLayoutItem::hasHeightForWidth(void)const __ptr64
-?hasHeightForWidth@QSizePolicy@@QEBA_NXZ	public: bool __cdecl QSizePolicy::hasHeightForWidth(void)const __ptr64
 ?hasHeightForWidth@QStackedLayout@@UEBA_NXZ	public: virtual bool __cdecl QStackedLayout::hasHeightForWidth(void)const __ptr64
 ?hasHeightForWidth@QTabWidget@@UEBA_NXZ	public: virtual bool __cdecl QTabWidget::hasHeightForWidth(void)const __ptr64
 ?hasHeightForWidth@QWidget@@UEBA_NXZ	public: virtual bool __cdecl QWidget::hasHeightForWidth(void)const __ptr64
@@ -2926,6 +2925,7 @@
 ?postEvent@QCoreApplication@@SAXPEAVQObject@@PEAVQEvent@@H@Z	public: static void __cdecl QCoreApplication::postEvent(class QObject * __ptr64,class QEvent * __ptr64,int)
 ?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ	protected: char * __ptr64 __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::pptr(void)const __ptr64
 ?preeditAreaText@QTextLayout@@QEBA?AVQString@@XZ	public: class QString __cdecl QTextLayout::preeditAreaText(void)const __ptr64
+?prepend@QListData@@QEAAPEAPEAXXZ	public: void * __ptr64 * __ptr64 __cdecl QListData::prepend(void) __ptr64
 ?prepend@QString@@QEAAAEAV1@AEBV1@@Z	public: class QString & __ptr64 __cdecl QString::prepend(class QString const & __ptr64) __ptr64
 ?pressed@QAbstractButton@@QEAAXXZ	public: void __cdecl QAbstractButton::pressed(void) __ptr64
 ?pressed@QAbstractItemView@@QEAAXAEBVQModelIndex@@@Z	public: void __cdecl QAbstractItemView::pressed(class QModelIndex const & __ptr64) __ptr64
@@ -3158,7 +3158,6 @@
 ?reason@QFocusEvent@@QEBA?AW4FocusReason@Qt@@XZ	public: enum Qt::FocusReason __cdecl QFocusEvent::reason(void)const __ptr64
 ?recalcMostLeftNode@QMapDataBase@@QEAAXXZ	public: void __cdecl QMapDataBase::recalcMostLeftNode(void) __ptr64
 ?receivers@QObject@@IEBAHPEBD@Z	protected: int __cdecl QObject::receivers(char const * __ptr64)const __ptr64
-?rect@QImage@@QEBA?AVQRect@@XZ	public: class QRect __cdecl QImage::rect(void)const __ptr64
 ?rect@QWidget@@QEBA?AVQRect@@XZ	public: class QRect __cdecl QWidget::rect(void)const __ptr64
 ?red@QColor@@QEBAHXZ	public: int __cdecl QColor::red(void)const __ptr64
 ?redF@QColor@@QEBANXZ	public: double __cdecl QColor::redF(void)const __ptr64
@@ -3625,7 +3624,6 @@
 ?setHeight@QRect@@QEAAXH@Z	public: void __cdecl QRect::setHeight(int) __ptr64
 ?setHeight@QRectF@@QEAAXN@Z	public: void __cdecl QRectF::setHeight(double) __ptr64
 ?setHeight@QSize@@QEAAXH@Z	public: void __cdecl QSize::setHeight(int) __ptr64
-?setHeightForWidth@QSizePolicy@@QEAAX_N@Z	public: void __cdecl QSizePolicy::setHeightForWidth(bool) __ptr64
 ?setHidden@QListWidgetItem@@QEAAX_N@Z	public: void __cdecl QListWidgetItem::setHidden(bool) __ptr64
 ?setHidden@QTreeWidgetItem@@QEAAX_N@Z	public: void __cdecl QTreeWidgetItem::setHidden(bool) __ptr64
 ?setHidden@QWidget@@QEAAX_N@Z	public: void __cdecl QWidget::setHidden(bool) __ptr64
@@ -3691,7 +3689,6 @@
 ?setMaximum@QProgressBar@@QEAAXH@Z	public: void __cdecl QProgressBar::setMaximum(int) __ptr64
 ?setMaximum@QSpinBox@@QEAAXH@Z	public: void __cdecl QSpinBox::setMaximum(int) __ptr64
 ?setMaximumHeight@QWidget@@QEAAXH@Z	public: void __cdecl QWidget::setMaximumHeight(int) __ptr64
-?setMaximumSize@QWidget@@QEAAXAEBVQSize@@@Z	public: void __cdecl QWidget::setMaximumSize(class QSize const & __ptr64) __ptr64
 ?setMaximumSize@QWidget@@QEAAXHH@Z	public: void __cdecl QWidget::setMaximumSize(int,int) __ptr64
 ?setMaximumWidth@QWidget@@QEAAXH@Z	public: void __cdecl QWidget::setMaximumWidth(int) __ptr64
 ?setMenu@QPushButton@@QEAAXPEAVQMenu@@@Z	public: void __cdecl QPushButton::setMenu(class QMenu * __ptr64) __ptr64
@@ -3935,7 +3932,6 @@
 ?setVerticalScrollBarPolicy@QAbstractScrollArea@@QEAAXW4ScrollBarPolicy@Qt@@@Z	public: void __cdecl QAbstractScrollArea::setVerticalScrollBarPolicy(enum Qt::ScrollBarPolicy) __ptr64
 ?setVerticalScrollMode@QAbstractItemView@@QEAAXW4ScrollMode@1@@Z	public: void __cdecl QAbstractItemView::setVerticalScrollMode(enum QAbstractItemView::ScrollMode) __ptr64
 ?setVerticalSpacing@QGridLayout@@QEAAXH@Z	public: void __cdecl QGridLayout::setVerticalSpacing(int) __ptr64
-?setVerticalStretch@QSizePolicy@@QEAAXH@Z	public: void __cdecl QSizePolicy::setVerticalStretch(int) __ptr64
 ?setViewMode@QListView@@QEAAXW4ViewMode@1@@Z	public: void __cdecl QListView::setViewMode(enum QListView::ViewMode) __ptr64
 ?setViewportMargins@QAbstractScrollArea@@IEAAXAEBVQMargins@@@Z	protected: void __cdecl QAbstractScrollArea::setViewportMargins(class QMargins const & __ptr64) __ptr64
 ?setViewportMargins@QAbstractScrollArea@@IEAAXHHHH@Z	protected: void __cdecl QAbstractScrollArea::setViewportMargins(int,int,int,int) __ptr64
@@ -3963,7 +3959,6 @@
 ?setWindowFlag@QWidget@@QEAAXW4WindowType@Qt@@_N@Z	public: void __cdecl QWidget::setWindowFlag(enum Qt::WindowType,bool) __ptr64
 ?setWindowFlags@QWidget@@QEAAXV?$QFlags@W4WindowType@Qt@@@@@Z	public: void __cdecl QWidget::setWindowFlags(class QFlags<enum Qt::WindowType>) __ptr64
 ?setWindowModality@QWidget@@QEAAXW4WindowModality@Qt@@@Z	public: void __cdecl QWidget::setWindowModality(enum Qt::WindowModality) __ptr64
-?setWindowOpacity@QWidget@@QEAAXN@Z	public: void __cdecl QWidget::setWindowOpacity(double) __ptr64
 ?setWindowState@QWidget@@QEAAXV?$QFlags@W4WindowState@Qt@@@@@Z	public: void __cdecl QWidget::setWindowState(class QFlags<enum Qt::WindowState>) __ptr64
 ?setWindowTitle@QMessageBox@@QEAAXAEBVQString@@@Z	public: void __cdecl QMessageBox::setWindowTitle(class QString const & __ptr64) __ptr64
 ?setWindowTitle@QWidget@@QEAAXAEBVQString@@@Z	public: void __cdecl QWidget::setWindowTitle(class QString const & __ptr64) __ptr64
@@ -4429,7 +4424,6 @@
 ?transformed@QImage@@QEBA?AV1@AEBVQTransform@@W4TransformationMode@Qt@@@Z	public: class QImage __cdecl QImage::transformed(class QTransform const & __ptr64,enum Qt::TransformationMode)const __ptr64
 ?transformed@QPixmap@@QEBA?AV1@AEBVQTransform@@W4TransformationMode@Qt@@@Z	public: class QPixmap __cdecl QPixmap::transformed(class QTransform const & __ptr64,enum Qt::TransformationMode)const __ptr64
 ?translate@QCoreApplication@@SA?AVQString@@PEBD00H@Z	public: static class QString __cdecl QCoreApplication::translate(char const * __ptr64,char const * __ptr64,char const * __ptr64,int)
-?translate@QMatrix@@QEAAAEAV1@NN@Z	public: class QMatrix & __ptr64 __cdecl QMatrix::translate(double,double) __ptr64
 ?translate@QPainter@@QEAAXAEBVQPointF@@@Z	public: void __cdecl QPainter::translate(class QPointF const & __ptr64) __ptr64
 ?translate@QPainterPath@@QEAAXNN@Z	public: void __cdecl QPainterPath::translate(double,double) __ptr64
 ?translate@QPolygonF@@QEAAXAEBVQPointF@@@Z	public: void __cdecl QPolygonF::translate(class QPointF const & __ptr64) __ptr64

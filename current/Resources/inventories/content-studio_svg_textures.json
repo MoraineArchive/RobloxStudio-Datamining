@@ -8010,6 +8010,42 @@
     "sha256": "757446cc575f4421f30019c434177b285fdc450af56c6eecee769474cc8d31e3"
   },
   {
+    "bytes": 508,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Dark/Standard/TerrainSculptLower.png",
+    "sha256": "e47dcf8a802c4ac21d9286efa93045d4b02eb32e7a7a4c602a5695461f083b98"
+  },
+  {
+    "bytes": 751,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Dark/Standard/TerrainSculptLower@2x.png",
+    "sha256": "d10eca3db0e10f01862b44be19ca22cb78cf94db33de7003ad8d52346b3b99b5"
+  },
+  {
+    "bytes": 963,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Dark/Standard/TerrainSculptLower@3x.png",
+    "sha256": "16be29fd778df7a488ccee8c26baac14cc2e09d156204887eff52b501add0e09"
+  },
+  {
+    "bytes": 509,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Dark/Standard/TerrainSculptRaise.png",
+    "sha256": "8bf6aecb136a19bc5884dacf96545f43366d876631db883bbebacdb82999d7ad"
+  },
+  {
+    "bytes": 747,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Dark/Standard/TerrainSculptRaise@2x.png",
+    "sha256": "02ef47e47ab73a3d03df50ff4f505448e1b145c4dad987721fed8a211c92af03"
+  },
+  {
+    "bytes": 987,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Dark/Standard/TerrainSculptRaise@3x.png",
+    "sha256": "2b0236257e6ef586cf535b192e3c8b10152cc31431a00b6538148a17dc9fd9cc"
+  },
+  {
     "bytes": 933,
     "extension": "png",
     "path": "Lua/SdfTerrainEditor/Light/Large/Terrain_BrushTypeCube.png",
@@ -8350,6 +8386,42 @@
     "extension": "png",
     "path": "Lua/SdfTerrainEditor/Light/Large/Terrain@3x.png",
     "sha256": "6d98392238b34524a9d53d7aa105a08397692cc8acceb33ef165706297ab1454"
+  },
+  {
+    "bytes": 524,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Light/Standard/TerrainSculptLower.png",
+    "sha256": "fd3a5048b103ca262deaa59f3ce42a262eaf8ae0e8fcbf323adc06c578474c0b"
+  },
+  {
+    "bytes": 793,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Light/Standard/TerrainSculptLower@2x.png",
+    "sha256": "87bf41343582ced2fc83bd835e455c7d66193c6fc87c46a6fb00614bdcec8c7f"
+  },
+  {
+    "bytes": 1012,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Light/Standard/TerrainSculptLower@3x.png",
+    "sha256": "5171ee2aa7568d48d6009b2d2318e304c14f15b593fc2a8013a9c9e4b08faa27"
+  },
+  {
+    "bytes": 527,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Light/Standard/TerrainSculptRaise.png",
+    "sha256": "318f253998afb6adb77b103510a973b736901963ae43752bb1d724e33b58fd9c"
+  },
+  {
+    "bytes": 804,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Light/Standard/TerrainSculptRaise@2x.png",
+    "sha256": "c97048b7943ed1341f475bfd14bea4b1299a871b1fc03cbda760dcf29a3c58ca"
+  },
+  {
+    "bytes": 1016,
+    "extension": "png",
+    "path": "Lua/SdfTerrainEditor/Light/Standard/TerrainSculptRaise@3x.png",
+    "sha256": "5ecd6e418dfe075727894dac05b306f231ca96b209ba967cba781181f2bc0d51"
   },
   {
     "bytes": 809,

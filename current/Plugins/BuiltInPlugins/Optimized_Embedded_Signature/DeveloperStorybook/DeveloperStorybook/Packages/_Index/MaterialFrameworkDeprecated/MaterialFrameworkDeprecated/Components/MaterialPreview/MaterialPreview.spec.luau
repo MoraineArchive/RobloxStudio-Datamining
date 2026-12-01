@@ -17,6 +17,9 @@ local guiTestUtils = require(main.TestHelpers.waitForGuiLayout)
 local treeHasAnyInstance = guiTestUtils.treeHasAnyInstance
 local waitForGuiLayout = guiTestUtils.waitForGuiLayout
 
+local Framework = require(Packages.Framework)
+local MockInsertService = Framework.TestHelpers.Instances.MockInsertService
+
 local MaterialPreviewGeometryType = require(main.Enums.MaterialPreviewGeometryType)
 local getMaterialColor = require(main.Util.getMaterialColor)
 
@@ -270,4 +273,65 @@ describe("MaterialPreview", function()
 			)
 		end
 	)
+
+	describe("backdrop spheres", function()
+		local FLAG_NAME = "MaterialPreviewAnchorBackdropSpheres"
+		local originalFlag
+		local originalLoadLocalAsset
+
+		beforeEach(function()
+			originalFlag = game:GetFastFlag(FLAG_NAME)
+			originalLoadLocalAsset = MockInsertService.LoadLocalAsset
+			MockInsertService.LoadLocalAsset = function()
+				local model = Instance.new("Model")
+				local meshPart = Instance.new("MeshPart")
+				meshPart.Size = Vector3.new(4, 4, 4)
+				meshPart.Parent = model
+				return model
+			end
+		end)
+
+		afterEach(function()
+			game:SetFastFlagForTesting(FLAG_NAME, originalFlag)
+			MockInsertService.LoadLocalAsset = originalLoadLocalAsset
+		end)
+
+		local function getBackdropSpheres(container: Instance): { Part }
+			local spheres = {}
+			for _, descendant in container:GetDescendants() do
+				if descendant:IsA("Part") and descendant.Shape == Enum.PartType.Ball then
+					table.insert(spheres, descendant)
+				end
+			end
+			return spheres
+		end
+
+		local function expectSpheres(props: {}, expectedCount: number, expectedAnchored: boolean)
+			game:SetFastFlagForTesting(FLAG_NAME, expectedAnchored)
+			local container = Instance.new("Folder")
+			renderUnmount(container, createTestElement(props), function(renderedContainer)
+				local spheres = getBackdropSpheres(renderedContainer)
+				expect(#spheres).toBe(expectedCount)
+				for _, sphere in spheres do
+					expect(sphere.Anchored).toBe(expectedAnchored)
+				end
+			end)
+		end
+
+		for _, flagValue in { true, false } do
+			it(`should set Anchored to {flagValue} on border and background spheres`, function()
+				expectSpheres({
+					Material = Enum.Material.Metal,
+					MeshPartBorderThickness = 0.6,
+				}, 2, flagValue)
+			end)
+
+			it(`should set Anchored to {flagValue} on the background-only sphere`, function()
+				expectSpheres({
+					Material = Enum.Material.Metal,
+					MeshPartBackgroundColor = Color3.fromRGB(40, 40, 40),
+				}, 1, flagValue)
+			end)
+		end
+	end)
 end)

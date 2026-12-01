@@ -13,6 +13,7 @@ local useDialogIconProps = require(Main.Components.Dialog.useDialogIconProps)
 
 local FFlagStudioFoundationDialogDeviceSimFixes =
 	require(Main.SharedFlags.getFFlagStudioFoundationDialogDeviceSimFixes)()
+local FFlagStudioFoundationDialogFooterContent = require(Main.SharedFlags.getFFlagStudioFoundationDialogFooterContent)()
 local FFlagStudioDialogManagerTertiaryButtonVariant =
 	require(Main.SharedFlags.getFFlagStudioDialogManagerTertiaryButtonVariant)()
 
@@ -42,6 +43,8 @@ export type Props = {
 	tertiaryActionVariant: Types.DialogTertiaryActionVariant?,
 
 	onAbsoluteSizeChanged: ((rbx: GuiObject) -> ())?, -- Not bindable since View's onAbsoluteSizeChanged property isn't bindable
+
+	footerContent: React.Node?,
 
 	children: React.Node?,
 }
@@ -215,6 +218,7 @@ local function DialogView(props: Props)
 						secondaryAction = props.secondaryAction,
 						tertiaryAction = props.tertiaryAction,
 						tertiaryActionVariant = props.tertiaryActionVariant,
+						footerContent = if FFlagStudioFoundationDialogFooterContent then props.footerContent else nil,
 					}),
 				}),
 			})
@@ -227,6 +231,7 @@ local function DialogView(props: Props)
 						or FFlagStudioFoundationDialogDeviceSimFixes
 					then props.tertiaryActionVariant
 					else nil,
+				footerContent = if FFlagStudioFoundationDialogFooterContent then props.footerContent else nil,
 			}),
 	})
 end

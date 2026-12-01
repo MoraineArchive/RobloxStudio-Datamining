@@ -5,8 +5,8 @@
     "rbxAllocate",
     "rbxDeallocate"
   ],
-  "fileBytes": 223949776,
-  "imageSize": 235085824,
+  "fileBytes": 226212304,
+  "imageSize": 237408256,
   "imports": [
     "ADVAPI32.dll",
     "COMCTL32.dll",
@@ -20,7 +20,6 @@
     "MSVCP140.dll",
     "MSWSOCK.dll",
     "OLEAUT32.dll",
-    "OPENGL32.dll",
     "POWRPROF.dll",
     "Qt5Core.dll",
     "Qt5Gui.dll",
@@ -68,95 +67,95 @@
     "ole32.dll"
   ],
   "machine": 34404,
-  "peTimestamp": 3379001581,
+  "peTimestamp": 319448986,
   "sections": [
     {
       "characteristics": 1610612768,
       "name": ".text",
       "rawOffset": 1024,
-      "rawSize": 144946688,
+      "rawSize": 146883584,
       "virtualAddress": 4096,
-      "virtualSize": 144946243
+      "virtualSize": 146883395
     },
     {
       "characteristics": 1610612768,
       "name": ".rodata",
-      "rawOffset": 144947712,
+      "rawOffset": 146884608,
       "rawSize": 2560,
-      "virtualAddress": 144953344,
+      "virtualAddress": 146890752,
       "virtualSize": 2288
     },
     {
       "characteristics": 1073741888,
       "name": ".rdata",
-      "rawOffset": 144950272,
-      "rawSize": 67322368,
-      "virtualAddress": 144957440,
-      "virtualSize": 67322268
+      "rawOffset": 146887168,
+      "rawSize": 67688448,
+      "virtualAddress": 146894848,
+      "virtualSize": 67688332
     },
     {
       "characteristics": 3221225536,
       "name": ".data",
-      "rawOffset": 212272640,
-      "rawSize": 5181952,
-      "virtualAddress": 212283392,
-      "virtualSize": 16308296
+      "rawOffset": 214575616,
+      "rawSize": 5089792,
+      "virtualAddress": 214585344,
+      "virtualSize": 16275528
     },
     {
       "characteristics": 1073741888,
       "name": ".pdata",
-      "rawOffset": 217454592,
-      "rawSize": 4820480,
-      "virtualAddress": 228593664,
-      "virtualSize": 4820148
+      "rawOffset": 219665408,
+      "rawSize": 4865536,
+      "virtualAddress": 230862848,
+      "virtualSize": 4865436
     },
     {
       "characteristics": 1073741888,
       "name": "ls",
-      "rawOffset": 222275072,
+      "rawOffset": 224530944,
       "rawSize": 155136,
-      "virtualAddress": 233414656,
-      "virtualSize": 154992
+      "virtualAddress": 235728896,
+      "virtualSize": 155128
     },
     {
       "characteristics": 3221225536,
       "name": "CPADinfo",
-      "rawOffset": 222430208,
+      "rawOffset": 224686080,
       "rawSize": 512,
-      "virtualAddress": 233570304,
+      "virtualAddress": 235884544,
       "virtualSize": 56
     },
     {
       "characteristics": 1073741888,
       "name": "_RDATA",
-      "rawOffset": 222430720,
+      "rawOffset": 224686592,
       "rawSize": 1024,
-      "virtualAddress": 233574400,
+      "virtualAddress": 235888640,
       "virtualSize": 560
     },
     {
       "characteristics": 3221225536,
       "name": ".rsrc",
-      "rawOffset": 222431744,
+      "rawOffset": 224687616,
       "rawSize": 12288,
-      "virtualAddress": 233578496,
+      "virtualAddress": 235892736,
       "virtualSize": 11992
     },
     {
       "characteristics": 1107296320,
       "name": ".reloc",
-      "rawOffset": 222444032,
-      "rawSize": 1495040,
-      "virtualAddress": 233590784,
-      "virtualSize": 1494868
+      "rawOffset": 224699904,
+      "rawSize": 1501696,
+      "virtualAddress": 235905024,
+      "virtualSize": 1501692
     }
   ],
-  "sha256": "c862fc233283a246197fa6ff167e99a31bcb90008e69f39b4a5743ed54a79017",
+  "sha256": "b1ef72619341b1944801c62fcc552b030392885b252b41f24d88840f1d16382b",
   "signing": {
     "certificates": [
       {
         "revision": 512,
-        "sha256": "ccbb4987d53225d9e131b34c062afc83581800c184ae00da56e848e64993fcaf",
+        "sha256": "cf9e517575b6d38863a7bb5dd27cd5af6471a9b6c6dc07a20dfca32be12e1d58",
         "size": 10704,
         "type": 2
       }
@@ -167,8 +166,8 @@
   "versionResource": {
     "fileFlags": 0,
     "fileType": 0,
-    "fileVersion": "0.748.0.10422",
-    "productVersion": "0.748.0.10422"
+    "fileVersion": "0.749.0.20322",
+    "productVersion": "0.749.0.20322"
   },
   "warnings": []
 }

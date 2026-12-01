@@ -27,6 +27,9 @@ return {
 	},
 	SharedFlags = {
 		getFFlagStudioFoundationDialogContext = require(script.SharedFlags.getFFlagStudioFoundationDialogContext),
+		getFFlagStudioFoundationDialogFooterContent = require(
+			script.SharedFlags.getFFlagStudioFoundationDialogFooterContent
+		),
 		getFFlagStudioFoundationThemeContext = require(script.SharedFlags.getFFlagStudioFoundationThemeContext),
 	},
 	Hooks = {

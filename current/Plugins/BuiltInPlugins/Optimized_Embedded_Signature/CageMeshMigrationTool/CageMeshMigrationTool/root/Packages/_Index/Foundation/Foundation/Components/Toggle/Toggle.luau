@@ -52,7 +52,9 @@ export type ToggleProps = {
 	label: string,
 	-- A secondary description displayed below the label.
 	hint: string?,
+	-- Size of the toggle control. Defaults to `InputSize.Medium`.
 	size: InputSize?,
+	-- Side of the label where the toggle sits. Defaults to `InputPlacement.Start`.
 	placement: InputPlacement?,
 } & Types.SelectionProps & Types.CommonProps
 
@@ -82,6 +84,7 @@ local function Toggle(toggleProps: ToggleProps, ref: React.Ref<GuiObject>?)
 		return variantProps.knob.offPosition:Lerp(variantProps.knob.onPosition, value)
 	end)
 
+	-- lute-lint-ignore(exhaustiveDeps) UIBLOX-5675
 	React.useEffect(function()
 		local progressMotor = Otter.createSingleMotor(initialProgress)
 		progressMotorRef.current = progressMotor

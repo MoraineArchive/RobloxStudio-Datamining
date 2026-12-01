@@ -22,6 +22,7 @@ local within = ReactTestingLibrary.within
 
 local FFlagStudioFoundationDialogDeviceSimFixes =
 	require(Main.SharedFlags.getFFlagStudioFoundationDialogDeviceSimFixes)()
+local FFlagStudioFoundationDialogFooterContent = require(Main.SharedFlags.getFFlagStudioFoundationDialogFooterContent)()
 local FFlagStudioFoundationThemeContext = require(Main.SharedFlags.getFFlagStudioFoundationThemeContext)()
 local FFlagStudioDialogManagerTertiaryButtonVariant =
 	require(Main.SharedFlags.getFFlagStudioDialogManagerTertiaryButtonVariant)()
@@ -400,6 +401,20 @@ describe("DialogButtonGroup button variants", function()
 
 		expect(getVariant("Tertiary")).toBe("Standard")
 	end)
+
+	if FFlagStudioFoundationDialogFooterContent then
+		it("should show footer content", function()
+			render(createTestElement({
+
+				primaryAction = makeAction("Primary"),
+				footerContent = e("TextLabel", {
+					Text = "horse",
+				}),
+			}))
+
+			ReactTestingLibrary.screen.getByText("horse")
+		end)
+	end
 
 	itIfDeviceSimFixes("should render the tertiary button with the requested variant", function()
 		renderButtons("Utility")
