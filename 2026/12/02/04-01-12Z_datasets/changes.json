@@ -1,0 +1,135 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "77472ff750f104ca50c0b07cffd21920de90cfd278b64fd2d3fcdb78175db68d",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "116451a6a3bbe1b6fab9fc1274ff2fb8f0c0c957677016e92e159d4b6f10880d",
+      "semantic": {
+        "added": [
+          "DFFlagDeprecateLegacyHttpServiceAnalyticsCounters",
+          "DFFlagOpportunisticGCIgnoreRecoveringRadius",
+          "DFFlagRbxTransportNoThrowOnFailedOpenSendChannel",
+          "DFIntCreateDecalLoggingHundredthsPercentage",
+          "DFIntCreateTextureLoggingHundredthsPercentage",
+          "FFlagAnalyticsKeepSessionStartOnSameId",
+          "FFlagAnimationPlayerFrameBoundaryFix",
+          "FFlagAppIconSelectionPage2_Staged",
+          "FFlagAssetQualityVisualizationShapes",
+          "FFlagCampaignRefetchOnPlusUpgrade",
+          "FFlagCreateTextureAsyncEnabled",
+          "FFlagEnableForcePublicServerTeleport",
+          "FFlagExpChatComposerReportFocusAfterPick",
+          "FFlagISRFixBytesLeftInFrameAccounting",
+          "FFlagLuauNoInline",
+          "FFlagLuauRbsConfigAliasResolution",
+          "FFlagMigrateRCCSecretStoreLegacyTelemetry",
+          "FFlagMigrateThirdPartyUserServiceTelemetryToV2",
+          "FFlagRbsConfigAliasResolution3",
+          "FFlagRbsConfigParseCache",
+          "FFlagRbxStorageBrowserCacheSyncHandleReads",
+          "FFlagSideSheetOpenPeoplePageRestoreChat2",
+          "FFlagSimRuntimeContentAuthorMetadata",
+          "FFlagSimRuntimeContentEraseWithoutCategoryRescan",
+          "FFlagStudioSandboxLocalCacheCloseTempBeforeRemove",
+          "FFlagStudioTeamCreateDisconnectInfoSafeLocking",
+          "FFlagStudioVersionHistoryLoadScriptVersionThreadSafe",
+          "FFlagSubTabHideChartsForNonArgo"
+        ],
+        "changed": [
+          {
+            "after": "b6e606477e45395915fbe861f93f3f84ba63230b",
+            "before": "556e100d551e28b1c31fb32c10d028d3d03e3cc3",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-02T02:42:42.402Z",
+            "before": "2026-12-02T00:23:35.356Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "b6e606477e45395915fbe861f93f3f84ba63230b",
+            "before": "556e100d551e28b1c31fb32c10d028d3d03e3cc3",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-02T02:42:42.402Z",
+            "before": "2026-12-02T00:23:35.356Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagOpportunisticGCIgnoreRecoveringRadius_Staged",
+          "DFFlagRbxTransportNoThrowOnFailedOpenSendChannel_Staged",
+          "DFIntCreateDecalLoggingHundredthsPercentage_Staged",
+          "DFIntCreateTextureLoggingHundredthsPercentage_Staged",
+          "FFlagAnalyticsKeepSessionStartOnSameId_Staged",
+          "FFlagAnimationPlayerFrameBoundaryFix_Staged",
+          "FFlagAssetQualityVisualizationShapes_Staged",
+          "FFlagCampaignRefetchOnPlusUpgrade_Staged",
+          "FFlagCreateTextureAsyncEnabled_Staged",
+          "FFlagEnableForcePublicServerTeleport_Staged",
+          "FFlagExpChatComposerReportFocusAfterPick_Staged",
+          "FFlagISRFixBytesLeftInFrameAccounting_Staged",
+          "FFlagLuauNoInline_Staged",
+          "FFlagLuauRbsConfigAliasResolution_Staged",
+          "FFlagMigrateThirdPartyUserServiceTelemetryToV2_Staged",
+          "FFlagRbsConfigAliasResolution3_Staged",
+          "FFlagRbsConfigParseCache_Staged",
+          "FFlagRbxStorageBrowserCacheSyncHandleReads_Staged",
+          "FFlagSideSheetOpenPeoplePageRestoreChat2_Staged",
+          "FFlagSimRuntimeContentAuthorMetadata_Staged",
+          "FFlagSimRuntimeContentEraseWithoutCategoryRescan_Staged",
+          "FFlagStudioSandboxLocalCacheCloseTempBeforeRemove_Staged",
+          "FFlagStudioTeamCreateDisconnectInfoSafeLocking_Staged",
+          "FFlagStudioVersionHistoryLoadScriptVersionThreadSafe_Staged",
+          "FFlagSubTabHideChartsForNonArgo_Staged"
+        ],
+        "unchanged": 28275
+      }
+    },
+    "Web": {
+      "current": "6983d31984764612577c30697a5375baeb12d55fbce7b57d1666fe6a3f6ba041",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-019.js",
+          "assets.create.roblox.com/page-0/script-022.js",
+          "assets.create.roblox.com/page-0/script-023.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-032.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-047.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 64
+      },
+      "previous": "820e0a001aa3e63e8eeba68b013eb5635f22c16302f4adcacb5fab213c945949",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
