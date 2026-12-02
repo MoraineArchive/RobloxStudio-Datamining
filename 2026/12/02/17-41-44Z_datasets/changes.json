@@ -1,0 +1,105 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "d7c96b1dafa97f6bdda9be37084f555a6980f7a3f49115f0394accac18978c1b",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "21d185a5ec36eaf0fa3d45efd4c242e7752460951ca6e00b825169c9795edec6",
+      "semantic": {
+        "added": [
+          "DFFlagFileMeshDataRepairOnRead",
+          "FFlagAmrEnableAnimatedImage3_Staged",
+          "FFlagAnimatedImageImporter",
+          "FFlagAnimatedImagesBetaFeature2_Staged",
+          "FFlagAppIconSelectionPage2",
+          "FFlagAssetImportServicePickAnimatedImageFileAllowGif2_Staged",
+          "FFlagBuildExperienceThoughtStatus",
+          "FFlagDisablePlayStationIAPManagerLegacyTelemetryMetrics",
+          "FFlagEnableActiveFreeTrialTooltip_Staged",
+          "FFlagEnableNotificationsBuyModalSurface_Staged",
+          "FFlagEnableRedeemedFreeTrialTooltip_Staged",
+          "FFlagLogFreeTrialDotAndMenuItemClick_Staged",
+          "FFlagRbsConfigModuleRequireTelemetry",
+          "FFlagSideSheetUnifiedMenuOrder_Staged",
+          "FFlagSplitPaneEducationalTourTelemetry",
+          "FFlagStudioFoundationDialogFooterContent",
+          "FIntSplitPaneEducationalTourStartDelayMs"
+        ],
+        "changed": [
+          {
+            "after": "43f75fec7112888ba75d0c526f4d87e720c9ee80",
+            "before": "e8d7b880ac9ddbf709a3265199b55eb6d7cc594d",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-02T17:22:40.413Z",
+            "before": "2026-12-02T04:02:24.192Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "43f75fec7112888ba75d0c526f4d87e720c9ee80",
+            "before": "e8d7b880ac9ddbf709a3265199b55eb6d7cc594d",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-02T17:22:40.413Z",
+            "before": "2026-12-02T04:02:24.192Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagAuroraRollbackServerViewAttributes_Staged",
+          "FFlagAnimatedImageImporter_Staged",
+          "FFlagAppIconSelectionPage2_Staged",
+          "FFlagDisableGameEngineConsolesAlertingLegacyTelemetryMetrics_Staged",
+          "FFlagFixKTXKeyValueRecordBounds_Staged",
+          "FFlagHomeFriendNamesUseUserProfileHydration_Staged",
+          "FFlagRbsConfigModuleRequireTelemetry_Staged",
+          "FFlagSideSheetHeaderChatIcon_Staged",
+          "FFlagSplitPaneEducationalTourTelemetry_Staged"
+        ],
+        "unchanged": 28294
+      }
+    },
+    "Web": {
+      "current": "e7454b408a43996f882196e8068a059535375cda9e5a91d499e7fc3a7b09f0ab",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-011.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-032.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 67
+      },
+      "previous": "e22d1ca9b4336d2a8a09a2282bb7c2173d105c4829eeb9083b5f89b3197f4626",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
