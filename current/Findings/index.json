@@ -5,7 +5,8 @@
       "concepts": [
         "animated",
         "feature2",
-        "images"
+        "images",
+        "url"
       ],
       "evidence": [
         {
@@ -5542,11 +5543,129 @@
             "image",
             "importer"
           ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/02/22-06-37Z_datasets",
+          "evidencePath": "2026/12/02/22-06-37Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "29dfafd5ff44ffcbd153b600706b2c098df1556ae91d54b387e70b1b9db11b24",
+          "key": "FFlagAssetImportServicePickAnimatedImageFileAllowGif2_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-02T22:06:37.562Z",
+          "operation": "removed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "allow",
+            "animated",
+            "asset",
+            "file",
+            "gif2",
+            "image",
+            "import",
+            "pick"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "feature2",
+            "images"
+          ],
+          "eventPath": "2026/12/02/22-06-37Z_datasets",
+          "evidencePath": "2026/12/02/22-06-37Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "6901394193bc690ba2f9d4ff35ade20bb8293f7f6cffd4dd75c9e1a41f569130",
+          "key": "FFlagAnimatedImagesBetaFeature2_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-02T22:06:37.562Z",
+          "operation": "removed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "feature2",
+            "images"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images",
+            "url"
+          ],
+          "eventPath": "2026/12/02/22-06-37Z_datasets",
+          "evidencePath": "2026/12/02/22-06-37Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "6f67fa65d7cbcd52dd17f815d6c76762f87633f935c79b0b11b8d2c7400c71d3",
+          "key": "FStringAnimatedImagesBetaFeatureUrl_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-02T22:06:37.562Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "images",
+            "url"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images"
+          ],
+          "eventPath": "2026/12/02/22-06-37Z_datasets",
+          "evidencePath": "2026/12/02/22-06-37Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "7a0611b638e5a3a5763ce908f05a438198b7cd32a6be218f8c7d3e6a4b4759f8",
+          "key": "FFlagAssetImportServicePickAnimatedImageFileAllowGif2",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-02T22:06:37.562Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "allow",
+            "animated",
+            "asset",
+            "file",
+            "gif2",
+            "image",
+            "import",
+            "pick"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "feature2",
+            "images"
+          ],
+          "eventPath": "2026/12/02/22-06-37Z_datasets",
+          "evidencePath": "2026/12/02/22-06-37Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "8cabbdaffd2bd619acdd7be922a899a36e096d5feb4f61e181c4264b97f27af5",
+          "key": "FFlagAnimatedImagesBetaFeature2",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-02T22:06:37.562Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "feature2",
+            "images"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "animated-images",
-      "lastObservedAt": "2026-12-02T17:41:44.695Z",
+      "lastObservedAt": "2026-12-02T22:06:37.562Z",
       "lifecycle": [
         {
           "observedAt": "2026-11-12T21:45:24.953Z",
@@ -5561,6 +5680,22 @@
           "signalIds": [
             "095374938dcbf0d31bf5df37cf009dc41819d877ab8be352ab5ad3f80a1d4e5f",
             "5113dcb409c8a4a0f3497132b06562550c215654ed6e9cdf2027344ace5111c3"
+          ],
+          "type": "staged-to-non-staged"
+        },
+        {
+          "observedAt": "2026-12-02T22:06:37.562Z",
+          "signalIds": [
+            "1a72acb1981f5656291a886259e00f3b7e80573861dd4095d968bd698381efd7",
+            "7a0611b638e5a3a5763ce908f05a438198b7cd32a6be218f8c7d3e6a4b4759f8"
+          ],
+          "type": "staged-to-non-staged"
+        },
+        {
+          "observedAt": "2026-12-02T22:06:37.562Z",
+          "signalIds": [
+            "2c9a7a5a8bf36782d2a9c86175c76291658c15486d0a02601ae839ade1046369",
+            "8cabbdaffd2bd619acdd7be922a899a36e096d5feb4f61e181c4264b97f27af5"
           ],
           "type": "staged-to-non-staged"
         }
