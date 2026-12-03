@@ -1,0 +1,57 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "7ae49c1f01f2778f9e2b22abefa2407a49d750078fc31b2deb792fd8781ca7c4",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "9fdbd9692dcd6613794af3a05aba45d1dd93a2ad5eb721336608eb1047d2d972",
+      "semantic": {
+        "added": [
+          "FFlagEnableSubTabOverride"
+        ],
+        "changed": [
+          {
+            "after": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "before": "d27a54ea43d009776ae02f98200986ad66fba46c",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-03T10:02:55.142Z",
+            "before": "2026-12-03T04:02:24.751Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "before": "d27a54ea43d009776ae02f98200986ad66fba46c",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-03T10:02:55.142Z",
+            "before": "2026-12-03T04:02:24.751Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAppIaHomeCampaignTabNewBadge_IXP",
+          "FFlagEnableSubTabOverride_IXP"
+        ],
+        "unchanged": 28513
+      }
+    }
+  },
+  "schemaVersion": 1
+}
