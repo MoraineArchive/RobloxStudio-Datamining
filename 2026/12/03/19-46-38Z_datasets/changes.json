@@ -1,0 +1,180 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "d6576b2d91aa71c84c710b5643a6e3b955fdfacbfaedb7180322f4f7250bb57c",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "7ae49c1f01f2778f9e2b22abefa2407a49d750078fc31b2deb792fd8781ca7c4",
+      "semantic": {
+        "added": [
+          "DFFlagDMCTTeardownStopJobsBeforeRelease",
+          "DFFlagFileMeshDataGeoGenHardening",
+          "DFFlagHttpSslDistrust112026",
+          "DFFlagRakNetBanOnNetworkMisbehavior_Staged",
+          "DFFlagRakNetBannedConnectionTelemetry_Staged",
+          "DFFlagRakNetMemorySubScopes",
+          "DFFlagRenderSolidAssetReceiveTelemetry_Staged",
+          "DFFlagReportLuauDefaultCageAllocFailures",
+          "DFFlagSimCollisionParamsSolverBodyData_Staged",
+          "DFFlagSkipSendStatsJobWhenReplicatorDetached",
+          "DFIntPerformanceControlLowPowerRadiusPercent_Staged",
+          "DFIntQueueMaxMessageIdStringLength",
+          "DFIntVoiceChatWebRTCDlopenFailureEventThrottleHundredthsPercent2_Staged",
+          "FFlagAESRenameOutfitV4Enabled_Staged",
+          "FFlagAESSaveThumbnailCustomizationUseV4_Staged",
+          "FFlagAXUseUFRForTimeoutPromptInApp_Staged",
+          "FFlagAXUseUFRForTimeoutPromptInExperience_Staged",
+          "FFlagChangeHistoryTextDocumentEditorSource_Staged",
+          "FFlagDMCTTeardown_Staged",
+          "FFlagEditableImageExtendedImageCombineTypes_Staged",
+          "FFlagExpChatWhisperSetDirectChatRequester_Staged",
+          "FFlagExposeTextContentAPI2_Staged",
+          "FFlagFixSkinningLifetimeAndBugs16_Staged",
+          "FFlagFoundationBottomSheetKeepsSnapPoint_Staged",
+          "FFlagFriendsLandingRefreshKeepsFilter_Staged",
+          "FFlagHeartbeatForStreamingFrametime2",
+          "FFlagLayeredClothingDeformationMapsBetaFeature",
+          "FFlagLuauAssignIndexHandlesUnions_Staged",
+          "FFlagLuauCageReallocRetainPages_Staged",
+          "FFlagLuauCageReallocScaledRetain_Staged",
+          "FFlagLuauDefaultCage_Staged",
+          "FFlagLuauTraverseScopeToFunction2_Staged",
+          "FFlagPeopleTabUseSwitchServerModule_Staged",
+          "FFlagProfilePlatformSeededPymk_v3_Staged",
+          "FFlagRbxTransportClientSession_Staged",
+          "FFlagRccRequireIsrForNetStackAdvertisement_Staged",
+          "FFlagSduiOpenAccountSettingsAction_Staged",
+          "FFlagSduiSearchGuidedPills_Staged",
+          "FFlagVideoCaptureFixDevCallbackCaptureId_Staged",
+          "FFlagVirtualInputMouseLockGuard_Staged",
+          "FIntVoiceChatWebRTCDlopenDiagnosticsEventThrottleHundredthsPercent_Staged",
+          "FStringStudioEmergencyMessageV4_Staged"
+        ],
+        "changed": [
+          {
+            "after": "10",
+            "before": "5",
+            "name": "DFIntCSGPublishRolloutPlacePerMillion"
+          },
+          {
+            "after": "fd842549afa98e16336c138a3cd4f5910bcdd722",
+            "before": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-03T19:45:32.410Z",
+            "before": "2026-12-03T10:02:55.142Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagFriendsStoreSortOnlineFriendsByRank_IXP"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagGameDetailsMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagGameTileMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagPlacesListMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagSduiSocialDataMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "fd842549afa98e16336c138a3cd4f5910bcdd722",
+            "before": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-03T19:45:32.410Z",
+            "before": "2026-12-03T10:02:55.142Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [],
+        "unchanged": 28508
+      }
+    },
+    "Web": {
+      "current": "8afb15269a8fc4c626a6055ffc9f8faf66360a754e7727922364481310333af8",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-001.js",
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-003.js",
+          "assets.create.roblox.com/page-0/script-005.js",
+          "assets.create.roblox.com/page-0/script-007.js",
+          "assets.create.roblox.com/page-0/script-010.js",
+          "assets.create.roblox.com/page-0/script-011.js",
+          "assets.create.roblox.com/page-0/script-012.js",
+          "assets.create.roblox.com/page-0/script-013.js",
+          "assets.create.roblox.com/page-0/script-014.js",
+          "assets.create.roblox.com/page-0/script-015.js",
+          "assets.create.roblox.com/page-0/script-016.js",
+          "assets.create.roblox.com/page-0/script-018.js",
+          "assets.create.roblox.com/page-0/script-019.js",
+          "assets.create.roblox.com/page-0/script-021.js",
+          "assets.create.roblox.com/page-0/script-022.js",
+          "assets.create.roblox.com/page-0/script-023.js",
+          "assets.create.roblox.com/page-0/script-024.js",
+          "assets.create.roblox.com/page-0/script-026.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-029.js",
+          "assets.create.roblox.com/page-0/script-030.js",
+          "assets.create.roblox.com/page-0/script-031.js",
+          "assets.create.roblox.com/page-0/script-033.js",
+          "assets.create.roblox.com/page-0/script-035.js",
+          "assets.create.roblox.com/page-0/script-036.js",
+          "assets.create.roblox.com/page-0/script-037.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-043.js",
+          "assets.create.roblox.com/page-0/script-046.js",
+          "assets.create.roblox.com/page-0/script-047.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-051.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.create.roblox.com/page-0/script-055.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [
+          "assets.create.roblox.com/page-0/script-056.js"
+        ],
+        "unchanged": 38
+      },
+      "previous": "aec5f87f32fb91ef2bcb0872f05da142047f11f541dd2847d7506b8c4c50031d",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
