@@ -5661,11 +5661,55 @@
             "feature2",
             "images"
           ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images",
+            "url"
+          ],
+          "eventPath": "2026/12/03/04-38-13Z_datasets",
+          "evidencePath": "2026/12/03/04-38-13Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "2192f9bdfb6356b2e07e6500c9b95c02ecc853be1bb7c688d35e90cd436e42d9",
+          "key": "FStringAnimatedImagesBetaFeatureUrl_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-03T04:38:13.464Z",
+          "operation": "removed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "images",
+            "url"
+          ]
+        },
+        {
+          "concepts": [
+            "animated",
+            "images",
+            "url"
+          ],
+          "eventPath": "2026/12/03/04-38-13Z_datasets",
+          "evidencePath": "2026/12/03/04-38-13Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "5703d8dfb4aa4e08087a06b4bad38e19365d20d4f11384fcfd8c925c37e91b2a",
+          "key": "FStringAnimatedImagesBetaFeatureUrl",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-03T04:38:13.464Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "animated",
+            "images",
+            "url"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "animated-images",
-      "lastObservedAt": "2026-12-02T22:06:37.562Z",
+      "lastObservedAt": "2026-12-03T04:38:13.464Z",
       "lifecycle": [
         {
           "observedAt": "2026-11-12T21:45:24.953Z",
@@ -5696,6 +5740,14 @@
           "signalIds": [
             "2c9a7a5a8bf36782d2a9c86175c76291658c15486d0a02601ae839ade1046369",
             "8cabbdaffd2bd619acdd7be922a899a36e096d5feb4f61e181c4264b97f27af5"
+          ],
+          "type": "staged-to-non-staged"
+        },
+        {
+          "observedAt": "2026-12-03T04:38:13.464Z",
+          "signalIds": [
+            "5703d8dfb4aa4e08087a06b4bad38e19365d20d4f11384fcfd8c925c37e91b2a",
+            "6f67fa65d7cbcd52dd17f815d6c76762f87633f935c79b0b11b8d2c7400c71d3"
           ],
           "type": "staged-to-non-staged"
         }
@@ -20673,11 +20725,36 @@
             "trial",
             "upsell"
           ]
+        },
+        {
+          "concepts": [
+            "profile",
+            "frames"
+          ],
+          "eventPath": "2026/12/03/04-38-13Z_datasets",
+          "evidencePath": "2026/12/03/04-38-13Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "6a425d016ddf238e3b649d4394138265509cadf9662d74aa0e9d9728556f8049",
+          "key": "FFlagSduiOpenProfileFramesEditorSkipImpression",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-03T04:38:13.464Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "editor",
+            "frames",
+            "impression",
+            "open",
+            "profile",
+            "sdui",
+            "skip"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-09T00:11:49.967Z",
       "id": "profile-frames",
-      "lastObservedAt": "2026-12-01T02:49:20.862Z",
+      "lastObservedAt": "2026-12-03T04:38:13.464Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T04:42:44.091Z",
