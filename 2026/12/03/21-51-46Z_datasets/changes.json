@@ -1,0 +1,174 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "d6070395c8611fd54415b0c2e7c57b3d5812fac1025383d3423cae1b712242fa",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "d6576b2d91aa71c84c710b5643a6e3b955fdfacbfaedb7180322f4f7250bb57c",
+      "semantic": {
+        "added": [
+          "DFFlagRakNetBanOnNetworkMisbehavior",
+          "DFFlagRakNetBannedConnectionTelemetry",
+          "DFFlagRenderSolidAssetReceiveTelemetry",
+          "DFFlagSimCollisionParamsSolverBodyData",
+          "DFFlagTextChatCommandRecursiveDiscovery_Staged",
+          "DFIntPerformanceControlLowPowerRadiusPercent",
+          "DFIntSpawnEffectTelemetryThrottleHP_Staged",
+          "DFIntVoiceChatWebRTCDlopenFailureEventThrottleHundredthsPercent2",
+          "FFlagAESConformLimitSpawnEffects_Staged",
+          "FFlagAESRenameOutfitV4Enabled",
+          "FFlagAESSaveThumbnailCustomizationUseV4",
+          "FFlagAXSpawnEffectAnalytics_Staged",
+          "FFlagAXSpawnEffectReplacedByOutfit_Staged",
+          "FFlagAXSpawnEffectSaveRoundTrip_Staged",
+          "FFlagAXTimeoutAcknowledgementGating_Staged",
+          "FFlagAXUseUFRForTimeoutPromptInApp",
+          "FFlagAXUseUFRForTimeoutPromptInExperience",
+          "FFlagAddFromUserToIndexChanged_Staged",
+          "FFlagBustAvatarCacheAfterSubscriptionPurchase2_Staged",
+          "FFlagChangeHistoryTextDocumentEditorSource",
+          "FFlagCloudClientScreenOrientation_Staged",
+          "FFlagDMCTTeardown",
+          "FFlagEditableImageExtendedImageCombineTypes",
+          "FFlagEnableAdsRaycastFaceSupport_Staged",
+          "FFlagEnableSpawnEffectTelemetry_Staged",
+          "FFlagExpChatComposerFigmaParity_IXP",
+          "FFlagExpChatWhisperSetDirectChatRequester",
+          "FFlagExposeTextContentAPI2",
+          "FFlagFixCarouselScrollButtonPosition_Staged",
+          "FFlagFixSkinningLifetimeAndBugs16",
+          "FFlagFoundationBottomSheetKeepsSnapPoint",
+          "FFlagFriendsLandingRefreshKeepsFilter",
+          "FFlagGraphicsGLRemoveGLES2Paths_Staged",
+          "FFlagLuaAppCloudClientOfferSurvivesUnmount_Staged",
+          "FFlagLuaAppSearchPersonalizedRecommendationsEntryPoint_Staged",
+          "FFlagLuauAssignIndexHandlesUnions",
+          "FFlagLuauCageReallocRetainPages",
+          "FFlagLuauCageReallocScaledRetain",
+          "FFlagLuauDefaultCage",
+          "FFlagLuauTraverseScopeToFunction2",
+          "FFlagNotifyCreatorOnTexturePackFallbackPreviewEarly2_Staged",
+          "FFlagPeopleTabUseSwitchServerModule",
+          "FFlagRbxTransportClientSession",
+          "FFlagSduiConditionalPropsAppPolicyCondition_Staged",
+          "FFlagSduiEdpShowLeftNavOnConsole_Staged",
+          "FFlagSduiSearchGuidedPills",
+          "FFlagVideoCaptureFixDevCallbackCaptureId",
+          "FFlagVirtualInputMouseLockGuard",
+          "FIntAXSpawnEffectPlayMs_Staged",
+          "FIntVoiceChatWebRTCDlopenDiagnosticsEventThrottleHundredthsPercent",
+          "FStringSduiRuntimeFlagNames_Staged"
+        ],
+        "changed": [
+          {
+            "after": "3ac7b4c8fabd696bc9a209b2e7832a1e6bf54b82",
+            "before": "fd842549afa98e16336c138a3cd4f5910bcdd722",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-03T21:51:11.480Z",
+            "before": "2026-12-03T19:45:32.410Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagRccRequireIsrForNetStackAdvertisement"
+          },
+          {
+            "after": "3ac7b4c8fabd696bc9a209b2e7832a1e6bf54b82",
+            "before": "fd842549afa98e16336c138a3cd4f5910bcdd722",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-03T21:51:11.480Z",
+            "before": "2026-12-03T19:45:32.410Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "eyJ2ZXJzaW9uU3RhcnQiOiAiMC4zMDAuMC4xIiwgInZlcnNpb25FbmQiOiAiMC43NDYuMC43NDkxNDI2IiwgInBsYXRmb3JtcyI6IFsiV2luZG93cyIsICJNYWMiXSwgIm1lc3NhZ2UiOiB7fSwgInNodXRkb3duIjogdHJ1ZSwgImZvcmNlUmV0cnlTdGFydHVwVXBkYXRlIjogdHJ1ZX0=",
+            "before": "eyJ2ZXJzaW9uU3RhcnQiOiAiMC4zMDAuMC4xIiwgInZlcnNpb25FbmQiOiAiMC43NDUuMC43NDgxNTI2IiwgInBsYXRmb3JtcyI6IFsiV2luZG93cyIsICJNYWMiXSwgIm1lc3NhZ2UiOiB7fSwgInNodXRkb3duIjogdHJ1ZSwgImZvcmNlUmV0cnlTdGFydHVwVXBkYXRlIjogdHJ1ZX0=",
+            "name": "FStringStudioEmergencyMessageV4"
+          }
+        ],
+        "removed": [
+          "DFFlagRakNetBanOnNetworkMisbehavior_Staged",
+          "DFFlagRakNetBannedConnectionTelemetry_Staged",
+          "DFFlagRenderSolidAssetReceiveTelemetry_Staged",
+          "DFFlagSimCollisionParamsSolverBodyData_Staged",
+          "DFIntPerformanceControlLowPowerRadiusPercent_Staged",
+          "DFIntVoiceChatWebRTCDlopenFailureEventThrottleHundredthsPercent2_Staged",
+          "FFlagAESRenameOutfitV4Enabled_Staged",
+          "FFlagAESSaveThumbnailCustomizationUseV4_Staged",
+          "FFlagAXUseUFRForTimeoutPromptInApp_Staged",
+          "FFlagAXUseUFRForTimeoutPromptInExperience_Staged",
+          "FFlagChangeHistoryTextDocumentEditorSource_Staged",
+          "FFlagDMCTTeardown_Staged",
+          "FFlagEditableImageExtendedImageCombineTypes_Staged",
+          "FFlagExpChatWhisperSetDirectChatRequester_Staged",
+          "FFlagExposeTextContentAPI2_Staged",
+          "FFlagFixSkinningLifetimeAndBugs16_Staged",
+          "FFlagFoundationBottomSheetKeepsSnapPoint_Staged",
+          "FFlagFriendsLandingRefreshKeepsFilter_Staged",
+          "FFlagLuaAppSduiEdpLogExposure_IXP",
+          "FFlagLuauAssignIndexHandlesUnions_Staged",
+          "FFlagLuauCageReallocRetainPages_Staged",
+          "FFlagLuauCageReallocScaledRetain_Staged",
+          "FFlagLuauDefaultCage_Staged",
+          "FFlagLuauTraverseScopeToFunction2_Staged",
+          "FFlagPeopleTabUseSwitchServerModule_Staged",
+          "FFlagProfilePlatformSeededPymk_v3_Staged",
+          "FFlagRbxTransportClientSession_Staged",
+          "FFlagRccRequireIsrForNetStackAdvertisement_Staged",
+          "FFlagSduiEdpShowLeftNavOnConsole_IXP",
+          "FFlagSduiSearchGuidedPills_Staged",
+          "FFlagVideoCaptureFixDevCallbackCaptureId_Staged",
+          "FFlagVirtualInputMouseLockGuard_Staged",
+          "FIntVoiceChatWebRTCDlopenDiagnosticsEventThrottleHundredthsPercent_Staged",
+          "FStringStudioEmergencyMessageV4_Staged"
+        ],
+        "unchanged": 28520
+      }
+    },
+    "Web": {
+      "current": "814a9270c23ad8a22e3f7ce3fb1feff8fafa9534a8a14489b1039719436b6fbf",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-005.js",
+          "assets.create.roblox.com/page-0/script-024.js",
+          "assets.create.roblox.com/page-0/script-026.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-043.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-051.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 66
+      },
+      "previous": "8afb15269a8fc4c626a6055ffc9f8faf66360a754e7727922364481310333af8",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
