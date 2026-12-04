@@ -1,0 +1,80 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "d395daf27a80f9c6ddedcba59dc6b54f9b600adeb3fa1e054f759aab5644ca66",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "499334b0937a985fc30f3c6dde3e8f491e5a4059d8687cb7487800c0d8268690",
+      "semantic": {
+        "added": [
+          "FFlagAppChatSearchFieldReleaseFocusOnConsoleKeyboard_Staged",
+          "FFlagStudioDataStoreDmLock_Staged"
+        ],
+        "changed": [
+          {
+            "after": "f81da9d6b36c75504a38d9bba3afeb8379609542",
+            "before": "7aeaa59b38836043f29e4fa6913eaf1750529d99",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T16:57:37.636Z",
+            "before": "2026-12-04T10:02:46.194Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "f81da9d6b36c75504a38d9bba3afeb8379609542",
+            "before": "7aeaa59b38836043f29e4fa6913eaf1750529d99",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T16:57:37.636Z",
+            "before": "2026-12-04T10:02:46.194Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [],
+        "unchanged": 28599
+      }
+    },
+    "Web": {
+      "current": "88f1b72021cc7f3ede40cc424a622fa3ac2d3defddea57b189add63a087fa42e",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-005.js",
+          "assets.create.roblox.com/page-0/script-024.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-032.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-043.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-051.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 66
+      },
+      "previous": "17168c8aacff3cbdfc0218a6c3999ef606ac6cd911b5f2f262738e6e660ad793",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
