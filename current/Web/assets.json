@@ -3,441 +3,441 @@
     "path": "assets.create.roblox.com/page-0/script-000.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "d1e254c0f397341fae3e1b17448b40ad0db523f1d528da7da83efc91d9532874",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/index.cjs.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/index.cjs.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/browser-detect.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/browser-detect.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-001.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "fa1cbaf334d2869af361da56c3f8ad734fb74eff484aeba4c0be0fa346ba61e1",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2w9_em_iu-g6u.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2w9_em_iu-g6u.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1bynp8p4k6k5h.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1bynp8p4k6k5h.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-002.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "3d3f2be499c3c2a8031c1fcd8a8880df90bf9d6074b9341a10230baddb131d98",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2uunswt55l-bx.js.map",
+    "sha256": "9a973b21125b33ef850519d3abb8df95c17582fc221bea02a6e750405e56a289",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3sy5l2qy_65w-.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1_liwfi2qhash.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/4432--6dwh4ng.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-003.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "1707553f618d7bbad61fcf1d667e276f9a3fafb4b65b6479c42358f2e8ff6c20",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/37on555m-_l42.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/37on555m-_l42.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1af0x7cfir_np.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1af0x7cfir_np.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-004.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "f69105104bf53e3d7ace9e3e3b874d51444e01d69fb4cbd301b17dbdc07950ba",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1lauzbz0ejwmj.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1lauzbz0ejwmj.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3hiqcxmrj--9y.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3hiqcxmrj--9y.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-005.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "ddf50391a2a30854ad779d02a1ae5a991335afd2864aac5c8974fe23a852ba75",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0k-1su4z0kgbb.js.map",
+    "sha256": "6369c3645232b16865bbe1bea895ea54f449adab28e1f7dc154db42a166e5e32",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2d_gjnbvg4ean.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2o8h2ua6bq78s.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0lol5ticyxjj1.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-006.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "9c83d2c81f4127be6a3b84cddf2aeaba1f440cb07c3cea65e7d8b1da74435a65",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2dlmx9o83sv0n.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2dlmx9o83sv0n.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/235l86wkt8p0_.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/235l86wkt8p0_.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-007.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "a7ef3ee5224ff5c6ba377bc2801bf993a3893e65095966e4ee84d80e78d79179",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/35vfidcfk-7kp.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/35vfidcfk-7kp.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/42fbgnw1911nq.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/42fbgnw1911nq.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-008.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "c7c906ea02d7273cdb49c32c9129a1b2c2bf57782d218dac387a5a4af407f310",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/35w-t3htxxocy.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/35w-t3htxxocy.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3mue3wkk1pdfc.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3mue3wkk1pdfc.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-009.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "4498077d18f241aa7affd84a8520e2127471524542df46726381ab323fb16c54",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0cljns-fpsjv6.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0cljns-fpsjv6.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3ne420zdh5q01.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3ne420zdh5q01.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-010.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "20f41493ce52431879e050e524ff04b4461061e3591615b9c518289cfba99d53",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3-ciay_hcd5pu.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3-ciay_hcd5pu.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0pjfd26t4yoyv.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0pjfd26t4yoyv.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-011.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "2c287286d5bc920f6341cd739e01035b3463beb5f55ad23601ad52ea77044200",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/20707eg9sgzbz.js.map",
+    "sha256": "4582e675e6ca4db2be2fa8881d1bbec208eafc2df4188572375cddec9b572819",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0b8dxmtduuhgk.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2o7p25ummv_mt.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1-2d7j0s2kr2d.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-012.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "493a7bed402190486bf3d42f491274327a43666c11916cd31b1c257b8c2a44fd",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2z6zcd1ou3__b.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2z6zcd1ou3__b.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3bfem_y7jqrw8.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3bfem_y7jqrw8.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-013.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "f801a50547dd9f8f76c9ecfe760b7d42b2b693a5f43bf0952c626c0c1e1c91ef",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0-7aj6_dt5uq8.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0-7aj6_dt5uq8.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1-mg273i5jx20.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1-mg273i5jx20.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-014.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "f5e2fd7c22f756d8b9bebda1b8f3d29c4ad28d64fa25c7532c076071678d0464",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1b38wzoi95if5.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1b38wzoi95if5.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3rnvzqdf78w4w.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3rnvzqdf78w4w.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-015.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "ba152ae08e9972a018c4999a31766bdf41105a5135dae659bf0bb2242c059001",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2qh40sc51k26r.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2qh40sc51k26r.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/144-5kt3vdfgg.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/144-5kt3vdfgg.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-016.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "1559829f6f6953ad1bfe394cd4d17c75e0b773931ef8cd16cbf4e529b18e0644",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2xmj7dovgjlgu.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2xmj7dovgjlgu.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/12c_tr7455ppl.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/12c_tr7455ppl.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-017.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "ea3d987f716a4d530943e26b47bc7051e18a6492241070ce3a5348c065d4f56d",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/141gs-lwi8ui0.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/141gs-lwi8ui0.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3iy9zk7oxpa6n.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3iy9zk7oxpa6n.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-018.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "85ec2f1e53d75d8ea68ad66954e565c7c35726197e27c5d528abf88b7e8539df",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2zix8j-3o9fv4.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2zix8j-3o9fv4.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1rzypgxog1y8p.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1rzypgxog1y8p.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-019.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "f49c409b4330f8016f6caaa9ead2dad91b150ca6cec0f556fd5cc8b4cb6e9a57",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3px7m1s9lv1_x.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3px7m1s9lv1_x.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/05bw_mxazt58m.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/05bw_mxazt58m.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-020.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "914ddea192be0435633cd39284312dd985e66b49e8b8e766750d49eb6fc34e96",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1ss73x65hjsui.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1ss73x65hjsui.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0ggdtb1l999km.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0ggdtb1l999km.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-021.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "85706077af0147b6951952acc5330c75994f206c31e8870bf4b34273d1c9f2e4",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/054uwligxwgnm.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/054uwligxwgnm.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3e2n5oulwz62y.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3e2n5oulwz62y.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-022.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "d4e3213a4a9e0cad31ade2defbd92edc47f3facb546bb8d2160e707b380fe05e",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2m_xa4pni-vxp.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2m_xa4pni-vxp.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2nbyk3fk29f_r.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2nbyk3fk29f_r.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-023.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "233b43c2e4a8b032aadd2967a18fb55be0a9780a4e96f9c67b1417f53d546c04",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1aouup1-uu635.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1aouup1-uu635.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/16_2ctj-pvfke.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/16_2ctj-pvfke.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-024.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "a6b881c1b8caa04b7ce41157f4bdf070d81449d1e2ac0b0368804f328fc47883",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2r0257uin9xvs.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2r0257uin9xvs.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1mj_1ha-8_qix.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1mj_1ha-8_qix.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-025.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "7e882adfee3afb092a529423ccf52a465f78416c86895e6f35000f671b05879c",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2cez99o7jlycy.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2cez99o7jlycy.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1-7n26zbnt5ou.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1-7n26zbnt5ou.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-026.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "08e7326cdc7506195bd9a2a5d78902463afba02b2e84361fe36bf06e60cfdedb",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/06w_gmxft4f8t.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/06w_gmxft4f8t.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1gu92tqe4kpff.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1gu92tqe4kpff.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-027.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "956db1a50eb15cecb124167ba3c11a28c9dc5a267f80bccec91efd09437ca8ca",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3jy9ndg5lde11.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3jy9ndg5lde11.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1t38xna7lqg2w.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1t38xna7lqg2w.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-028.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "bc5a7ee8d4b22b5fbd97a29e16529b9017a23a66e707c8401c741017e7c6106a",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2d7i13-h9bghs.js.map",
+    "sha256": "b7626e45828f9f372b1053beb1c08d9e6d408de246f6ca9d856fdbb97391bdc0",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3unhl_m3-8ty-.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/211ld9hi8j7ir.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0wryytmzvwg8-.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-029.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "8367565994240843d06471c49e0d204c96aa4859bd13b5aba78a90803bcccfd3",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0htvml_fjdfg4.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0htvml_fjdfg4.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0f8-xkdrq599_.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0f8-xkdrq599_.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-030.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "fd1c9c2378aa346deca8abce6c07e5f863deebb907c237c49f0cf868314f5347",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/01pydspignlsg.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/01pydspignlsg.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0xb-m5xvz2esm.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0xb-m5xvz2esm.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-031.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "38f17c0f88725575f2c4dae639be675f78e4016351670d07b52b453dcbbb7fc4",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1prf7f7egorx7.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1prf7f7egorx7.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0f-ae47yiwxps.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0f-ae47yiwxps.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-032.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "c02b2b97aa7d9f643bb830178d6fe92c41e2e42229704313b095fff36b0fdb46",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3o9gmhjxxbokf.js.map",
+    "sha256": "0cfd1640dd0dd96a0b5c9d9093abfd8018d99ebd5a167466912eddb950a7c0c7",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0cz8-193nxjl_.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/367ieiq7t0n41.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1vshxz0s2ffq-.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-033.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "db4f63e6031a995c52a37a629698165de7d5454fee1aaea4e9a3dead17315697",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0ueh5vefirufm.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0ueh5vefirufm.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/32mxv_zpjh6jr.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/32mxv_zpjh6jr.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-034.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "72da4b30e131452732e5b3a811af7855743c4653ae97245ac7b6e54b50dc172b",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3ws21v9ap6npc.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3ws21v9ap6npc.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0jtg7ei32gkpg.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0jtg7ei32gkpg.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-035.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "8c06803c489c5314cb681b24b2b7a5903374d2178970a308a48408124597e636",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1k-f6abzj472-.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1k-f6abzj472-.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1yx8fjaqv8v8-.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1yx8fjaqv8v8-.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-036.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "e75293e2ce1e6e1bac0997388c3933479b4418ab4af48976f10366ebad8622a5",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1qp33v1roklqr.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1qp33v1roklqr.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2bokiiew4dof1.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2bokiiew4dof1.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-037.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "eb40fa1de75d5cbddf802ba5556dd50337ff48d9c53ec655d3ff19a1963f23f6",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0ktrsof48qks9.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0ktrsof48qks9.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/384-xnco5yatq.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/384-xnco5yatq.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-038.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "3c883abb25433e617e9c197f29d69fbd43131953691134892889426126f2fdcd",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/32zfvt6igkcvr.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/32zfvt6igkcvr.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3od59e46n3nun.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3od59e46n3nun.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-039.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "2e382f11768f31d68379303033bb35b01c85aaac6d76d11a408ccdcba51d702e",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3p3x9bwelnp16.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3p3x9bwelnp16.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/23_vassk7a1c2.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/23_vassk7a1c2.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-040.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "f5cd86531886d0d2b00cb63a0b9b649aabf78ce26ac0b6f02ac4e24486be2b79",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/42ylrf41t86n8.js.map",
+    "sha256": "b02e11591ad41b79c8b58f4adc112cbb01e8cb2adcda5e63cad41884868d49b4",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0l2l1f5yf4mom.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3v7kuzr-9ss0w.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2q7qrzdg2y429.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-041.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "0109668e1fa003098d1de11b3e71af7f7dbcbaf0f200eb89f7698380ac3a24ee",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0jm1mb7u3y9qi.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0jm1mb7u3y9qi.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3z8vl9d4eh1sq.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3z8vl9d4eh1sq.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-042.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "642b316ce3e74ed9a9a4f0cc1e6fb339dfa869e896500662712f787236ba9577",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0bbu7gi1-1qrf.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0bbu7gi1-1qrf.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1drcwtm4hw3ly.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1drcwtm4hw3ly.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-043.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "56c6f8ea2c309b3aa08ca72054214c7810290481bb3e843b845ab6c25749a433",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3_w0er_k_wvxb.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3_w0er_k_wvxb.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1ty_vwyugl4qc.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1ty_vwyugl4qc.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-044.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "f91836d457aa4c337ab00efd421d1365231f7fcbf472c618991828e254ecaae3",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/08jaibbqz-lta.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/08jaibbqz-lta.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/13915roty9jjj.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/13915roty9jjj.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-045.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "d7768215b33d3323d6e645984e2dd497ea000a92ccd796358172d83e4859a6c2",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0hc1dss_-605f.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0hc1dss_-605f.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/3ssdwotd-jv7g.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3ssdwotd-jv7g.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-046.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "f4820a67ae5a5f96662a5aaf93dfc9d9d2ac650f0417b3822c7af3020a680578",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/04h9kbrxk8ekz.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/04h9kbrxk8ekz.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/17ko0jnit8tkl.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/17ko0jnit8tkl.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-047.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "e6e36d51407fe28e6acea08272bcb72edb5d3182930148f8c687c20a7e445922",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1mudu78d9l2c9.js.map",
+    "sha256": "73c1ce71c3a50e9da471f395ba38219f7dc9cec3062e03cfa5eef3e43e1d041e",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1o-skauwy_juk.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/14ia7_lguo8zw.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2ivenm--jlddb.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-048.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "8308a415751921b3afdcb5b9931124d57fa6a455eaf42ea78b53f1f05bbcc828",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1w06eklzuahso.js.map",
+    "sha256": "5f2c8c9c1482c12e93dcde28e4f52c95ea29c20c9f7b454724801005e4aa8c77",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/41cr9iralwpfo.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1kmhc6xagzw1g.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/0x6xs8crt-2e2.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-049.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "866c8d3391638c7bfa5c518edfb471c2596bf4cf8155131f6306593bd847114a",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1i4r3md0wegkp.js.map",
+    "sha256": "16e1aa3e8f35524a15ab4acacc6e345c1d028d8b7d156e65cb46cd05d44c7274",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/2qx4hmgb5il9a.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/turbopack-1p59e5mhm_se7.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/turbopack-0okrc8irtsrdg.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-050.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "3b179d5ea9fb6f8845383b4f3fa6670477b7e6cf94d9b117a1038da1ba8f852f",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/34tku0p5kds9p.js.map",
+    "sha256": "e04cb83f5116954b7d9833a582e29b964f8a4d31e1db480ec6d5f6b13154a8f6",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/00y-oupwtdcv1.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0edqlutcoobtb.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/35i1ll2fhi51r.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-051.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
     "sha256": "56c46b65c87048a7bf6b99c2119141afdc07222800c9be64724d18bff2467d9c",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1fqk--0qj7sb2.js.map",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1fqk--0qj7sb2.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/1cxqxx_p8du_t.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/1cxqxx_p8du_t.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-052.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "1f788a7d4195d1a28bec4ff5c3d4f77225ec60cff708e88055ec8b53de884dc2",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0k59kd8e0rth1.js.map",
+    "sha256": "8062129cc67791aa91d40fc09622093a3e938237745dc21121307181f8ffaa5e",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/00owvv-_avcmk.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/0q4k7_a63ix1z.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/3qmjvzrnietp8.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-053.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "cd994d722efbe696125efbe2a4b891506a98a50d49359d521d3c3c0ceb5f3cb4",
-    "sourceMap": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/2xdg9yrmxp3v2.js.map",
+    "sha256": "94afe6edee99c1c4df776c3a63f48554454dcf5ad08154c04ee47949e87d9578",
+    "sourceMap": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/23npqt7kxvwuv.js.map",
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/chunks/turbopack-1b_srczo49ae5.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/chunks/turbopack-3bxi-lu5hrgp4.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-054.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "395473a71b816215d94a661b69a771d379a04f30756df57a6878808a4bd8d4e7",
+    "sha256": "5793a330cae1b45c0b0d060d8cc951b9e04463b8b9aa936e23cd834458063c5f",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/Kuiz4RUxGcxN7gJtHpwd6/_buildManifest.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/dneiuwH_FWQVxbYE5PJs9/_buildManifest.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-055.js",
@@ -445,7 +445,7 @@
     "sha256": "653f3e53e89b4f8548ff86c19e92bb3c6b84b6be7485a320b1e00893ed877479",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/Kuiz4RUxGcxN7gJtHpwd6/_ssgManifest.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/dneiuwH_FWQVxbYE5PJs9/_ssgManifest.js"
   },
   {
     "path": "assets.create.roblox.com/page-0/script-056.js",
@@ -453,7 +453,7 @@
     "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/",
-    "url": "https://assets.create.roblox.com/ed57c2a6932352f46a13e4a519bbb62f2ad26618/_next/static/Kuiz4RUxGcxN7gJtHpwd6/_clientMiddlewareManifest.js"
+    "url": "https://assets.create.roblox.com/659f6ce53c4729b0c5b8400c1d7ca63c0ace4e0d/_next/static/dneiuwH_FWQVxbYE5PJs9/_clientMiddlewareManifest.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-000.js",
@@ -461,7 +461,7 @@
     "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/polyfills-42372ed130431b0a.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/polyfills-42372ed130431b0a.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-001.js",
@@ -469,7 +469,7 @@
     "sha256": "e3a337b13fd414a15af6f4fb70a3ff3b6ea26e60c8a08f55c7a70cfda60abe78",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/4511.28d2f0226e2a2665.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/4511.28d2f0226e2a2665.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-002.js",
@@ -477,7 +477,7 @@
     "sha256": "244b6cb8164bc70b3a4cf3cdd14ba26a071b7b1e8f98f5b4d3de3b28be031720",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/480.f0a7230170ae4158.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/480.f0a7230170ae4158.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-003.js",
@@ -485,7 +485,7 @@
     "sha256": "73b6574aef6f23804de4506c0ac31e152c496abe836a9bae1aa1cf27ad06f13a",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/2925.46d540b396ac3b2b.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/2925.46d540b396ac3b2b.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-004.js",
@@ -493,7 +493,7 @@
     "sha256": "2dbf54b97f8f7a2b477179731ee340a096ca0c48c2e4e04a0858f782f0b51385",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/8754.ecce9e0f70b29aa0.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/8754.ecce9e0f70b29aa0.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-005.js",
@@ -501,15 +501,15 @@
     "sha256": "9aaf7cde811a855e2590cf857ca198a25910d3d9ff8de16c9033b8fbb09b5fe3",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/2511.aa8e281de1ff6f46.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/2511.aa8e281de1ff6f46.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-006.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "f7b342194337edac67373de5c3edfdc9e505d1119fb8c4387b790e4033eebeba",
+    "sha256": "9c9bfb8e32ccd84770850cd76306682680457fc25e55e1236a72a619bc019652",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/webpack-29a29f57e364b0fe.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/webpack-55cf8a3702153940.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-007.js",
@@ -517,23 +517,23 @@
     "sha256": "0e14c547969383bfe8b2a3959a279ac46f5b94428171b4390368957b03cf5e9d",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/framework-b9fd9bcc3ecde907.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/framework-b9fd9bcc3ecde907.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-008.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "230529ffd8b69ed676aa6e16c285e33682c099757a55ce84ce21a9fb4644f8a7",
+    "sha256": "7b180e392309dd77f56f0de73fb25f37e673db9f36aa7727640824dc77ba4373",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/main-147a375c53a06da6.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/main-f375639cc0ba640b.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-009.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "8b23aaa5ce832b780b0130f80c416d1d5c07b878c0406cc0256f6a0e3eaa0aa9",
+    "sha256": "d66d3bf19d33a6a95eba313d2f2a2dff1d3b702b05aaf906d6c148c393de627d",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/pages/_app-c5c8291e432d87e7.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/pages/_app-649193d342f1ea9b.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-010.js",
@@ -541,7 +541,7 @@
     "sha256": "a786106bbb0e8e1b5ee9bd7a6c60a7d0cc3ffc3528f9b8914efb1e6d987ec225",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/422c2fb8-83118b137b9be2e0.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/422c2fb8-83118b137b9be2e0.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-011.js",
@@ -549,7 +549,7 @@
     "sha256": "ce3e9e2e680c7a08719ac083038083a70876e984ee4f01a225ff563969862508",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/3e0a8995-c3c528adafb95b0a.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/3e0a8995-c3c528adafb95b0a.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-012.js",
@@ -557,7 +557,7 @@
     "sha256": "b467382b7e86424487edfadc4a615b4db1be1f2c040308af60106129a5b35238",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/db5c8b81-5828c9641d0a3e0c.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/db5c8b81-5828c9641d0a3e0c.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-013.js",
@@ -565,7 +565,7 @@
     "sha256": "9eab193890e2416e8c8faceee904b6dc04a46ef1b1eefdb238312e43a78de5db",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/5544-91a51d4279bc7f42.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/5544-91a51d4279bc7f42.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-014.js",
@@ -573,7 +573,7 @@
     "sha256": "7d45bed7b171cfc2a02e1ce56568cb176c990221ee6184ab62ea578bb7862442",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/3084-0dc55abb4d833065.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/3084-0dc55abb4d833065.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-015.js",
@@ -581,7 +581,7 @@
     "sha256": "16cc7ae5d513f6ad71265d536acf7ee1c704b6d95184f400a11e017ab7ef41c6",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/1599-d9032ca67128e1fd.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/1599-d9032ca67128e1fd.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-016.js",
@@ -589,15 +589,15 @@
     "sha256": "2537912bf72abe8d6f9b83b8d5442e6df6b8eb25fc7b9f293a80479ab9c452ab",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/9013-c11498807237b2e3.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/9013-c11498807237b2e3.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-017.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "2a9130674bf82878351053d5f875d9794c73c43ed4db8cbd915a2bf4e03110ee",
+    "sha256": "72807b5448168b491d68a7b3b89663b89bb6211359b8388a7b5c9018e1e54ae9",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/8534-116af645875defd3.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/8534-fdb0de2965d1a63a.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-018.js",
@@ -605,15 +605,15 @@
     "sha256": "1bc4c0417d26359d240ad09dabd1bd6e88dd206e38555e50344ae7bcc697f7f8",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/chunks/pages/%5B%5B...slugs%5D%5D-139e93bf1aecb98f.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/chunks/pages/%5B%5B...slugs%5D%5D-139e93bf1aecb98f.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-019.js",
     "relationship": "HTML bundle label where supplied; otherwise stable page/script position, not guaranteed semantic identity.",
-    "sha256": "23ab66e726a9254dc692b9f8a0c68a8d43e16e8322812f35eec737f8f5f2d2a7",
+    "sha256": "4d8cdc4d227aae4852afcf7c68554f399efa3e0e3465699de966c0bbb45c3798",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/udvvZB9rHK7M1WnHXWT5W/_buildManifest.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/w_GF76ERld6hGOW4gMWb1/_buildManifest.js"
   },
   {
     "path": "assets.create.roblox.com/page-1/script-020.js",
@@ -621,6 +621,6 @@
     "sha256": "3229c2a01878fda7fd2bc2f4fe283bc60ff24b71fbde805544d1e6f94867013a",
     "sourceMap": null,
     "sourcePage": "https://create.roblox.com/docs",
-    "url": "https://assets.create.roblox.com/docs/ce2ac23457e1703885799d21055e1b44c0231eef/_next/static/udvvZB9rHK7M1WnHXWT5W/_ssgManifest.js"
+    "url": "https://assets.create.roblox.com/docs/de9c711e018dac7991c5c63335b5607c98fa7a86/_next/static/w_GF76ERld6hGOW4gMWb1/_ssgManifest.js"
   }
 ]

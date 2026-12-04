@@ -1,0 +1,151 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "ffed7fad6c621245653a6a60498c2a5f759ed5f1c45ac6bdad861ea405d39a61",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "fa9a85b65b20c9fcd5ba3590b3692d5f17ada09cf8adb2723974b1c084601ebd",
+      "semantic": {
+        "added": [
+          "DFFlagSimWakeOnMassUpdate_Staged",
+          "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
+          "FFlagAmrAssetVersionChanged_Staged",
+          "FFlagAmrEnableVersioning2_Staged",
+          "FFlagAmrPublishDraftsOnShare",
+          "FFlagAmrUseNewDraftStatus_Staged",
+          "FFlagAmrViolationAndFilterAnalytics",
+          "FFlagAssistantMeshGenSharedPlacement",
+          "FFlagControllerSensorDropTouchInOtherWorld",
+          "FFlagDebugReapplyInPlace",
+          "FFlagEnablePlusReferralFlyoutEntry3_Staged",
+          "FFlagGen3dFlattenExporterWrappers",
+          "FFlagGen3dPlacementGroundDistanceCap",
+          "FFlagGen3dRotateMeshServerSide",
+          "FFlagGen3dStripFaceInstancesFromExport",
+          "FFlagGen3dTextureGenDerotatePreviewExport",
+          "FFlagGen3dTextureGenPartialReapply",
+          "FFlagGen3dTextureGenPlanMatchesPreviewSource",
+          "FFlagGen3dTextureGenTolerateExtraMeshParts",
+          "FFlagLuaAppSduiEventDetailsSheetFocusNavigation",
+          "FFlagLuaAppVideoAutoplayPause",
+          "FFlagLuauTraverseScopeToFunction2_Staged",
+          "FFlagSocialCarouselPlayIconSmallGlyph_Staged",
+          "FFlagVideoMvtDecoderErrorRecovery_Staged",
+          "FStringCampaignNewBadgeTimestamps"
+        ],
+        "changed": [
+          {
+            "after": "746",
+            "before": "745",
+            "name": "DFIntJoinLimitOsx"
+          },
+          {
+            "after": "747",
+            "before": "746",
+            "name": "DFIntJoinLimitWin32x64"
+          },
+          {
+            "after": "8f476ca8f2b74396c7054779a042f43cffd93231",
+            "before": "88b53ac950081bc07061a19687acd12fb562a544",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T19:53:35.759Z",
+            "before": "2026-12-04T19:17:40.726Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagGen3dCompensateImportRotationRbxTexture2"
+          },
+          {
+            "after": "generate_procedural_model,generate_mesh,generate_material,generate_scene,generate_texture",
+            "before": "generate_procedural_model,generate_mesh,generate_material",
+            "name": "FStringAssistantJobRunTools"
+          },
+          {
+            "after": "8f476ca8f2b74396c7054779a042f43cffd93231",
+            "before": "88b53ac950081bc07061a19687acd12fb562a544",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T19:53:35.759Z",
+            "before": "2026-12-04T19:17:40.726Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFIntJoinLimitOsx_Staged",
+          "DFIntJoinLimitWin32x64_Staged",
+          "FFlagAmrPublishDraftsOnShare_Staged",
+          "FFlagAmrViolationAndFilterAnalytics_Staged",
+          "FFlagAssistantMeshGenSharedPlacement_Staged",
+          "FFlagControllerSensorDropTouchInOtherWorld_Staged",
+          "FFlagDebugReapplyInPlace_Staged",
+          "FFlagGen3dCompensateImportRotationRbxTexture2_Staged",
+          "FFlagGen3dFlattenExporterWrappers_Staged",
+          "FFlagGen3dPlacementGroundDistanceCap_Staged",
+          "FFlagGen3dRotateMeshServerSide_Staged",
+          "FFlagGen3dStripFaceInstancesFromExport_Staged",
+          "FFlagGen3dTextureGenDerotatePreviewExport_Staged",
+          "FFlagGen3dTextureGenPartialReapply_Staged",
+          "FFlagGen3dTextureGenPlanMatchesPreviewSource_Staged",
+          "FFlagGen3dTextureGenTolerateExtraMeshParts_Staged",
+          "FFlagLuaAppSduiEventDetailsSheetFocusNavigation_Staged",
+          "FFlagLuaAppVideoAutoplayPause_Staged",
+          "FStringAssistantJobRunTools_Staged",
+          "FStringCampaignNewBadgeTimestamps_Staged"
+        ],
+        "unchanged": 28612
+      }
+    },
+    "Web": {
+      "current": "b0114f3316ff4f0163c7da66deb1b27684cdce4517ebda2f2a0274a0d00672aa",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-005.js",
+          "assets.create.roblox.com/page-0/script-011.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-032.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-047.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.create.roblox.com/page-1/script-006.js",
+          "assets.create.roblox.com/page-1/script-008.js",
+          "assets.create.roblox.com/page-1/script-009.js",
+          "assets.create.roblox.com/page-1/script-017.js",
+          "assets.create.roblox.com/page-1/script-019.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 60
+      },
+      "previous": "9acbf979446557dec42f3aef173c41f6a9dd17941b519a9eb6c0da1c9ccc84e9",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
