@@ -19807,11 +19807,57 @@
             "point",
             "recommendations"
           ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/04/19-18-39Z_datasets",
+          "evidencePath": "2026/12/04/19-18-39Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "662f329a503b28c2f55c046ecf1c683c07aff8d9e402483f2af1633197131262",
+          "key": "FFlagMomentsEngagementToastAnalytics_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-04T19:18:39.686Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "analytics",
+            "engagement",
+            "moments",
+            "toast"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/04/19-18-39Z_datasets",
+          "evidencePath": "2026/12/04/19-18-39Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "6efd463af557dd5448e29b4f6cbbb2f7a96f13074c443d368bb59ec497f51566",
+          "key": "FFlagMomentsEngagementDigestToast_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-04T19:18:39.686Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "digest",
+            "engagement",
+            "moments",
+            "toast"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "moments-api",
-      "lastObservedAt": "2026-12-01T21:46:02.867Z",
+      "lastObservedAt": "2026-12-04T19:18:39.686Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T19:49:12.343Z",
