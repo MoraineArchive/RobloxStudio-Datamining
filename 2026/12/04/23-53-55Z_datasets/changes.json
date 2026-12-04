@@ -1,0 +1,95 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "66e53184b5e5bed32257f8372f5d6f9c99f464c479ee96dff7b5d28600cb0fa7",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "2d13ec89bd264ec77b229ec4c8996d6534165c93d4e063a68557616042dcae0c",
+      "semantic": {
+        "added": [
+          "FFlagIASKeepEndedTouchForFrame_Staged"
+        ],
+        "changed": [
+          {
+            "after": "0fe2a4f158801d0370540afaaf1911a136c8abf6",
+            "before": "083d53094a0966cd1dabf7196b5d93feada34712",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T23:45:46.103Z",
+            "before": "2026-12-04T22:00:46.604Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "rbxassetid://90046778086349",
+            "before": "rbxassetid://116306238329286",
+            "name": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri"
+          },
+          {
+            "after": "0fe2a4f158801d0370540afaaf1911a136c8abf6",
+            "before": "083d53094a0966cd1dabf7196b5d93feada34712",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T23:45:46.103Z",
+            "before": "2026-12-04T22:00:46.604Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "https://26b6ac03d07c9361541f3386ccf9b122@sentry-relay.rbxinfra.com/47",
+            "before": "https://26b6ac03d07c9361541f3386ccf9b122@sentry.prod.rbx.com/47",
+            "name": "FStringStudioPluginsSentryDsn"
+          }
+        ],
+        "removed": [
+          "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
+          "FStringStudioPluginsSentryDsn_Staged"
+        ],
+        "unchanged": 28634
+      }
+    },
+    "Web": {
+      "current": "2998a672728ac26d4a385a16577521741aa6fb010e0e6771f285664289c07c70",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-001.js",
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-007.js",
+          "assets.create.roblox.com/page-0/script-013.js",
+          "assets.create.roblox.com/page-0/script-024.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-032.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-043.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-051.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 63
+      },
+      "previous": "e98e7fd56fdcf3e032a7ef5f40a324898b5c3aaf03686f2eb66eea30807e3acd",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

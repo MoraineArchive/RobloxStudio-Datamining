@@ -1,0 +1,24 @@
+{
+  "archivePath": "2026/12/04/23-53-55Z_datasets",
+  "commit": {
+    "body": "LiveSettings files +0 ~1 -0\nWeb files          +0 ~15 -0\nLiveSettings       +1 ~6 -2",
+    "subject": "5 December 2026 - Datamining update"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 1
+  },
+  "guid": "version-7f4fdf0456f844a4",
+  "id": "619fae9b8378f8b18621e499b807e2d89a00768d189a69326be4bd0cbfe0db4c",
+  "observedAt": "2026-12-04T23:53:55.062Z",
+  "product": "Studio",
+  "schemaVersion": 1,
+  "surfaces": [
+    "LiveSettings",
+    "Web"
+  ],
+  "target": "WindowsStudio64",
+  "type": "datasets.changed",
+  "upstreamChange": true,
+  "version": "0.749.0.7491426"
+}

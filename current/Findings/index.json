@@ -7524,11 +7524,61 @@
             "rbx",
             "uri"
           ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/04/23-53-55Z_datasets",
+          "evidencePath": "2026/12/04/23-53-55Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "12ab9c7bb049a48c04c6d1753c33574c2530ce7954cb48a07fa22c1b6db22f9e",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-04T23:53:55.062Z",
+          "operation": "removed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
+        },
+        {
+          "after": "rbxassetid://90046778086349",
+          "before": "rbxassetid://116306238329286",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/04/23-53-55Z_datasets",
+          "evidencePath": "2026/12/04/23-53-55Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "8c03132175b40d98b9382972882ca7623f02e2546a489b77b626cb9a62aa4d9b",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-04T23:53:55.062Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-04T22:21:26.953Z",
+      "lastObservedAt": "2026-12-04T23:53:55.062Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T01:54:39.846Z",
