@@ -1,0 +1,198 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "a517b2725d7837df81ec0b5216f085879f1292c492c28e5e0d897c8dbc740940",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "d6070395c8611fd54415b0c2e7c57b3d5812fac1025383d3423cae1b712242fa",
+      "semantic": {
+        "added": [
+          "DFFlagRbxTransportReportFailedConnectReason",
+          "DFFlagSymbolsCacheFixLibunwind",
+          "DFFlagTextChatCommandChannelScoping",
+          "DFFlagTextChatCommandRecursiveDiscovery",
+          "DFIntSpawnEffectTelemetryThrottleHP",
+          "FFlagAESConformLimitSpawnEffects",
+          "FFlagAXSpawnEffectAnalytics",
+          "FFlagAXSpawnEffectPageContext",
+          "FFlagAXSpawnEffectPlayInMs",
+          "FFlagAXSpawnEffectPreview3",
+          "FFlagAXSpawnEffectReplacedByOutfit",
+          "FFlagAXSpawnEffectSaveRoundTrip",
+          "FFlagAXTimeoutAcknowledgementGating",
+          "FFlagAddFromUserToIndexChanged",
+          "FFlagAllowGrayUnsupportedFeatures",
+          "FFlagAmrPublishDraftAssetsBatching",
+          "FFlagBustAvatarCacheAfterSubscriptionPurchase2",
+          "FFlagCloudClientScreenOrientation",
+          "FFlagEnableAdsRaycastFaceSupport",
+          "FFlagEnableRestyleTopBar",
+          "FFlagEnableSpawnEffectTelemetry",
+          "FFlagExpChatContinuousDictationIdleFade_IXP",
+          "FFlagExpChatContinuousDictationIxpExposure_IXP",
+          "FFlagExpChatContinuousListeningChatIconDot_IXP",
+          "FFlagExpChatDictationStateStore_IXP",
+          "FFlagExpChatDictationStopOnRateLimit_IXP",
+          "FFlagFixCarouselScrollButtonPosition",
+          "FFlagGraphicsGLRemoveGLES2Paths",
+          "FFlagLuaAppCloudClientOfferSurvivesUnmount",
+          "FFlagLuaAppCloudClientRobloxRealityNameParam",
+          "FFlagLuaAppRobloxRealitySurvey",
+          "FFlagLuaAppSearchPersonalizedRecommendationsEntryPoint",
+          "FFlagPerformanceControlHarmonyMemoryBurstEnabled2",
+          "FFlagPerformanceControlHarmonyMemoryPressureCallbackEnabled",
+          "FFlagProfilePlatformSeededPymk_v3",
+          "FFlagPublishPlaceAsCompactLayout",
+          "FFlagPublishPlaceAsRemoveDescription",
+          "FFlagPublishPlaceAsRemoveDevices",
+          "FFlagSduiConditionalPropsAppPolicyCondition",
+          "FFlagSduiEdpShowLeftNavOnConsole",
+          "FFlagSduiOpenAccountSettingsAction",
+          "FFlagShowPartyEntrypointInSideSheet",
+          "FFlagShowRequestsInCarouselForAllUsers_v3_IXP",
+          "FFlagSideSheetFullWidthScrollView",
+          "FFlagSpawnEffectFirstTimeTooltip",
+          "FFlagUseMultipleServerIdsForSwitchServer2",
+          "FFlagUseUIOverlayForCloudPlay_Staged",
+          "FFlagVoiceFixSessionMixerDrain_Staged",
+          "FFlagVoiceFixSessionMixerSilenceLevel_Staged",
+          "FFlagWhatsNewCompleteOnOpenAction",
+          "FIntAXSpawnEffectPlayMs",
+          "FIntAmrPublishItemsMax",
+          "FIntPublishPlaceAsDialogHeight",
+          "FIntPublishPlaceAsDialogWidth",
+          "FStringAXPlusSpawnEffectIds",
+          "FStringLayeredClothingDeformationMapsBetaFeatureUrl"
+        ],
+        "changed": [
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagPerformanceControlCutMemoryBudgetInLowPower"
+          },
+          {
+            "after": "e2ff12c1badc7dad30ccc95f73370491e047a489",
+            "before": "3ac7b4c8fabd696bc9a209b2e7832a1e6bf54b82",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T01:42:44.555Z",
+            "before": "2026-12-03T21:51:11.480Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagNotifyCreatorOnTexturePackFallbackPreviewEarly2"
+          },
+          {
+            "after": "e2ff12c1badc7dad30ccc95f73370491e047a489",
+            "before": "3ac7b4c8fabd696bc9a209b2e7832a1e6bf54b82",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T01:42:44.555Z",
+            "before": "2026-12-03T21:51:11.480Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "HomepagePromptsHalloween2026Theme,AppThemeHalloween2026,AppThemeHalloween2026ForAll,AppIaHomeCampaignSubTab3",
+            "before": "HomepagePromptsHalloween2026Theme,AppThemeHalloween2026,AppThemeHalloween2026ForAll",
+            "name": "FStringSduiRuntimeFlagNames"
+          }
+        ],
+        "removed": [
+          "DFFlagTextChatCommandRecursiveDiscovery_Staged",
+          "DFIntPerformanceControlLowPowerRadiusPercent_IXP",
+          "DFIntSpawnEffectTelemetryThrottleHP_Staged",
+          "FFlagAESConformLimitSpawnEffects_Staged",
+          "FFlagAXSpawnEffectAnalytics_Staged",
+          "FFlagAXSpawnEffectReplacedByOutfit_Staged",
+          "FFlagAXSpawnEffectSaveRoundTrip_Staged",
+          "FFlagAXTimeoutAcknowledgementGating_Staged",
+          "FFlagAddFromUserToIndexChanged_Staged",
+          "FFlagBustAvatarCacheAfterSubscriptionPurchase2_Staged",
+          "FFlagCloudClientOfferTypeApi_IXP",
+          "FFlagCloudClientScreenOrientation_Staged",
+          "FFlagEnableAdsRaycastFaceSupport_Staged",
+          "FFlagEnableSpawnEffectTelemetry_Staged",
+          "FFlagFixCarouselScrollButtonPosition_Staged",
+          "FFlagGCComputeIntegration2_IXP",
+          "FFlagGraphicsGLRemoveGLES2Paths_Staged",
+          "FFlagLuaAppCloudClientOfferSurvivesUnmount_Staged",
+          "FFlagLuaAppCloudClientPlayButtonOffer_IXP",
+          "FFlagLuaAppSearchPersonalizedRecommendationsEntryPoint_Staged",
+          "FFlagNotifyCreatorOnTexturePackFallbackPreviewEarly2_Staged",
+          "FFlagPerformanceControlManageComputeEnabled10_IXP",
+          "FFlagPerformanceControlPhysicsComputePrimaryEnabled_IXP",
+          "FFlagSduiConditionalPropsAppPolicyCondition_Staged",
+          "FFlagSduiEdpShowLeftNavOnConsole_Staged",
+          "FFlagSduiOpenAccountSettingsAction_Staged",
+          "FFlagUseRRServer_IXP",
+          "FFlagUseStratusServer_IXP",
+          "FIntAXSpawnEffectPlayMs_Staged",
+          "FStringLuaAppCloudClientPlayButtonIxpLayer_IXP",
+          "FStringSduiRuntimeFlagNames_Staged"
+        ],
+        "unchanged": 28539
+      }
+    },
+    "Web": {
+      "current": "17168c8aacff3cbdfc0218a6c3999ef606ac6cd911b5f2f262738e6e660ad793",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-001.js",
+          "assets.create.roblox.com/page-0/script-005.js",
+          "assets.create.roblox.com/page-0/script-007.js",
+          "assets.create.roblox.com/page-0/script-019.js",
+          "assets.create.roblox.com/page-0/script-022.js",
+          "assets.create.roblox.com/page-0/script-024.js",
+          "assets.create.roblox.com/page-0/script-026.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-030.js",
+          "assets.create.roblox.com/page-0/script-031.js",
+          "assets.create.roblox.com/page-0/script-032.js",
+          "assets.create.roblox.com/page-0/script-033.js",
+          "assets.create.roblox.com/page-0/script-036.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-043.js",
+          "assets.create.roblox.com/page-0/script-046.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-051.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-1/script-002.js",
+          "assets.create.roblox.com/page-1/script-004.js",
+          "assets.create.roblox.com/page-1/script-006.js",
+          "assets.create.roblox.com/page-1/script-008.js",
+          "assets.create.roblox.com/page-1/script-009.js",
+          "assets.create.roblox.com/page-1/script-017.js",
+          "assets.create.roblox.com/page-1/script-019.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 49
+      },
+      "previous": "814a9270c23ad8a22e3f7ce3fb1feff8fafa9534a8a14489b1039719436b6fbf",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
