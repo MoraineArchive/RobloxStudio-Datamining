@@ -1,0 +1,56 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "499334b0937a985fc30f3c6dde3e8f491e5a4059d8687cb7487800c0d8268690",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "c35c6be9d1ac38900c3f81cc658b69cd78eea94391c85adea58de06f646e23b5",
+      "semantic": {
+        "added": [
+          "FFlagParticleTextureEffectsBetaFeature"
+        ],
+        "changed": [
+          {
+            "after": "7aeaa59b38836043f29e4fa6913eaf1750529d99",
+            "before": "53a98155129320944c860800947abbd657783a16",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T10:02:46.194Z",
+            "before": "2026-12-04T07:20:00.262Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "7aeaa59b38836043f29e4fa6913eaf1750529d99",
+            "before": "53a98155129320944c860800947abbd657783a16",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T10:02:46.194Z",
+            "before": "2026-12-04T07:20:00.262Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagParticleTextureEffectsBetaFeature_Staged"
+        ],
+        "unchanged": 28598
+      }
+    }
+  },
+  "schemaVersion": 1
+}

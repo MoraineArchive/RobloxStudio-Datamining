@@ -2,9 +2,9 @@
   "observationMode": "live",
   "provenance": [
     {
-      "bytes": 1622072,
+      "bytes": 1621985,
       "reference": "https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/main/README.md",
-      "sha256": "81da5280e4ba96ddd6fa35e92782d3710cd8301e5a61191f304a330e6d4eca16",
+      "sha256": "d65d288f7cc3668b984f6751ee075df11d86959296abe4d08d39b35f83a089ce",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/settings/application/PCStudioApp"
     }

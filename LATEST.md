@@ -2,9 +2,9 @@
 
 # Latest Roblox Studio Datamining
 
-**Observed:** 04/12/2026, 08:52:23 CET (07:52:23 UTC)
+**Observed:** 04/12/2026, 11:24:08 CET (10:24:08 UTC)
 
-**Event:** [`2026/12/04/07-52-23Z_live-settings/`](2026/12/04/07-52-23Z_live-settings/)
+**Event:** [`2026/12/04/10-24-08Z_live-settings/`](2026/12/04/10-24-08Z_live-settings/)
 
 **Build:** [`0.749.0.7491426`](current/Build/version.json)
 
@@ -14,7 +14,7 @@
 
 ```text
 LiveSettings files +0 ~1 -0
-LiveSettings       +4 ~4 -3
+LiveSettings       +1 ~4 -1
 ```
 
 File counts describe canonical files. Nested semantic rows describe values or API/source records inside those files.
@@ -23,4 +23,4 @@ File counts describe canonical files. Nested semantic rows describe values or AP
 
 No correlated findings for this event.
 
-See the [summary](2026/12/04/07-52-23Z_live-settings/summary.md), [diff](2026/12/04/07-52-23Z_live-settings/diff.md), [findings](2026/12/04/07-52-23Z_live-settings/findings.md), and [changes.json](2026/12/04/07-52-23Z_live-settings/changes.json).
+See the [summary](2026/12/04/10-24-08Z_live-settings/summary.md), [diff](2026/12/04/10-24-08Z_live-settings/diff.md), [findings](2026/12/04/10-24-08Z_live-settings/findings.md), and [changes.json](2026/12/04/10-24-08Z_live-settings/changes.json).
