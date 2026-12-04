@@ -1,0 +1,23 @@
+{
+  "archivePath": "2026/12/04/07-52-23Z_live-settings",
+  "commit": {
+    "body": "LiveSettings files +0 ~1 -0\nLiveSettings       +4 ~4 -3",
+    "subject": "4 December 2026 - LIVE settings update"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 0
+  },
+  "guid": "version-7f4fdf0456f844a4",
+  "id": "7d19feb7676f4dfe6db3cca81fe74e983f4456b95a52df0a148e2b2ec10d3a36",
+  "observedAt": "2026-12-04T07:52:23.907Z",
+  "product": "Studio",
+  "schemaVersion": 1,
+  "surfaces": [
+    "LiveSettings"
+  ],
+  "target": "WindowsStudio64",
+  "type": "live-settings.changed",
+  "upstreamChange": true,
+  "version": "0.749.0.7491426"
+}

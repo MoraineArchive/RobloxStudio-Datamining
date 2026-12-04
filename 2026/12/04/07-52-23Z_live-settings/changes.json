@@ -1,0 +1,61 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "c35c6be9d1ac38900c3f81cc658b69cd78eea94391c85adea58de06f646e23b5",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "a517b2725d7837df81ec0b5216f085879f1292c492c28e5e0d897c8dbc740940",
+      "semantic": {
+        "added": [
+          "FFlagParticleTextureEffectsBetaFeature_Staged",
+          "FFlagUseUIOverlayForCloudPlay",
+          "FFlagVoiceFixSessionMixerDrain",
+          "FFlagVoiceFixSessionMixerSilenceLevel"
+        ],
+        "changed": [
+          {
+            "after": "53a98155129320944c860800947abbd657783a16",
+            "before": "e2ff12c1badc7dad30ccc95f73370491e047a489",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T07:20:00.262Z",
+            "before": "2026-12-04T01:42:44.555Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "53a98155129320944c860800947abbd657783a16",
+            "before": "e2ff12c1badc7dad30ccc95f73370491e047a489",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T07:20:00.262Z",
+            "before": "2026-12-04T01:42:44.555Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagUseUIOverlayForCloudPlay_Staged",
+          "FFlagVoiceFixSessionMixerDrain_Staged",
+          "FFlagVoiceFixSessionMixerSilenceLevel_Staged"
+        ],
+        "unchanged": 28595
+      }
+    }
+  },
+  "schemaVersion": 1
+}
