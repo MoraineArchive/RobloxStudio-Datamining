@@ -1,0 +1,169 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "2d13ec89bd264ec77b229ec4c8996d6534165c93d4e063a68557616042dcae0c",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "ffed7fad6c621245653a6a60498c2a5f759ed5f1c45ac6bdad861ea405d39a61",
+      "semantic": {
+        "added": [
+          "DFFlagSimWakeOnMassUpdate",
+          "FFlagAmrAssetVersionChanged",
+          "FFlagAmrEnableVersioning2",
+          "FFlagAmrUseNewDraftStatus",
+          "FFlagGen3dExportPermissionCheck",
+          "FFlagGen3dTextureGenKeepPopupOnInvalidSelection",
+          "FFlagGen3dTextureGenReapplyComplexModels",
+          "FFlagGen3dTextureGenSkipCameraFitForAutoView",
+          "FFlagLuauPushStringPropertyTypedValue",
+          "FFlagMomentsEngagementDigestToast",
+          "FFlagMomentsEngagementToastAnalytics",
+          "FFlagR15RetargeterRotationMapArray",
+          "FFlagSocialCarouselPlayIconSmallGlyph",
+          "FFlagVideoMvtDecoderErrorRecovery",
+          "FStringParticleTextureEffectsBetaFeatureUrl",
+          "FStringStudioPluginsSentryDsn_Staged"
+        ],
+        "changed": [
+          {
+            "after": "083d53094a0966cd1dabf7196b5d93feada34712",
+            "before": "8f476ca8f2b74396c7054779a042f43cffd93231",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T22:00:46.604Z",
+            "before": "2026-12-04T19:53:35.759Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "rbxassetid://116306238329286",
+            "before": "rbxassetid://90046778086349",
+            "name": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri"
+          },
+          {
+            "after": "rbxassetid://90046778086349;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-04T22:00:45",
+            "before": "rbxassetid://116306238329286;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-04T19:41:29",
+            "name": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagEnablePlusReferralFlyoutEntry3"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagLuauTraverseScopeToFunction2"
+          },
+          {
+            "after": "3840",
+            "before": "9999999",
+            "name": "FIntVideoCaptureMaxLongSide"
+          },
+          {
+            "after": "2160",
+            "before": "9999999",
+            "name": "FIntVideoCaptureMaxShortSide"
+          },
+          {
+            "after": "083d53094a0966cd1dabf7196b5d93feada34712",
+            "before": "8f476ca8f2b74396c7054779a042f43cffd93231",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T22:00:46.604Z",
+            "before": "2026-12-04T19:53:35.759Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagSimWakeOnMassUpdate_Staged",
+          "FFlagAmrAssetVersionChanged_Staged",
+          "FFlagAmrEnableVersioning2_Staged",
+          "FFlagAmrUseNewDraftStatus_Staged",
+          "FFlagEnablePlusReferralFlyoutEntry3_Staged",
+          "FFlagGen3dExportPermissionCheck_Staged",
+          "FFlagGen3dTextureGenKeepPopupOnInvalidSelection_Staged",
+          "FFlagGen3dTextureGenReapplyComplexModels_Staged",
+          "FFlagGen3dTextureGenSkipCameraFitForAutoView_Staged",
+          "FFlagLuauPushStringPropertyTypedValue_Staged",
+          "FFlagLuauTraverseScopeToFunction2_Staged",
+          "FFlagMomentsEngagementDigestToast_Staged",
+          "FFlagMomentsEngagementToastAnalytics_Staged",
+          "FFlagR15RetargeterRotationMapArray_Staged",
+          "FFlagSocialCarouselPlayIconSmallGlyph_Staged",
+          "FFlagVideoMvtDecoderErrorRecovery_Staged",
+          "FIntVideoCaptureMaxLongSide_Staged",
+          "FIntVideoCaptureMaxShortSide_Staged",
+          "FStringParticleTextureEffectsBetaFeatureUrl_Staged"
+        ],
+        "unchanged": 28616
+      }
+    },
+    "Web": {
+      "current": "e98e7fd56fdcf3e032a7ef5f40a324898b5c3aaf03686f2eb66eea30807e3acd",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-003.js",
+          "assets.create.roblox.com/page-0/script-005.js",
+          "assets.create.roblox.com/page-0/script-006.js",
+          "assets.create.roblox.com/page-0/script-011.js",
+          "assets.create.roblox.com/page-0/script-012.js",
+          "assets.create.roblox.com/page-0/script-013.js",
+          "assets.create.roblox.com/page-0/script-014.js",
+          "assets.create.roblox.com/page-0/script-015.js",
+          "assets.create.roblox.com/page-0/script-018.js",
+          "assets.create.roblox.com/page-0/script-019.js",
+          "assets.create.roblox.com/page-0/script-022.js",
+          "assets.create.roblox.com/page-0/script-023.js",
+          "assets.create.roblox.com/page-0/script-024.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-029.js",
+          "assets.create.roblox.com/page-0/script-031.js",
+          "assets.create.roblox.com/page-0/script-032.js",
+          "assets.create.roblox.com/page-0/script-033.js",
+          "assets.create.roblox.com/page-0/script-034.js",
+          "assets.create.roblox.com/page-0/script-035.js",
+          "assets.create.roblox.com/page-0/script-037.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-043.js",
+          "assets.create.roblox.com/page-0/script-046.js",
+          "assets.create.roblox.com/page-0/script-047.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-049.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-051.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.create.roblox.com/page-0/script-055.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [
+          "assets.create.roblox.com/page-0/script-056.js"
+        ],
+        "unchanged": 43
+      },
+      "previous": "b0114f3316ff4f0163c7da66deb1b27684cdce4517ebda2f2a0274a0d00672aa",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
