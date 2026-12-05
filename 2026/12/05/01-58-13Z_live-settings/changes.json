@@ -1,0 +1,59 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "7b53f4c656412e45e02a1c12dfb67ec53f3487a2d15eedca2b7a48a2ebdcc790",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "66e53184b5e5bed32257f8372f5d6f9c99f464c479ee96dff7b5d28600cb0fa7",
+      "semantic": {
+        "added": [],
+        "changed": [
+          {
+            "after": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+            "before": "0fe2a4f158801d0370540afaaf1911a136c8abf6",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-05T01:53:11.542Z",
+            "before": "2026-12-04T23:45:46.103Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagIASKeepEndedTouchForFrame"
+          },
+          {
+            "after": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+            "before": "0fe2a4f158801d0370540afaaf1911a136c8abf6",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-05T01:53:11.542Z",
+            "before": "2026-12-04T23:45:46.103Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagIASKeepEndedTouchForFrame_Staged"
+        ],
+        "unchanged": 28635
+      }
+    }
+  },
+  "schemaVersion": 1
+}

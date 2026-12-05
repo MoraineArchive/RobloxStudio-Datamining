@@ -2,9 +2,9 @@
   "observationMode": "live",
   "provenance": [
     {
-      "bytes": 1624119,
+      "bytes": 1623992,
       "reference": "https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/main/README.md",
-      "sha256": "3008cda6b0eff6b5ff467c42b5cc0d40a82abec742dd59cd8c95010af338e952",
+      "sha256": "55487a539a7d378d1bd7db11dc5d311cf994ad507993352b60897b9eb8ba94e1",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/settings/application/PCStudioApp"
     }
@@ -14,7 +14,7 @@
     "application": "PCStudioApp",
     "engineRevision": 1,
     "note": "Current public remotely served values, observed independently of executable version.",
-    "settings": 28641
+    "settings": 28640
   },
   "target": "WindowsStudio64"
 }
