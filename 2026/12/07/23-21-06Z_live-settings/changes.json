@@ -1,0 +1,63 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "2d6e9d13710156412ce5c609045ac36390dd7be2affcc2f8309a67234d475410",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "e0c71168ecc21e5d969bf0db3c611c70a6f6b35a57730806b27c081ab7ad7ebc",
+      "semantic": {
+        "added": [
+          "DFFlagEnableCpuBenchmarking2_Staged",
+          "FFlagDataModelPatcherVerifyAssetsNullCoreScripts_Staged",
+          "FFlagRenderWebGpuTextureCompressionUnaligned",
+          "FFlagRenderWebGpuWaterNormalAGDecode"
+        ],
+        "changed": [
+          {
+            "after": "407e0718dc87028ab2188993d34a6d0ab4778aa1",
+            "before": "1a1f6f226ba8397e653d26ed3af725b475482e57",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-07T23:17:39.981Z",
+            "before": "2026-12-07T23:05:08.495Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "407e0718dc87028ab2188993d34a6d0ab4778aa1",
+            "before": "1a1f6f226ba8397e653d26ed3af725b475482e57",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-07T23:17:39.981Z",
+            "before": "2026-12-07T23:05:08.495Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagPerformanceControlCutMemoryBudgetInLowPower_IXP",
+          "DFFlagPerformanceControlForceComputeThrottleInLowPower_IXP",
+          "DFIntPerformanceControlLowPowerMemoryBudgetPercent_IXP",
+          "FFlagRenderWebGpuTextureCompressionUnaligned_Staged",
+          "FFlagRenderWebGpuWaterNormalAGDecode_Staged"
+        ],
+        "unchanged": 28774
+      }
+    }
+  },
+  "schemaVersion": 1
+}
