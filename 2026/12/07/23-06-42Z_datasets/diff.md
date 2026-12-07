@@ -1,0 +1,276 @@
+[![Moraine Roblox Datamining](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png?raw=true)](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png)
+
+# Roblox Studio Datamining Diff
+
+**Observed:** 08/12/2026, 00:06:42 CET (23:06:42 UTC)
+
+## LiveSettings
+
+**File changes:** +0 ~1 -0
+
+- **Changed:** [`current.json`](../../../../current/LiveSettings/current.json)
+
+### Values
+
+- **Added:** `DFFlagCLI240185`
+- **Added:** `DFFlagCapAnimationRigEntityCount`
+- **Added:** `DFFlagDebugGenerationServiceBlockLoadFromRbxm`
+- **Added:** `DFFlagDeferInitialSpawnPrediction`
+- **Added:** `DFFlagDeferInitialSpawnServer`
+- **Added:** `DFFlagEnableNameTagOcclusion`
+- **Added:** `DFFlagFRMParticleDrawDistanceFade`
+- **Added:** `DFFlagFRMParticleScalabilityImprovements`
+- **Added:** `DFFlagFileMeshDataFacsValidationHardening`
+- **Added:** `DFFlagFriendServiceInGameActionTelemetry`
+- **Added:** `DFFlagJoinAdEndTelemetry`
+- **Added:** `DFFlagNavigationSkipDegenerateHoleTriangulation`
+- **Added:** `DFFlagNetworkPerfTestAnalysisReport`
+- **Added:** `DFFlagPredictedOOMContinueTestNoGuiServiceAccess`
+- **Added:** `DFFlagPredictedSpawnHitCheckSkipsRemovedFoci`
+- **Added:** `DFFlagPromptLinkSharingDefaultEmptyOptions`
+- **Added:** `DFFlagProximityPromptSkipShownOnlyWhenFound`
+- **Added:** `DFFlagRM3RandomPlayerFillEnabled`
+- **Added:** `DFFlagRM3Tier0ConfigRefreshEnabled`
+- **Added:** `DFFlagRVideoLogFailedMemoryAllocations_Staged`
+- **Added:** `DFFlagRbxTransportRtcioLimitRecvChannels`
+- **Added:** `DFFlagRbxTransportRttOnlyWhenSampled`
+- **Added:** `DFFlagRemoveChannelDelayStats`
+- **Added:** `DFFlagRewriteEngineContextOnLoadPatch`
+- **Added:** `DFFlagSimReleaseDirectPairsOutsideMidPhase`
+- **Added:** `DFFlagStreamingEnabledTelemetryOnUnchangedSet`
+- **Added:** `DFFlagTextBoxFocusSignalKeepAlive`
+- **Added:** `DFFlagTextChatAvailabilityStatusCounter_Staged`
+- **Added:** `DFFlagTextChatCommandMatchModes`
+- **Added:** `DFFlagTextChatCommandMatchModesVisibleInStudio`
+- **Added:** `DFIntFirstPartyAdHttpRequestErrorThrottleHundredthsPercent`
+- **Added:** `DFIntInterstitialAdOpportunityThrottleHundredthsPercent`
+- **Added:** `DFIntNameTagOcclusionLevel`
+- **Added:** `DFIntVideoMaxBufferMsAdsOverride`
+- **Added:** `DFIntVoiceChatServiceUpdateTurnAuthRequestRateLimitCapacity`
+- **Added:** `DFIntVoiceChatServiceUpdateTurnAuthRequestRateLimitDuration`
+- **Added:** `DFIntWebrtcVideoStreamTimeoutMs`
+- **Added:** `FFlagAQVFollowup`
+- **Added:** `FFlagAXHidePhotoboothMomentsFullViewButtonOnAvatarBackground`
+- **Added:** `FFlagAXProfileTabStackVisibility`
+- **Added:** `FFlagAbuseReportTranslateColorWrapper`
+- **Added:** `FFlagAppBloxConfirmationDialogConfirmVariant_Staged`
+- **Added:** `FFlagAppChatGateInExpSquadEventReceiver`
+- **Added:** `FFlagAppChatGenericShareLinkCard`
+- **Added:** `FFlagAppChatGenericShareLinkPreview`
+- **Added:** `FFlagAppChatReadMessageListFromSignalsStore_Staged`
+- **Added:** `FFlagAppChatUseViewRecyclerMessageList_Staged`
+- **Added:** `FFlagAudioRecorderLayout`
+- **Added:** `FFlagAuroraFixAttributeHashCancellation`
+- **Added:** `FFlagBandwidthMetricsTrackNetAssets`
+- **Added:** `FFlagBuildAnalyticsFunnelTrackingCTA`
+- **Added:** `FFlagBuildAnalyticsSharedMetricChart`
+- **Added:** `FFlagBuildAnalyticsTwoDecimalPlaces`
+- **Added:** `FFlagBuildExperienceChatCaptureStepRichText`
+- **Added:** `FFlagBuildExperienceLocalizeCaptureShowMore`
+- **Added:** `FFlagBuildExperienceSingleLineComposer`
+- **Added:** `FFlagBuildUpdatedSearchUXForGA2`
+- **Added:** `FFlagCleanupTriangleMeshPartPhysicalConfigDataAliases`
+- **Added:** `FFlagClientApplyDmTrackingCapabilities`
+- **Added:** `FFlagClipboardSerializeUnpublishedObjects_Staged`
+- **Added:** `FFlagCloudClientDynamicLibWebrtc`
+- **Added:** `FFlagCloudClientEligibilityHoldout`
+- **Added:** `FFlagCloudClientReliableResolution`
+- **Added:** `FFlagCloudClientSessionHistoryPassUntilLoaded`
+- **Added:** `FFlagDMCTWarmStartJobMarkBeforeBackfill`
+- **Added:** `FFlagDeferRenderSelectionReset`
+- **Added:** `FFlagEditProfileSkipUnchangedDisplayNameSave`
+- **Added:** `FFlagEditProfileUseProfilePlatformBio`
+- **Added:** `FFlagEnableCallKitStartEngineStartupIos`
+- **Added:** `FFlagEnableIabImpressionViewabilityCallbacks`
+- **Added:** `FFlagEnableInterstitialAdDuringJoin2`
+- **Added:** `FFlagEnableMissedCallLocalNotificationIOS2`
+- **Added:** `FFlagEnablePlayAvatarEffectAsync`
+- **Added:** `FFlagEnableSpawnEffectPlayedSignal`
+- **Added:** `FFlagExpChatIgnoreWhisperNameForDirectChat_Staged`
+- **Added:** `FFlagExpChatStickyTabsIxpEnabled_IXP`
+- **Added:** `FFlagFMODPlaybackChannelSynchronousTeardown`
+- **Added:** `FFlagFixStudioReplicatorTasksPendingPlaceClose_Staged`
+- **Added:** `FFlagFmodFixVorbisPrevPageSpin`
+- **Added:** `FFlagFoundationFixTabsFitGap_Staged`
+- **Added:** `FFlagFoundationFloatingElevationLayer_Staged`
+- **Added:** `FFlagFoundationProviderStableEmptyTable_Staged`
+- **Added:** `FFlagFoundationViewMemoizationChanges_Staged`
+- **Added:** `FFlagGraphicsVulkanExtendedDynamicState2_Staged`
+- **Added:** `FFlagInstanceStateReplicatorRecycleDirtyState`
+- **Added:** `FFlagInterstitialAdRequirePreloadToShow`
+- **Added:** `FFlagInterstitialAdVideoPreloadHold`
+- **Added:** `FFlagLandingPageConsoleButtonVariants`
+- **Added:** `FFlagLrPullSystemReportInlineSends_Staged`
+- **Added:** `FFlagLuaAppAdClickoutDeeplink`
+- **Added:** `FFlagLuaAppCloudClientPlayButtonOffer2`
+- **Added:** `FFlagLuaAppInterstitialAdVideoUsage`
+- **Added:** `FFlagLuaAppNavTTIMeasurementV2`
+- **Added:** `FFlagLuaAppPlayWithRewardSkipForInterstitial`
+- **Added:** `FFlagLuaAppSduiSearchResultsVideoPreview_IXP`
+- **Added:** `FFlagLuaAppVideoAutoplayFeedElection2_IXP`
+- **Added:** `FFlagLuauCoroWrapFinalizeClear`
+- **Added:** `FFlagMacInstallerWebBtidOverride`
+- **Added:** `FFlagMaterialVariantAlphaModeRollout`
+- **Added:** `FFlagMaterialVariantSkipRebindOnBatchTeardown`
+- **Added:** `FFlagMigrateStudioUsageTrackerLegacyTelemetry_Staged`
+- **Added:** `FFlagMomentsEngagementToasts_IXP`
+- **Added:** `FFlagPerformanceControlHarmonyShadowModeExcludeFromAggregationEnabled_Staged`
+- **Added:** `FFlagPlaceArchiveWrite2`
+- **Added:** `FFlagProfilePlatformCoverPhotoAspectRatio`
+- **Added:** `FFlagProfilePlatformGracefulVisibility`
+- **Added:** `FFlagRemoteAudioDeviceSync2`
+- **Added:** `FFlagRemoteAudioDeviceSyncFollowsSession`
+- **Added:** `FFlagRemoteProfilerSkipDetachedReplicator_Staged`
+- **Added:** `FFlagRemoveMutualFriendsContextualInfo`
+- **Added:** `FFlagRemoveUnusedFriendCountRoduxSlice_Staged`
+- **Added:** `FFlagRenderResampleModeUsageTelemetry2`
+- **Added:** `FFlagRenderWebGpuTextureCompressionUnaligned_Staged`
+- **Added:** `FFlagRenderWebGpuWaterNormalAGDecode_Staged`
+- **Added:** `FFlagReportRestylizationLayeredClothingTypes`
+- **Added:** `FFlagReportRestylizationSpawnUsage`
+- **Added:** `FFlagSchoolsShareSheetInviteRanking_Staged`
+- **Added:** `FFlagSchoolsUniversalShareSheet_Staged`
+- **Added:** `FFlagSduiChartsSeeAllLogExposure_IXP`
+- **Added:** `FFlagSduiChartsSortDetailGenreFilter_IXP`
+- **Added:** `FFlagSendIdempotencyKeyForEdpDevProductPurchase`
+- **Added:** `FFlagShareSheetOmitsEmptyActions`
+- **Added:** `FFlagSimManualJointHelperSafety_Staged`
+- **Added:** `FFlagSimulationCallbackAllowOutsideDataModelWrites`
+- **Added:** `FFlagSlimEnableNormalizerInterface`
+- **Added:** `FFlagSocialCarouselLogNewFriendRequestsBadge_Staged`
+- **Added:** `FFlagStudioCommandBarPasteWarningDialog`
+- **Added:** `FFlagStudioDiscoveryFetchUseConfigurableTimeout_Staged`
+- **Added:** `FFlagStudioFixJitteryMouseDragging8`
+- **Added:** `FFlagStudioLocalPlaceArchiveWrite`
+- **Added:** `FFlagStudioPluginSettingsStore2_Staged`
+- **Added:** `FFlagTM2InvalidateAllTextureVariants`
+- **Added:** `FFlagTTranscoderEnableMicroVis`
+- **Added:** `FFlagTTranscoderNewFramework2`
+- **Added:** `FFlagTextChatCommandAllowTextChannelParent_Staged`
+- **Added:** `FFlagTreeDiffWriteIdCollisionsRight`
+- **Added:** `FFlagTypesetterScaledLayoutReserveGlyphs`
+- **Added:** `FFlagUserSearchUsePreviousUsernameMatch`
+- **Added:** `FFlagVoiceChatDeprecateRejoin2`
+- **Added:** `FFlagVoiceFixConnectionTypeOrdering`
+- **Added:** `FFlagVoiceFixRenegotiationNeededNullConnection`
+- **Added:** `FFlagWinFunctionMarshallerMessageOnlyWindow`
+- **Added:** `FFlagWindowsInternalPermissionShutdownGuard`
+- **Added:** `FIntBuildOverflowMenuWidth`
+- **Added:** `FIntMaterialVariantAlphaModeRolloutHundredthPercent`
+- **Added:** `FIntSpawnEffectLifetimeMs`
+- **Changed:** `DFFlagEnableCpuBenchmarking2`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `DFFlagQueueServiceEnabled_UniverseFilter`
+  - Before: `True;10780551304;4746551561;9985198904`
+  - After: `True;10780551304;4746551561;9985198904;10780880040;10257599830;10781125465;10781233047`
+- **Changed:** `DFFlagSlimRollout`
+  - Before: `False`
+  - After: `True`
+- **Changed:** `DFIntSlimRolloutHundredthPercent`
+  - Before: `10000`
+  - After: `50`
+- **Changed:** `DFStringFlagRepoGitHashDynamicString`
+  - Before: `b282d6f4cb22c818790caab8e1ccf83e410b5493`
+  - After: `1a1f6f226ba8397e653d26ed3af725b475482e57`
+- **Changed:** `DFStringFlipTimeStampDynamicString`
+  - Before: `2026-12-05T01:53:11.542Z`
+  - After: `2026-12-07T23:05:08.495Z`
+- **Changed:** `DFStringSlimRolloutMajorVersion`
+  - Before: `v2.4`
+  - After: `v2.5`
+- **Changed:** `FFlagAutomaticDRS5`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagEnableAutomaticDRS`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagLuaAppIsClickoutEnabledUniverse_UniverseFilter`
+  - Before: `True;9707042192;9671070925;8491889239;9164570436;9859999587;5824195619;9876947216;10004846655;9605987780;10036955953;10123702430;10241252491;10382950395;10390927281;10390930030;10390933265;10538358999;10538473450;7738776082;8005766508;10643104390;10631479676;10762769249;10765877033;10766493343;10766485671;4391533696;2564505263;10767763406;10768893031;10765530630;10357239521;10275212796;10770936218;887403347;5990940444;985731078;1235188606;5456952508;1299885893;4832841559;7681040001;4256727482...`
+  - After: `True;9707042192;9671070925;8491889239;9164570436;9859999587;5824195619;9876947216;10004846655;9605987780;10036955953;10123702430;10241252491;10382950395;10390927281;10390930030;10390933265;10538358999;10538473450;7738776082;8005766508;10643104390;10631479676;10762769249;10765877033;10766493343;10766485671;4391533696;2564505263;10767763406;10768893031;10765530630;10357239521;10275212796;10770936218;887403347;5990940444;985731078;1235188606;5456952508;1299885893;4832841559;7681040001;4256727482...`
+- **Changed:** `FFlagLuauCodegen`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FIntEnableDataModelChangeTrackingBaseHundredthPercent`
+  - Before: `0`
+  - After: `10000`
+- **Changed:** `FStringFlagRepoGitHashFastString`
+  - Before: `b282d6f4cb22c818790caab8e1ccf83e410b5493`
+  - After: `1a1f6f226ba8397e653d26ed3af725b475482e57`
+- **Changed:** `FStringFlipTimeStampFastString`
+  - Before: `2026-12-05T01:53:11.542Z`
+  - After: `2026-12-07T23:05:08.495Z`
+- **Removed:** `FFlagSocialCarouselInGamePlayIcon_IXP`
+- **Removed:** `FFlagSocialCarouselInGameTextInstantJoin_IXP`
+- **Removed:** `FFlagSocialCarouselInGameTileInstantJoin_IXP`
+
+## Web
+
+**File changes:** +4 ~61 -0
+
+- **Added:** [`assets.create.roblox.com/page-0/script-056.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-056.js)
+- **Added:** [`assets.create.roblox.com/page-0/script-057.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-057.js)
+- **Added:** [`assets.create.roblox.com/page-0/script-058.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-058.js)
+- **Added:** [`assets.create.roblox.com/page-0/script-059.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-059.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-001.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-001.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-002.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-002.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-003.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-003.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-004.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-004.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-005.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-005.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-006.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-006.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-007.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-007.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-008.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-008.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-009.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-009.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-010.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-010.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-011.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-011.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-012.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-012.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-013.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-013.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-014.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-014.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-015.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-015.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-016.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-016.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-017.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-017.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-018.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-018.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-019.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-019.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-020.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-020.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-021.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-021.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-022.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-022.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-023.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-023.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-024.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-024.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-025.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-025.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-026.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-026.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-027.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-027.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-028.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-028.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-029.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-029.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-030.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-030.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-031.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-031.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-032.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-032.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-033.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-033.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-034.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-034.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-035.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-035.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-036.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-036.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-037.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-037.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-038.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-038.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-039.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-039.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-040.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-040.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-041.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-041.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-042.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-042.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-043.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-043.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-044.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-044.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-045.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-045.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-046.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-046.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-047.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-047.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-048.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-048.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-049.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-049.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-050.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-050.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-051.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-051.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-052.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-052.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-053.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-053.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-054.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-054.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-055.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-055.js)
+- **Changed:** [`assets.create.roblox.com/page-1/script-006.js`](../../../../current/Web/assets.create.roblox.com/page-1/script-006.js)
+- **Changed:** [`assets.create.roblox.com/page-1/script-008.js`](../../../../current/Web/assets.create.roblox.com/page-1/script-008.js)
+- **Changed:** [`assets.create.roblox.com/page-1/script-009.js`](../../../../current/Web/assets.create.roblox.com/page-1/script-009.js)
+- **Changed:** [`assets.create.roblox.com/page-1/script-017.js`](../../../../current/Web/assets.create.roblox.com/page-1/script-017.js)
+- **Changed:** [`assets.create.roblox.com/page-1/script-019.js`](../../../../current/Web/assets.create.roblox.com/page-1/script-019.js)
+- **Changed:** [`assets.json`](../../../../current/Web/assets.json)
+

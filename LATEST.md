@@ -2,9 +2,9 @@
 
 # Latest Roblox Studio Datamining
 
-**Observed:** 05/12/2026, 02:58:13 CET (01:58:13 UTC)
+**Observed:** 08/12/2026, 00:06:42 CET (23:06:42 UTC)
 
-**Event:** [`2026/12/05/01-58-13Z_live-settings/`](2026/12/05/01-58-13Z_live-settings/)
+**Event:** [`2026/12/07/23-06-42Z_datasets/`](2026/12/07/23-06-42Z_datasets/)
 
 **Build:** [`0.749.0.7491426`](current/Build/version.json)
 
@@ -14,13 +14,14 @@
 
 ```text
 LiveSettings files +0 ~1 -0
-LiveSettings       +0 ~5 -1
+Web files          +4 ~61 -0
+LiveSettings       +146 ~14 -3
 ```
 
 File counts describe canonical files. Nested semantic rows describe values or API/source records inside those files.
 
 ## Findings
 
-No correlated findings for this event.
+- Moments capture/post API — strongly-correlated
 
-See the [summary](2026/12/05/01-58-13Z_live-settings/summary.md), [diff](2026/12/05/01-58-13Z_live-settings/diff.md), [findings](2026/12/05/01-58-13Z_live-settings/findings.md), and [changes.json](2026/12/05/01-58-13Z_live-settings/changes.json).
+See the [summary](2026/12/07/23-06-42Z_datasets/summary.md), [diff](2026/12/07/23-06-42Z_datasets/diff.md), [findings](2026/12/07/23-06-42Z_datasets/findings.md), and [changes.json](2026/12/07/23-06-42Z_datasets/changes.json).

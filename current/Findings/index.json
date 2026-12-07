@@ -20087,11 +20087,61 @@
             "moments",
             "toast"
           ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/07/23-06-42Z_datasets",
+          "evidencePath": "2026/12/07/23-06-42Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "2388521647f3bf241e9a636824b2716a12c4c0e435250038cc3fa98228253f2a",
+          "key": "FFlagMomentsEngagementToasts_IXP",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-07T23:06:42.319Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "engagement",
+            "ixp",
+            "moments",
+            "toasts"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/07/23-06-42Z_datasets",
+          "evidencePath": "2026/12/07/23-06-42Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "db398fbca8f9c66d184492d8a705234fffd9939574a84f458fc2af78bdcbb0bb",
+          "key": "FFlagAXHidePhotoboothMomentsFullViewButtonOnAvatarBackground",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-07T23:06:42.319Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "avatar",
+            "background",
+            "button",
+            "full",
+            "hide",
+            "moments",
+            "photobooth",
+            "view"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:47:55.817Z",
       "id": "moments-api",
-      "lastObservedAt": "2026-12-04T22:21:26.953Z",
+      "lastObservedAt": "2026-12-07T23:06:42.319Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T19:49:12.343Z",
