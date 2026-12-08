@@ -1,0 +1,211 @@
+[![Moraine Roblox Datamining](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png?raw=true)](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png)
+
+# Roblox Studio Datamining Diff
+
+**Observed:** 08/12/2026, 21:40:53 CET (20:40:53 UTC)
+
+## LiveSettings
+
+**File changes:** +0 ~1 -0
+
+- **Changed:** [`current.json`](../../../../current/LiveSettings/current.json)
+
+### Values
+
+- **Added:** `DFFlagAllowMeshPartContentSerialization`
+- **Added:** `DFFlagAllowObjectInFilterNew`
+- **Added:** `DFFlagAvatarSettingsSpawnEffects`
+- **Added:** `DFFlagBadgeServiceReportAwardBadgeForbidden`
+- **Added:** `DFFlagBadgeServiceReportAwardBadgeForbidden_UniverseFilter`
+- **Added:** `DFFlagFileMeshDataSkinMorphHardening`
+- **Added:** `DFFlagIkControlFixSingleNodeEffectorClamp`
+- **Added:** `DFFlagMMFDxvaFallbackReportsSoftware`
+- **Added:** `DFFlagRbxTransportQuicReadCbIntrusivePtr`
+- **Added:** `DFFlagRbxTransportTelemetryBrowser`
+- **Added:** `DFFlagRbxTransportWtDetachReadFix_Staged`
+- **Added:** `DFFlagSatBoxBoxExactEdgeLength`
+- **Added:** `DFFlagSimResimSkipExcludedBroadphaseAndNotify`
+- **Added:** `DFFlagUIModifierStateOnDemand`
+- **Added:** `DFFlagWidgetDataSingleThumbnailCompletion`
+- **Added:** `FFlagAXCategoryTabFullRowTapArea_Staged`
+- **Added:** `FFlagAXIaBPlusExclusiveUpsell`
+- **Added:** `FFlagAXInspectAndBuySpawnEffects`
+- **Added:** `FFlagAXPersonalizedRecommendationsMenu`
+- **Added:** `FFlagAXRobuxBalanceAndPhotoboothButtonOverMedia_Staged`
+- **Added:** `FFlagAXSduiRecommendedTabSwitchRefresh_Staged`
+- **Added:** `FFlagAXSpawnEffectPlayOnEquip2`
+- **Added:** `FFlagAXSpawnEffects2`
+- **Added:** `FFlagAmrShareUseOnlyAssets`
+- **Added:** `FFlagAnimGraphUIEnableFeatureMatchNode_PlaceFilter`
+- **Added:** `FFlagAnimGraphUIEnableFeatureMatchNode_UniverseFilter`
+- **Added:** `FFlagAnimatorKeepInertialBlendOnRigRebuild_PlaceFilter`
+- **Added:** `FFlagAnimatorKeepInertialBlendOnRigRebuild_UniverseFilter`
+- **Added:** `FFlagAssistantAnimationGenFixGeneratedClipGuid_Staged`
+- **Added:** `FFlagAssistantAnimationGenSkill_Staged`
+- **Added:** `FFlagAvatarAbilitiesBetaIncludeHighFidelityMovement_Staged`
+- **Added:** `FFlagAvatarPreviewerMarketplaceClothingSlotLimit`
+- **Added:** `FFlagAvatarSettingsClassicLocomotionGraph_PlaceFilter`
+- **Added:** `FFlagAvatarSettingsClassicLocomotionGraph_UniverseFilter`
+- **Added:** `FFlagAvatarSettingsHighFidelityMotion_PlaceFilter`
+- **Added:** `FFlagAvatarSettingsHighFidelityMotion_UniverseFilter`
+- **Added:** `FFlagBuildComingSoon`
+- **Added:** `FFlagEditableImageDrawImageProjectedDefaultBlendTypes_Staged`
+- **Added:** `FFlagEnableBaselineProfileVerification_Staged`
+- **Added:** `FFlagEnableInterstitialAdDuringJoin3_Staged`
+- **Added:** `FFlagEnableResumeRealtimeAfterStartupIos`
+- **Added:** `FFlagExpChatStickyTabs5_Staged`
+- **Added:** `FFlagExpChatStickyTabsLogExposure`
+- **Added:** `FFlagFRMUniformParticlePoolLimits_Staged`
+- **Added:** `FFlagFeatureMatchingEnabled_PlaceFilter`
+- **Added:** `FFlagFeatureMatchingEnabled_UniverseFilter`
+- **Added:** `FFlagFeatureMatchingSearchEnabled_PlaceFilter`
+- **Added:** `FFlagFeatureMatchingSearchEnabled_UniverseFilter`
+- **Added:** `FFlagFixKTXMipCountBounds`
+- **Added:** `FFlagFixLeaderboardFocusError_Staged`
+- **Added:** `FFlagFoundationPopoverContentAnchorFix_Staged`
+- **Added:** `FFlagFoundationPopoverPluginPoolReclaim`
+- **Added:** `FFlagFoundationPopoverPluginSettleRenders`
+- **Added:** `FFlagHelpPageCCL_PlaceFilter`
+- **Added:** `FFlagHelpPageCCL_UniverseFilter`
+- **Added:** `FFlagHttpTagRequestsWithThreadEngineContext`
+- **Added:** `FFlagLrPullSystemReportInlineSends`
+- **Added:** `FFlagLuaAppItemImpressionsInteractionUuid_Staged`
+- **Added:** `FFlagLuaAppSentryReportIxpLayersAsFeatureFlags_Staged`
+- **Added:** `FFlagMomentsCreatorFollow`
+- **Added:** `FFlagMomentsFollowingFeed`
+- **Added:** `FFlagRibbonSystemMenuHeightFix`
+- **Added:** `FFlagRibbonSystemMenuMaxHeight`
+- **Added:** `FFlagRibbonSystemMenuStableCallbacks`
+- **Added:** `FFlagRootMotionSupportedInternal_PlaceFilter`
+- **Added:** `FFlagRootMotionSupportedInternal_UniverseFilter`
+- **Added:** `FFlagSignalsNavExperiment6_IXP`
+- **Added:** `FFlagSimGizmoTooltipNullParentGuard`
+- **Added:** `FFlagSlimNormalizationMethodSelection`
+- **Added:** `FFlagStarterPlayerLayeredClothingEphemeralApi`
+- **Added:** `FFlagStudioContextSetterFallbackContextNoModules`
+- **Added:** `FFlagStudioMacSystemMenuShortcutOverride`
+- **Added:** `FFlagSupportAnimatorInertialBlending_PlaceFilter`
+- **Added:** `FFlagSupportAnimatorInertialBlending_UniverseFilter`
+- **Added:** `FFlagTiltLoadingScreenNoRootCanvasGroup_Staged`
+- **Added:** `FFlagUIEditorSelectObjectsWithDecorations_Staged`
+- **Added:** `FFlagUserPlayerScriptsImportWaitForAbilitiesFolder_PlaceFilter`
+- **Added:** `FFlagUserPlayerScriptsImportWaitForAbilitiesFolder_UniverseFilter`
+- **Added:** `FIntAXAutoplayAnimationFramingPaddingPercent_Staged`
+- **Added:** `FIntAXAutoplayAnimationLengthTimeoutMs_Staged`
+- **Added:** `FIntAXAutoplayCameraYawDegrees_Staged`
+- **Added:** `FIntAXAutoplayCrossfadeMs_Staged`
+- **Added:** `FIntAXAutoplayRequestedAnimationTimeoutMs_Staged`
+- **Added:** `FIntAXAutoplayRowAdvanceDelayMs_Staged`
+- **Added:** `FIntAXAutoplaySpinFramingPaddingPercent_Staged`
+- **Added:** `FIntAXAutoplaySpinPeriodMs_Staged`
+- **Added:** `FIntAXAutoplayStartDelayMs_Staged`
+- **Added:** `FStringCampaignNewBadgeTimestamps_Staged`
+- **Added:** `FStringLuaAppCloudClientRobloxRealityName_Staged`
+- **Added:** `SFFlagAnimGraphFeatureMatch_PlaceFilter`
+- **Added:** `SFFlagAnimGraphFeatureMatch_UniverseFilter`
+- **Added:** `SFFlagAnimGraphServerAuthorityValueNodes_PlaceFilter`
+- **Added:** `SFFlagAnimGraphServerAuthorityValueNodes_UniverseFilter`
+- **Changed:** `DFFlagAvatarAbilitiesUseStudioBeta2Asset_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `DFFlagPlayerControlStateAcceptOldSchema_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `DFIntSlimRolloutHundredthPercent`
+  - Before: `200`
+  - After: `1000`
+- **Changed:** `DFStringFlagRepoGitHashDynamicString`
+  - Before: `fcc65578d2d87149cd7235736e51fe25c31daf76`
+  - After: `762a6ae11f0737a583cab7443e001df3490dadd9`
+- **Changed:** `DFStringFlipTimeStampDynamicString`
+  - Before: `2026-12-08T04:02:26.608Z`
+  - After: `2026-12-08T20:40:10.937Z`
+- **Changed:** `DFStringRbxAvatarAbilitiesStudioBeta2ContentUri`
+  - Before: `rbxassetid://90046778086349`
+  - After: `rbxassetid://116306238329286`
+- **Changed:** `FFlagAnimGraphExpressionValueNode_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+- **Changed:** `FFlagAnimGraphStateMachine2_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+- **Changed:** `FFlagAnimGraphUIEnableExpressionNodes2_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+- **Changed:** `FFlagAnimGraphUIEnableValueNodes_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+- **Changed:** `FFlagAnimGraphUI_PoseStateMachineNode_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+- **Changed:** `FFlagAnimGraphValueNodesUnsynced_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+- **Changed:** `FFlagAvatarSettingsClientInitializeScriptType_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FFlagAvatarSettingsCrouchSprintStrafe3_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FFlagAvatarSettingsTurning_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FFlagCclClientInitializeFrom2026Jun03AbilityManagerRepo3_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FFlagEditProfileAlignBioTranslationKeys`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagEnableNativeOmniPrefetch4`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagPlayerControlStateApplyInputOnClientNonSAuth2_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FFlagPlayerControlStateEnabled_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FFlagUserAbilitiesUserInterfaceA_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10782241858`
+- **Changed:** `FFlagUserPlayerScriptsCCLIntegrationD_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FFlagUserPlayerScriptsPlayerControlState2_UniverseFilter`
+  - Before: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214`
+  - After: `True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858`
+- **Changed:** `FIntMaterialVariantAlphaModeRolloutHundredthPercent`
+  - Before: `100`
+  - After: `500`
+- **Changed:** `FStringFlagRepoGitHashFastString`
+  - Before: `fcc65578d2d87149cd7235736e51fe25c31daf76`
+  - After: `762a6ae11f0737a583cab7443e001df3490dadd9`
+- **Changed:** `FStringFlipTimeStampFastString`
+  - Before: `2026-12-08T04:02:26.608Z`
+  - After: `2026-12-08T20:40:10.937Z`
+- **Changed:** `SFFlagAnimGraphValueNodes2_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+- **Changed:** `SFFlagAnimGraphValueNodes_PlaceFilter`
+  - Before: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500`
+  - After: `True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354`
+
+## Web
+
+**File changes:** +0 ~14 -0
+
+- **Changed:** [`assets.create.roblox.com/page-0/script-001.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-001.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-003.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-003.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-010.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-010.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-022.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-022.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-028.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-028.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-040.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-040.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-045.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-045.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-050.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-050.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-052.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-052.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-053.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-053.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-054.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-054.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-056.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-056.js)
+- **Changed:** [`assets.create.roblox.com/page-0/script-057.js`](../../../../current/Web/assets.create.roblox.com/page-0/script-057.js)
+- **Changed:** [`assets.json`](../../../../current/Web/assets.json)
+

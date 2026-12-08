@@ -1,27 +1,27 @@
 {
   "hashes": {
-    "current.json": "b77da07ce357d172eba50b0c92c268dc8906fcf99b182a730e6f7727d5d1ef0f",
-    "metadata.json": "9da9eb6baf038253c3c3262ce3a95c2a1ed29ec69f324cd8997869bb7bba4624"
+    "current.json": "0af7847da5674918295db3c74f9f6bfba087408a1fe873e1f66da37acc0a3551",
+    "metadata.json": "2c9f707b6c5a1505db3f896dc89920f4df8017584260a47cd9ddd9f396f95566"
   },
-  "id": "b9b29f7161cf8cf6f8667302b910d043608bb639e1043cf091f277920cf7275a",
+  "id": "ceee44c9b420214d0d96ff53519c95fcadbc3927f3b5628ef8c081fafc0ea24b",
   "observationMode": "live",
-  "observedAt": "2026-12-08T04:19:54.835Z",
+  "observedAt": "2026-12-08T20:40:52.858Z",
   "provenance": [
     {
-      "bytes": 1624495,
+      "bytes": 1637501,
       "reference": "https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/main/README.md",
-      "sha256": "37d33afd034a87741a682f2e5f7462415a7e3b33ea7ae4988cc11b7767b3d994",
+      "sha256": "ce312d80092804df10961ee7d87b7fd15d09a465ec90a3b64aee81030feb7941",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/settings/application/PCStudioApp"
     }
   ],
-  "sequence": 375,
+  "sequence": 376,
   "status": "available",
   "summary": {
     "application": "PCStudioApp",
     "engineRevision": 1,
     "note": "Current public remotely served values, observed independently of executable version.",
-    "settings": 28796
+    "settings": 28889
   },
   "surface": "LiveSettings",
   "target": "WindowsStudio64"

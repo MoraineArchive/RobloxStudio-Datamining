@@ -14,629 +14,6 @@
             "animated",
             "images"
           ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "0bd46992f9fc06630ab21ec011ac7269c5940970c1067e4ac04416db948f10f9",
-          "key": "AnimatedImageScaleType",
-          "kind": "enums",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "scale",
-            "type"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "25e9201a9855f0ea4caf3a8caaedd7ff4a45f840378866ee463243661a3cd148",
-          "key": "AnimatedImage.Property.PlaybackSpeed",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "property"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "2b8e1f5bf1e497598abc0c86ef37b8a46541c9f067d859db6ad5324ab3f82d22",
-          "key": "AnimatedImageService.Function.UnloadTracks",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "34463326d25611dd3c462c7521a813f7a124a2093983846ba2efeb8094c2da36",
-          "key": "AnimatedImage.Function.Pause",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "4107479cb3a4ac2c721d9d6432070bb30f0ad47f1afec0ed312cc277446273ee",
-          "key": "AnimatedImage.Function.Resume",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "4433bb342df6aacf3c071aee8347e452151efcd1b375e38af27882cb4473f1cd",
-          "key": "AnimatedImageTrack.Property.FrameCount",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "property",
-            "track"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "4a3f514226c4440c1af8d6b263df556330d03d43e08b161fb804cb36b3ca7490",
-          "key": "AnimatedImage.Property.Content",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "property"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "4a7afea82e187aca98356454a8b53277eba679dce32a6e544992583eff052f92",
-          "key": "AnimatedImageService",
-          "kind": "classes",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "5ad7994eb6bb0c5e925fa55a48eaae205c263fbcc648eeb61f9c84409bb777d3",
-          "key": "AnimatedImageScaleType.Fit",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "scale",
-            "type"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "5e40cd84d8971d152621fd9686ea6a18d151f5c528712ae29aee873c42ab674d",
-          "key": "AnimatedImageTrack.Function.GetFrameNames",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image",
-            "track"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "5fa77f17c463703295557e6d603eb6826dda9d2ac8984524cc488f835366ed9b",
-          "key": "AnimatedImageService.Function.Prewarm",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "69f6c37430a61b0cb7b25347b35c6c7ae95cf795b5b4af8977162dd9736a1aa7",
-          "key": "AnimatedImage.Function.GetBoundTracks",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "6fdbd39510cd10226783c82c5dee49db040e24bf9d1ae5b2050edff3b8cb1ef4",
-          "key": "AnimatedImageScaleType.Stretch",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "scale",
-            "type"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "7ce41faf634d93c39d7dda47b86cd6b0cc5c434a9625cf8ae0be11603e89ab1a",
-          "key": "AnimatedImageService.Function.GetFrameNames",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "7ef5c5ef15a1a4103f8815d6bc6afc87a804a7547e20fd35d088e2bda479d333",
-          "key": "AnimatedImageService.Function.GetTracksChanged",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "848b05dfc085dcf1d30e322a8e611b713a68211d7527d11d332734f7eabdd7e7",
-          "key": "AnimatedImage",
-          "kind": "classes",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "8e99ddc012957388e3f5d823b118efd3cd04c39f75bf7745350e0c648680f0a5",
-          "key": "AnimatedImageTrack.Property.Duration",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "property",
-            "track"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "967eb499de7feb10bbb4ff47336f0c7a69e509a2d723ad41b6fb73b8c8e97213",
-          "key": "AnimatedImagePlaybackState.Canceled",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "playback",
-            "state"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "b5430cdd4aacaf52c583c1ead1c33ee042d1dd636c744cf149703f7e12d46d60",
-          "key": "AnimatedImageTrack",
-          "kind": "classes",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "track"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "b81d6e7d0bcaa9af05c76cf4f15441884a3415307f6190befbeb47ea2bf88730",
-          "key": "AnimatedImagePlaybackState.Begin",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "playback",
-            "state"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "bb0693f14086da7c0b20e412940d0b1bc61e636030c296565d9503ff661238c1",
-          "key": "AnimatedImageScaleType.Tile",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "scale",
-            "type"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "bc385c3852e9c8290bd00da68e93c483ed4884290e49fbcea0c358da29a6bb7a",
-          "key": "AnimatedImageTrack.Function.GetContent",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image",
-            "track"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "c035d6da7d8c41be7502f7fbb8bf7232376a2ed4c0829c48a3cf8367503b4bc4",
-          "key": "AnimatedImagePlaybackState.Paused",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "playback",
-            "state"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "c625a35efe4f248e6606ebf4f8a833779c4c0c860c5a72cd32747a831beac269",
-          "key": "AnimatedImageTrack.Property.TrackName",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "property",
-            "track"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "d1f97051e754ceb3db13abac1bc4fc4247b829c5c049c90cb29ddb573de1a701",
-          "key": "AnimatedImageScaleType.Crop",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "scale",
-            "type"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "d3f54a40ced9bd8bb276968bac6a20264e5cf83654107b21a30559876fea808a",
-          "key": "AnimatedImagePlaybackState",
-          "kind": "enums",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "playback",
-            "state"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "eabe28483d76e09d668bc90a12c4be1e6b15b7450dfda9bf9dd49e61020ef95f",
-          "key": "AnimatedImageService.Function.GetTrack",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "function",
-            "image"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "f52986a5dfa1aa25f852aa5b6383ae9c42816f61a667a6baf3d4e3384967d426",
-          "key": "AnimatedImagePlaybackState.Playing",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "playback",
-            "state"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "f6d7906c602f4358234044ee4f4aba0866781a225d18b9453441a49f6c218583",
-          "key": "AnimatedImagePlaybackState.Completed",
-          "kind": "enumItems",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "animated",
-            "image",
-            "playback",
-            "state"
-          ]
-        },
-        {
-          "concepts": [
-            "animated",
-            "images"
-          ],
           "eventPath": "2026/10/07/22-02-39Z_build_version-9b554450a0fc4e65",
           "evidencePath": "2026/10/07/22-02-39Z_build_version-9b554450a0fc4e65/changes.json",
           "family": "API",
@@ -4461,7 +3838,7 @@
           ]
         }
       ],
-      "firstObservedAt": "2026-09-09T19:49:12.343Z",
+      "firstObservedAt": "2026-10-07T22:02:39.782Z",
       "id": "animated-images",
       "lastObservedAt": "2026-12-03T04:38:13.464Z",
       "lifecycle": [
@@ -4667,152 +4044,6 @@
         "avatar"
       ],
       "evidence": [
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "Source",
-          "id": "3fda458a6b8ed3964864e22b1dfb0814967e2c899b7f48328fa1c4e438f41252",
-          "key": "extracontent-scripts/PlayerScripts/StarterPlayer/PlayerModule/ControlModule/AvatarAbilitiesInterface.lua",
-          "kind": "file",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "changed",
-          "surface": "LuaPackages",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "abilities",
-            "avatar",
-            "control",
-            "extracontent",
-            "interface",
-            "starter"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "Distribution",
-          "id": "59948e114083bdeb2a608759610522e1e01d7db46e56d895530de2dc3f57b292",
-          "key": "ExtraContent/scripts/PlayerScripts/StarterPlayer/PlayerModule/ControlModule/AvatarAbilitiesInterface.lua",
-          "kind": "files",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "changed",
-          "surface": "Build",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "abilities",
-            "avatar",
-            "content",
-            "control",
-            "extra",
-            "interface",
-            "starter"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "Distribution",
-          "id": "5fe431e637f7a1856c9216d18866ab019a9dfdd3118cfff4a1cd0435dbd3c744",
-          "key": "content-avatar/abilities/AbilityManagerActor_justCoreAbilities.rbxm",
-          "kind": "resources",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "Resources",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "abilities",
-            "ability",
-            "actor",
-            "avatar",
-            "content",
-            "just"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "Distribution",
-          "id": "ba474d963e3bb8a5a13aa48489e186d16357897f269fbc12ab1d8e48585c5573",
-          "key": "content/avatar/abilities/AbilityManagerActor_justCoreAbilities.rbxm",
-          "kind": "files",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "Build",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "abilities",
-            "ability",
-            "actor",
-            "avatar",
-            "content",
-            "just"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "Distribution",
-          "id": "c8e03f4e518b3951117c4c96e012de3062d143b30b3f9a13de4121b1299f49ac",
-          "key": "files/content-avatar/abilities/AbilityManagerActor_justCoreAbilities.rbxm",
-          "kind": "file",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "Resources",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "abilities",
-            "ability",
-            "actor",
-            "avatar",
-            "content",
-            "files",
-            "just"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "Source",
-          "id": "fcc99147277d8496a5579d34a4460edca9e707f8fd9e513557f18fa06b889b28",
-          "key": "extracontent-scripts/PlayerScripts/StarterPlayer/PlayerModule/ControlModule/AvatarAbilitiesInterface.lua",
-          "kind": "sources",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "changed",
-          "surface": "LuaPackages",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "abilities",
-            "avatar",
-            "control",
-            "extracontent",
-            "interface",
-            "starter"
-          ]
-        },
         {
           "concepts": [
             "avatar",
@@ -6062,11 +5293,87 @@
             "rbx",
             "uri"
           ]
+        },
+        {
+          "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+          "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/08/20-40-53Z_datasets",
+          "evidencePath": "2026/12/08/20-40-53Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "25ff42fb1d7f51e3affd7c1cc866efe733d861ed1ef8151f66002756a09b9b6a",
+          "key": "DFFlagAvatarAbilitiesUseStudioBeta2Asset_UniverseFilter",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:40:53.845Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "asset",
+            "avatar",
+            "beta2",
+            "filter",
+            "universe"
+          ]
+        },
+        {
+          "after": "rbxassetid://116306238329286",
+          "before": "rbxassetid://90046778086349",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/08/20-40-53Z_datasets",
+          "evidencePath": "2026/12/08/20-40-53Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "87f32da85bd2c4bb45a5d5a3fe337765bf86f917231952fe7ee62a62cf111582",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:40:53.845Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/08/20-40-53Z_datasets",
+          "evidencePath": "2026/12/08/20-40-53Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "bbed304d7c31b43e25982700312f70758a646484998a5f3b72e4e029cb680ed7",
+          "key": "FFlagAvatarAbilitiesBetaIncludeHighFidelityMovement_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:40:53.845Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "fidelity",
+            "high",
+            "include",
+            "movement"
+          ]
         }
       ],
-      "firstObservedAt": "2026-09-09T19:49:12.343Z",
+      "firstObservedAt": "2026-09-10T16:34:57.144Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-04T23:53:55.062Z",
+      "lastObservedAt": "2026-12-08T20:40:53.845Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-10T19:19:37.828Z",
@@ -6120,185 +5427,6 @@
         "post"
       ],
       "evidence": [
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/17-03-17Z_datasets",
-          "evidencePath": "2026/09/09/17-03-17Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "adda9ec09ed2c1431d41cb9db3ac192c979d1e7766a370423f9f1e07070ba363",
-          "key": "FFlagMomentsFlushDwellBeforeNavigation_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T17:03:17.875Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "before",
-            "dwell",
-            "flush",
-            "moments",
-            "navigation"
-          ]
-        },
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "63c41af795ac312a5ac35ce0eec05cb4436923ac304f4c70e3bad008d8220b3e",
-          "key": "MomentsService.Function.CreatePostAsync",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "function",
-            "moments"
-          ]
-        },
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "6e7cc289878fa591e255c9a783261047b28a3ebf4c4a15e9456527ff8cbb36e5",
-          "key": "MomentsService",
-          "kind": "classes",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "moments"
-          ]
-        },
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "LiveSettings",
-          "id": "9506f698e3ebae4e8f11837ac8a94b0ba3446c2a27dca9e680dcee7463a07623",
-          "key": "FFlagMomentsFlushDwellBeforeNavigation",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "before",
-            "dwell",
-            "flush",
-            "moments",
-            "navigation"
-          ]
-        },
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "LiveSettings",
-          "id": "9b67c725cc0a9c67503edd6e33351e8bc96f6d520f2a75b521df82b85b3337d0",
-          "key": "FFlagMomentsRefreshOwnMomentsAfterPublish",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "after",
-            "moments",
-            "own",
-            "publish",
-            "refresh"
-          ]
-        },
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "LiveSettings",
-          "id": "b1e30b50006a01bf4c9f94182c9f8cc860bc98f0224a0b72523ad0bc8d414922",
-          "key": "FFlagMomentsFlushDwellBeforeNavigation_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "removed",
-          "surface": "LiveSettings",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "before",
-            "dwell",
-            "flush",
-            "moments",
-            "navigation"
-          ]
-        },
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "dd919473cf22f34ad6ee6283e31e492347e706063d1e365d699ae94ddd7a03e9",
-          "key": "MomentsService.Function.GenerateMomentTextAsync",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "function",
-            "moments"
-          ]
-        },
-        {
-          "concepts": [
-            "moments",
-            "capture",
-            "post"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "API",
-          "id": "ec09a91751c467f71b834abfa85561c8750fd2611d5575337e82ce73c845cc88",
-          "key": "MomentsService.Function.CheckMomentTextStatusAsync",
-          "kind": "members",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "API",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "function",
-            "moments"
-          ]
-        },
         {
           "concepts": [
             "moments",
@@ -18475,20 +17603,56 @@
             "ixp",
             "moments"
           ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/08/20-40-53Z_datasets",
+          "evidencePath": "2026/12/08/20-40-53Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "0c1f9057ebc34ae712d903b526bb56511235e6ec93571e186a52a4b7fe3e6fed",
+          "key": "FFlagMomentsCreatorFollow",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:40:53.845Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "creator",
+            "follow",
+            "moments"
+          ]
+        },
+        {
+          "concepts": [
+            "moments",
+            "capture",
+            "post"
+          ],
+          "eventPath": "2026/12/08/20-40-53Z_datasets",
+          "evidencePath": "2026/12/08/20-40-53Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "c55923796a5629bdbf232935c12e41aa94833adcb7564e167e5cb851f82ea0e7",
+          "key": "FFlagMomentsFollowingFeed",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:40:53.845Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "feed",
+            "following",
+            "moments"
+          ]
         }
       ],
-      "firstObservedAt": "2026-09-09T17:03:17.875Z",
+      "firstObservedAt": "2026-09-09T22:33:11.751Z",
       "id": "moments-api",
-      "lastObservedAt": "2026-12-08T04:00:42.709Z",
+      "lastObservedAt": "2026-12-08T20:40:53.845Z",
       "lifecycle": [
-        {
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "signalIds": [
-            "9506f698e3ebae4e8f11837ac8a94b0ba3446c2a27dca9e680dcee7463a07623",
-            "adda9ec09ed2c1431d41cb9db3ac192c979d1e7766a370423f9f1e07070ba363"
-          ],
-          "type": "staged-to-non-staged"
-        },
         {
           "observedAt": "2026-09-10T00:59:40.439Z",
           "signalIds": [
@@ -18994,55 +18158,6 @@
       ],
       "evidence": [
         {
-          "after": "1;Social.Friends;Social.Friends.FriendsSort.ProfileFrames-V2-BackTest;2122281973;flagbank",
-          "before": "1;Social.Friends;Social.Friends.FriendsSort.ProfileFrames-V2;2122281973;flagbank",
-          "concepts": [
-            "profile",
-            "frames"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "LiveSettings",
-          "id": "8e7331431cfcccad4be34b06849d4456085901045670e48fee98c558f4187683",
-          "key": "FFlagFriendsCarouselProfileFrameEnabled_IXP",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "changed",
-          "surface": "LiveSettings",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "carousel",
-            "frame",
-            "friends",
-            "ixp",
-            "profile"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "frames"
-          ],
-          "eventPath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131",
-          "evidencePath": "2026/09/09/19-49-12Z_build_version-93202a13414c4131/changes.json",
-          "family": "LiveSettings",
-          "id": "95412c6d885470c9067ff57309e0c968ff22d9021bf0fa13f068998aabfabd39",
-          "key": "FFlagAddSDUIEditProfileFramesAction",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T19:49:12.343Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsStudio64",
-          "tokens": [
-            "action",
-            "add",
-            "edit",
-            "frames",
-            "profile",
-            "sdui"
-          ]
-        },
-        {
           "concepts": [
             "profile",
             "frames"
@@ -19367,7 +18482,7 @@
           ]
         }
       ],
-      "firstObservedAt": "2026-09-09T19:49:12.343Z",
+      "firstObservedAt": "2026-09-10T19:19:37.828Z",
       "id": "profile-frames",
       "lastObservedAt": "2026-12-03T04:38:13.464Z",
       "lifecycle": [
