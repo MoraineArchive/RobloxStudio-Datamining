@@ -2,9 +2,9 @@
 
 # Latest Roblox Studio Datamining
 
-**Observed:** 08/12/2026, 21:40:53 CET (20:40:53 UTC)
+**Observed:** 08/12/2026, 21:55:37 CET (20:55:37 UTC)
 
-**Event:** [`2026/12/08/20-40-53Z_datasets/`](2026/12/08/20-40-53Z_datasets/)
+**Event:** [`2026/12/08/20-55-37Z_datasets/`](2026/12/08/20-55-37Z_datasets/)
 
 **Build:** [`0.749.0.7491426`](current/Build/version.json)
 
@@ -14,8 +14,8 @@
 
 ```text
 LiveSettings files +0 ~1 -0
-Web files          +0 ~14 -0
-LiveSettings       +93 ~28 -0
+Web files          +0 ~13 -0
+LiveSettings       +7 ~4 -5
 ```
 
 File counts describe canonical files. Nested semantic rows describe values or API/source records inside those files.
@@ -23,6 +23,5 @@ File counts describe canonical files. Nested semantic rows describe values or AP
 ## Findings
 
 - Avatar abilities — strongly-correlated
-- Moments capture/post API — strongly-correlated
 
-See the [summary](2026/12/08/20-40-53Z_datasets/summary.md), [diff](2026/12/08/20-40-53Z_datasets/diff.md), [findings](2026/12/08/20-40-53Z_datasets/findings.md), and [changes.json](2026/12/08/20-40-53Z_datasets/changes.json).
+See the [summary](2026/12/08/20-55-37Z_datasets/summary.md), [diff](2026/12/08/20-55-37Z_datasets/diff.md), [findings](2026/12/08/20-55-37Z_datasets/findings.md), and [changes.json](2026/12/08/20-55-37Z_datasets/changes.json).

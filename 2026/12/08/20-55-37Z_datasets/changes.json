@@ -1,0 +1,92 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "e06b68277512181ff767f3852a86b6ec7f5b45af164a6166849130f2999bdde9",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "ceee44c9b420214d0d96ff53519c95fcadbc3927f3b5628ef8c081fafc0ea24b",
+      "semantic": {
+        "added": [
+          "FFlagAXSkyboxFromBackgroundAsset_Staged",
+          "FFlagAvatarAbilitiesBetaIncludeHighFidelityMovement",
+          "FFlagEditableImageDrawImageProjectedDefaultBlendTypes",
+          "FFlagEnableBaselineProfileVerification",
+          "FFlagUserListUseSheet2_Staged",
+          "FIntAXAutoplayAnimationFramingPaddingPercent",
+          "FIntAXAutoplayAnimationLengthTimeoutMs"
+        ],
+        "changed": [
+          {
+            "after": "7eaddc8bf7334d80e5602f7fe3c106dfe0611311",
+            "before": "762a6ae11f0737a583cab7443e001df3490dadd9",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-08T20:52:45.747Z",
+            "before": "2026-12-08T20:40:10.937Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "7eaddc8bf7334d80e5602f7fe3c106dfe0611311",
+            "before": "762a6ae11f0737a583cab7443e001df3490dadd9",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-08T20:52:45.747Z",
+            "before": "2026-12-08T20:40:10.937Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAvatarAbilitiesBetaIncludeHighFidelityMovement_Staged",
+          "FFlagEditableImageDrawImageProjectedDefaultBlendTypes_Staged",
+          "FFlagEnableBaselineProfileVerification_Staged",
+          "FIntAXAutoplayAnimationFramingPaddingPercent_Staged",
+          "FIntAXAutoplayAnimationLengthTimeoutMs_Staged"
+        ],
+        "unchanged": 28880
+      }
+    },
+    "Web": {
+      "current": "4e1aeeb3204d6e1c6f006d4615c2bb5bf67b7e359f836127a6aca4ac5ec4bef9",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-001.js",
+          "assets.create.roblox.com/page-0/script-003.js",
+          "assets.create.roblox.com/page-0/script-022.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-045.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.create.roblox.com/page-0/script-056.js",
+          "assets.create.roblox.com/page-0/script-057.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 69
+      },
+      "previous": "f18ecc033c5b84c83c2d4f5ce3c74ccb925aa7d79a7c6bf8eb521fbfa671c099",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

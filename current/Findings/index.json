@@ -5369,11 +5369,59 @@
             "include",
             "movement"
           ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/08/20-55-37Z_datasets",
+          "evidencePath": "2026/12/08/20-55-37Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "02e9b6074f6ed7a3c85b70e0d1280b0a3d890ee4b7b5fb918e82b9547ae43f57",
+          "key": "FFlagAvatarAbilitiesBetaIncludeHighFidelityMovement_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:55:37.102Z",
+          "operation": "removed",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "fidelity",
+            "high",
+            "include",
+            "movement"
+          ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/08/20-55-37Z_datasets",
+          "evidencePath": "2026/12/08/20-55-37Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "1839f196bc3a4162b88885522ac103953dbdcee29fb1598a1c3a64dfc5754a4a",
+          "key": "FFlagAvatarAbilitiesBetaIncludeHighFidelityMovement",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:55:37.102Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsStudio64",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "fidelity",
+            "high",
+            "include",
+            "movement"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-10T16:34:57.144Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-08T20:40:53.845Z",
+      "lastObservedAt": "2026-12-08T20:55:37.102Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-10T19:19:37.828Z",
@@ -5412,6 +5460,14 @@
           "signalIds": [
             "93a45828e35f6c1b51c575b2e79c88b87f65486cd8880b7e43de6d2e610ae17f",
             "f33b8ce68f72d706c060cd5124dcafc58811e33affe44ae07a0c7f5775cababf"
+          ],
+          "type": "staged-to-non-staged"
+        },
+        {
+          "observedAt": "2026-12-08T20:55:37.102Z",
+          "signalIds": [
+            "1839f196bc3a4162b88885522ac103953dbdcee29fb1598a1c3a64dfc5754a4a",
+            "bbed304d7c31b43e25982700312f70758a646484998a5f3b72e4e029cb680ed7"
           ],
           "type": "staged-to-non-staged"
         }
