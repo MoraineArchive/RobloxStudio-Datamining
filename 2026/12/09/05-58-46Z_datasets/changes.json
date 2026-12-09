@@ -1,0 +1,93 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "117900acf48cc0802935f506b38e6ee8946e098bc5866f2da645bb1508611cc2",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "e3ef9e9f4fad3299d6bad71daa374bdfe2f5a1208eaa4191542a6c8d30496665",
+      "semantic": {
+        "added": [
+          "FFlagAXInspectAndBuyAvatarBackground",
+          "FFlagMetricKitExitReason",
+          "FFlagPeoplePageAvatarBackground",
+          "FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2"
+        ],
+        "changed": [
+          {
+            "after": "1c2d5f2e23e94367ca668944c11e8a8571ed975c",
+            "before": "6cb6a94eee6b0e7504654fd907b01cadea9a5034",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-09T02:58:17.267Z",
+            "before": "2026-12-09T02:22:47.340Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagStudioContextSetterFallbackContextNoModules"
+          },
+          {
+            "after": "1c2d5f2e23e94367ca668944c11e8a8571ed975c",
+            "before": "6cb6a94eee6b0e7504654fd907b01cadea9a5034",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-09T02:58:17.267Z",
+            "before": "2026-12-09T02:22:47.340Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAXInspectAndBuyAvatarBackground_Staged",
+          "FFlagMetricKitExitReason_Staged",
+          "FFlagPeoplePageAvatarBackground_Staged",
+          "FFlagStudioContextSetterFallbackContextNoModules_Staged",
+          "FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2_Staged"
+        ],
+        "unchanged": 28972
+      }
+    },
+    "Web": {
+      "current": "6283fe4f53b7ae198befd50082a81242d7968cbd6172dc51689c30c6f293df20",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-003.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-045.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.create.roblox.com/page-0/script-056.js",
+          "assets.create.roblox.com/page-0/script-057.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 70
+      },
+      "previous": "e2e6814749df5a97e4ed917e8afd9907db3ebcb74a056288a8fa0b7cc85a8852",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
