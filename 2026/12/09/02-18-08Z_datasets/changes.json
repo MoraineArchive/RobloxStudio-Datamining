@@ -1,0 +1,410 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-7f4fdf0456f844a4",
+    "manifestFiles": 19431,
+    "packages": 34,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "00e203cfbc0a9b558dc1b4af9e4e8814474ec38ad7dec4a101e5be74778a3964",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "e06b68277512181ff767f3852a86b6ec7f5b45af164a6166849130f2999bdde9",
+      "semantic": {
+        "added": [
+          "DFFlagFriendPrewarmTelemetry",
+          "DFFlagInitDeserializedChangePropertyItemFields",
+          "DFFlagPerformanceControlTelemetryDecoupledSampling_IXP",
+          "DFFlagPerformanceControlTelemetrySendOutsideLock_IXP",
+          "DFFlagRbxTransportWtDetachReadFix",
+          "DFFlagRetargetAnimationR15ToR6Rig2_PlaceFilter",
+          "DFFlagRetargetAnimationR15ToR6Rig2_UniverseFilter",
+          "DFFlagSimSkipNotifyVisuallyMovedNoGraphics",
+          "DFFlagVoxelGridUpsampleSkipWrittenAvailableChunk",
+          "DFIntPerformanceControlTelemetrySampleIntervalMs_IXP",
+          "FFlagAXAvatarMomentsCreation6",
+          "FFlagAXAvatarPreviewPhotoboothMomentsButton3",
+          "FFlagAXCatalogAnimationAutoplayExposureLogging_IXP",
+          "FFlagAXCatalogAnimationAutoplaySelectedTile_IXP",
+          "FFlagAXCatalogAnimationAutoplay_IXP",
+          "FFlagAXCategoryTabFullRowTapArea",
+          "FFlagAXCharacterManagerResumeFromLastUpdate",
+          "FFlagAXEnableUnifiedLoggingAvatarMoment2",
+          "FFlagAXIaBDiscountPriceLine",
+          "FFlagAXIaBEnableShopContext",
+          "FFlagAXInspectAndBuyAvatarBackground_Staged",
+          "FFlagAXMomentsLookTryOnCloseAfterPurchase",
+          "FFlagAXMomentsLookTryOnDelayAutoSave",
+          "FFlagAXMomentsLookTryOnOpaqueCloseButton",
+          "FFlagAXOutfitSaveSkipUnownedTryOnBackground",
+          "FFlagAXPhotoboothMomentsBugFixes",
+          "FFlagAXPhotoboothMomentsButtonUnderRobuxBalance",
+          "FFlagAXPhotoboothMomentsCurrentAvatarTile2",
+          "FFlagAXPhotoboothMomentsFetchMissingDetails",
+          "FFlagAXPhotoboothMomentsLogging2",
+          "FFlagAXPhotoboothMomentsLookAccessoryAdjustments",
+          "FFlagAXPhotoboothMomentsPage13",
+          "FFlagAXPhotoboothMomentsResetOnReentry",
+          "FFlagAXPhotoboothMomentsStableCamera",
+          "FFlagAXPhotoboothMomentsTryOnAccessoryAdjustments",
+          "FFlagAXPhotoboothMomentsTryOnEmotes",
+          "FFlagAXRobuxBalanceAndPhotoboothButtonOverMedia",
+          "FFlagAXSduiRecommendedTabSwitchRefresh",
+          "FFlagAXShowPhotoboothMomentsButtonFtuxTooltip",
+          "FFlagAXSkyboxFromBackgroundAsset",
+          "FFlagAXTryOnAvatarMomentLookAsAvatar",
+          "FFlagAXTryOnBackgroundRespectsSelection",
+          "FFlagAXTryOnWithoutEquippedBody",
+          "FFlagAnimatorBoundInertialOvershoot_PlaceFilter",
+          "FFlagAnimatorBoundInertialOvershoot_UniverseFilter",
+          "FFlagAssistantAnimationGenFixGeneratedClipGuid",
+          "FFlagAssistantAnimationGenMissingRigFallback",
+          "FFlagAssistantAnimationGenSkill",
+          "FFlagAssistantBestPracticesTool",
+          "FFlagAssistantListPluginGuisTool",
+          "FFlagAssistantOpenCloudInvokeFormFieldsAndBlocks",
+          "FFlagAssistantScreenCaptureSubagentPluginGuis",
+          "FFlagAssistantUserInputPluginGuiTarget",
+          "FFlagClosePeoplePageWhenNoRoomBesideSideSheet",
+          "FFlagCrashMetricPerExperienceAggregation",
+          "FFlagDMCTMigrateAnimationTrack",
+          "FFlagDMCTMigrateTriangleMeshPartAero",
+          "FFlagDMCTMigrateTriangleMeshPartPhysicsData",
+          "FFlagEnableInterstitialAdDuringJoin3",
+          "FFlagExpChatStickyTabs5",
+          "FFlagFRMUniformParticlePoolLimits",
+          "FFlagFetchFirstPartyInterstitialAdVideo2",
+          "FFlagFixAdornBoxCullingRadius",
+          "FFlagFixLeaderboardFocusError",
+          "FFlagGeomServiceEnableEditTimeSeparateNegate",
+          "FFlagGltfExportLogOmittedInstances_Staged",
+          "FFlagLuaAppHomePagePLTDualLog",
+          "FFlagLuaAppItemImpressionsInteractionUuid",
+          "FFlagLuaAppSentryReportIxpLayersAsFeatureFlags",
+          "FFlagMetricKitExitReason_Staged",
+          "FFlagMigrateRbxWebViewLauncherTelemetryToV2",
+          "FFlagMomentScenesAvatarMomentUserId",
+          "FFlagMomentsAvatarActionBarOutfitThumbnail",
+          "FFlagMomentsAvatarLookTryOn",
+          "FFlagMomentsAvatarSceneStage",
+          "FFlagMomentsAvatarUnthrottleFramerate",
+          "FFlagMomentsCreateAvatarPosts",
+          "FFlagMomentsHideUnavailableAvatarActionBar",
+          "FFlagMomentsRenderAvatarPostsInFeed2",
+          "FFlagMomentsRenderCreatePostStatus",
+          "FFlagPeoplePageAvatarBackground_Staged",
+          "FFlagProfileMomentSceneOutfitPoster",
+          "FFlagProfilePlatformTradeActionLabel",
+          "FFlagProfileRenderAvatarMoments2",
+          "FFlagPurchasePromptVLOPAppUpsellSettingsEntryPoint",
+          "FFlagPurchasePromptVLOPUpsellSettingsEntryPoint",
+          "FFlagRbxTransportServerSetupFailureTelemetry",
+          "FFlagRelayoutTextOnScaleChange",
+          "FFlagRemoveLeaveGameToHomePage",
+          "FFlagRenderMeshDecalKeepLod0Only",
+          "FFlagRenderOctreeRootEdgeToOutlier",
+          "FFlagSduiFoundationRating",
+          "FFlagSduiFoundationStatusIndicator",
+          "FFlagSduiOptionSelectorSkipSelectedRefresh",
+          "FFlagServerAuthorityExactCFrameReplication",
+          "FFlagSettingsSnapshotUIScale",
+          "FFlagSimAeroCancelOnWorldTeardown",
+          "FFlagStudioContextSetterFallbackContextNoModules_Staged",
+          "FFlagStudioMCPServerInstructions",
+          "FFlagTerrainQueryResolveSlotMaterial",
+          "FFlagTiltLoadingScreenNoRootCanvasGroup",
+          "FFlagUIEditorSelectObjectsWithDecorations",
+          "FFlagUserListUseSheet2",
+          "FIntAXAutoplayCameraYawDegrees",
+          "FIntAXAutoplayCrossfadeMs",
+          "FIntAXAutoplayRequestedAnimationTimeoutMs",
+          "FIntAXAutoplayRowAdvanceDelayMs",
+          "FIntAXAutoplaySpinFramingPaddingPercent",
+          "FIntAXAutoplaySpinPeriodMs",
+          "FIntAXAutoplayStartDelayMs",
+          "FIntLuauMemoryCageLowTierSizeMiB",
+          "FIntLuauMemoryCageMidTierSizeMiB",
+          "FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2_Staged",
+          "FStringAXCatalogAnimationAutoplayExposureLayer_IXP",
+          "FStringAXCatalogAnimationAutoplayTabs_IXP",
+          "FStringLuaAppCloudClientRobloxRealityName",
+          "FStringStudioMCPServerInstructionsText",
+          "FStringStudioMCPServerInstructionsTextCodex"
+        ],
+        "changed": [
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "DFFlagAvatarAbilitiesUseStudioBeta2Asset_UniverseFilter"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagCLI191972Data2"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagCLI191972Gui2"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagCLI191972Setting2"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "DFFlagPlayerControlStateAcceptOldSchema_UniverseFilter"
+          },
+          {
+            "after": "10000",
+            "before": "1000",
+            "name": "DFIntSlimRolloutHundredthPercent"
+          },
+          {
+            "after": "9e659f5cc239fa94de83f96039a11c70e6def6a3",
+            "before": "7eaddc8bf7334d80e5602f7fe3c106dfe0611311",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-09T02:13:07.503Z",
+            "before": "2026-12-08T20:52:45.747Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "v2.5",
+            "before": "v2.4",
+            "name": "DFStringSlimMajorVersion"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagAnimGraphUIEnableFeatureMatchNode_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagAnimatorKeepInertialBlendOnRigRebuild_UniverseFilter"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagAssistantCapturePluginGuiTool"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagAvatarSettingsClassicLocomotionGraph_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagAvatarSettingsClientInitializeScriptType_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagAvatarSettingsCrouchSprintStrafe3_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagAvatarSettingsHighFidelityMotion_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagAvatarSettingsTurning_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagCclClientInitializeFrom2026Jun03AbilityManagerRepo3_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagFeatureMatchingEnabled_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagFeatureMatchingSearchEnabled_UniverseFilter"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagFoundationPopoverContentAnchorFix"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagHelpPageCCL_UniverseFilter"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagLuauMemoryCageAutoScaling"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagPlayerControlStateApplyInputOnClientNonSAuth2_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagPlayerControlStateEnabled_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagRootMotionSupportedInternal_UniverseFilter"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagStudioLocalPlaceArchiveWrite"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagSupportAnimatorInertialBlending_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagUserPlayerScriptsCCLIntegrationD_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagUserPlayerScriptsImportWaitForAbilitiesFolder_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "FFlagUserPlayerScriptsPlayerControlState2_UniverseFilter"
+          },
+          {
+            "after": "-1",
+            "before": "0",
+            "name": "FIntDebugAuthEntryVariantOverride"
+          },
+          {
+            "after": "1000",
+            "before": "500",
+            "name": "FIntMaterialVariantAlphaModeRolloutHundredthPercent"
+          },
+          {
+            "after": "generate_procedural_model,generate_mesh,generate_material,generate_scene,generate_texture,auto_setup_avatar,generate_avatar",
+            "before": "generate_procedural_model,generate_mesh,generate_material,generate_scene,generate_texture",
+            "name": "FStringAssistantJobRunTools"
+          },
+          {
+            "after": "1796320800,1796407200,1796493600,1796580000,1796666400,1796760000,1796839200",
+            "before": "1796320800,1796407200,1796493600,1796580000,1796666400",
+            "name": "FStringCampaignNewBadgeTimestamps"
+          },
+          {
+            "after": "9e659f5cc239fa94de83f96039a11c70e6def6a3",
+            "before": "7eaddc8bf7334d80e5602f7fe3c106dfe0611311",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-09T02:13:07.503Z",
+            "before": "2026-12-08T20:52:45.747Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "SFFlagAnimGraphFeatureMatch_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "name": "SFFlagAnimGraphServerAuthorityValueNodes_UniverseFilter"
+          },
+          {
+            "after": "True;10768492546;10781145414",
+            "before": "True;10768492546",
+            "name": "SFFlagUserAbilitiesUserInterfaceC_UniverseFilter"
+          }
+        ],
+        "removed": [
+          "DFFlagRbxTransportWtDetachReadFix_Staged",
+          "FFlagAXCategoryTabFullRowTapArea_Staged",
+          "FFlagAXRobuxBalanceAndPhotoboothButtonOverMedia_Staged",
+          "FFlagAXSduiRecommendedTabSwitchRefresh_Staged",
+          "FFlagAXSkyboxFromBackgroundAsset_Staged",
+          "FFlagAssistantAnimationGenFixGeneratedClipGuid_Staged",
+          "FFlagAssistantAnimationGenSkill_Staged",
+          "FFlagEnableInterstitialAdDuringJoin3_Staged",
+          "FFlagExpChatStickyTabs5_Staged",
+          "FFlagFRMUniformParticlePoolLimits_Staged",
+          "FFlagFixLeaderboardFocusError_Staged",
+          "FFlagFoundationPopoverContentAnchorFix_Staged",
+          "FFlagLuaAppItemImpressionsInteractionUuid_Staged",
+          "FFlagLuaAppSentryReportIxpLayersAsFeatureFlags_Staged",
+          "FFlagTiltLoadingScreenNoRootCanvasGroup_Staged",
+          "FFlagUIEditorSelectObjectsWithDecorations_Staged",
+          "FFlagUserListUseSheet2_Staged",
+          "FIntAXAutoplayCameraYawDegrees_Staged",
+          "FIntAXAutoplayCrossfadeMs_Staged",
+          "FIntAXAutoplayRequestedAnimationTimeoutMs_Staged",
+          "FIntAXAutoplayRowAdvanceDelayMs_Staged",
+          "FIntAXAutoplaySpinFramingPaddingPercent_Staged",
+          "FIntAXAutoplaySpinPeriodMs_Staged",
+          "FIntAXAutoplayStartDelayMs_Staged",
+          "FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2_IXP",
+          "FStringCampaignNewBadgeTimestamps_Staged",
+          "FStringLuaAppCloudClientRobloxRealityName_Staged"
+        ],
+        "unchanged": 28824
+      }
+    },
+    "Web": {
+      "current": "e2e6814749df5a97e4ed917e8afd9907db3ebcb74a056288a8fa0b7cc85a8852",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.create.roblox.com/page-0/script-001.js",
+          "assets.create.roblox.com/page-0/script-002.js",
+          "assets.create.roblox.com/page-0/script-003.js",
+          "assets.create.roblox.com/page-0/script-005.js",
+          "assets.create.roblox.com/page-0/script-011.js",
+          "assets.create.roblox.com/page-0/script-015.js",
+          "assets.create.roblox.com/page-0/script-022.js",
+          "assets.create.roblox.com/page-0/script-028.js",
+          "assets.create.roblox.com/page-0/script-040.js",
+          "assets.create.roblox.com/page-0/script-045.js",
+          "assets.create.roblox.com/page-0/script-048.js",
+          "assets.create.roblox.com/page-0/script-050.js",
+          "assets.create.roblox.com/page-0/script-052.js",
+          "assets.create.roblox.com/page-0/script-053.js",
+          "assets.create.roblox.com/page-0/script-054.js",
+          "assets.create.roblox.com/page-0/script-056.js",
+          "assets.create.roblox.com/page-0/script-057.js",
+          "assets.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 64
+      },
+      "previous": "4e1aeeb3204d6e1c6f006d4615c2bb5bf67b7e359f836127a6aca4ac5ec4bef9",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
